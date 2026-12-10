@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Rincón</title>
+<meta name="claude:search" content="Prototipo de aplicación web para personas mayores con botones grandes y lectura en voz alta. Incluye un comprobador de mensajes y teléfonos sospechosos con semáforo, lecciones de ciberseguridad, un periódico diario con reto y racha, una red social con avisos antiestafa, recuerdos para la familia y guías para usar el móvil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<main>
+<section id="v-inicio" data-view>
+  <div class="hello">
+    <div><h1 id="greet">Buenos días</h1><p id="today"></p></div>
+    <div class="streak" title="Días seguidos haciendo el reto">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c3 7 10 10 10 19a10 10 0 0 1-20 0c0-5 3-8 5-10 0 4 2 6 4 6-1-6 0-11 1-15z" fill="#e8731c"/><path d="M20 20c2 3 5 5 5 9a5 5 0 0 1-10 0c0-3 3-5 5-9z" fill="#ffd84d"/></svg>
+      <span><span id="stN">0</span> días seguidos</span>
+    </div>
+  </div>
+  <div class="big4">
+    <a href="#fiar" class="t1"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M27 4 8 11v14c0 13 8 21 19 25 11-4 19-12 19-25V11z" fill="#fff" opacity=".95"/><path d="m18 27 6 6 12-13" stroke="#c8102e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>¿Es de fiar?</b><span>Comprueba un mensaje o un teléfono</span></a>
+    <a href="#periodico" class="t3"><svg viewBox="0 0 54 54" aria-hidden="true"><rect x="6" y="9" width="42" height="36" rx="5" fill="#fff"/><rect x="12" y="16" width="16" height="12" fill="#9a6a00"/><path d="M32 17h10M32 23h10M12 34h30M12 39h22" stroke="#9a6a00" stroke-width="3"/></svg><b>El periódico</b><span>Noticias y el reto de hoy</span></a>
+    <a href="#gente" class="t4"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="19" cy="19" r="8" fill="#fff"/><circle cx="37" cy="21" r="7" fill="#fff" opacity=".85"/><path d="M5 46c0-10 6-16 14-16s14 6 14 16zM27 46c1-9 5-14 10-14 6 0 12 5 12 14z" fill="#fff"/></svg><b>Mi gente</b><span>Habla con otras personas</span></a>
+    <a href="#aprende" class="t2"><svg viewBox="0 0 54 54" aria-hidden="true"><path d="M27 8 3 20l24 12 24-12z" fill="#fff"/><path d="M13 26v11c8 7 20 7 28 0V26l-14 7z" fill="#fff" opacity=".85"/></svg><b>Aprende a protegerte</b><span>Lecciones de 2 minutos</span></a>
+  </div>
+  <div class="more">
+    <a class="btn" href="#recuerdos">Mis recuerdos</a>
+    <a class="btn" href="#movil">Cómo se hace en el móvil</a>
+    <a class="btn" href="#fiar-tel">Me han llamado</a>
+  </div>
+  <details class="settings box">
+    <summary>Ajustes: letra y persona de confianza</summary>
+    <div class="row fsb" role="group" aria-label="Tamaño de letra" style="margin:8px 0 14px">Letra:
+      <button data-fs="20" aria-pressed="true">Normal</button><button data-fs="24" aria-pressed="false">Grande</button><button data-fs="28" aria-pressed="false">Muy grande</button>
+    </div>
+    <form id="trustF" style="display:grid;gap:10px">
+      <label>Mi persona de confianza (nombre)<input id="tName" placeholder="Por ejemplo: mi nieta Lucía" autocomplete="off"></label>
+      <label>Su móvil<input id="tPhone" inputmode="tel" placeholder="600 000 000" autocomplete="off"></label>
+      <button class="pri" type="submit">Guardar</button>
+      <p class="note" id="tMsg">Es la persona a la que llamará el botón «Pregúntale a tu nieto».</p>
+    </form>
+  </details>
+  <p class="note" style="margin-top:18px">Prototipo de muestra: noticias, publicaciones y nombres son de ejemplo. Lo que escribes se guarda solo en este dispositivo.</p>
+</section>
+<section id="v-fiar" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>¿Es de fiar?</h2>
+  <nav class="tabs"><a class="btn" href="#fiar" data-tab="fiar">Un mensaje o correo</a><a class="btn" href="#fiar-tel" data-tab="fiar-tel">Un teléfono</a></nav>
+  <div id="pMsg">
+    <p>Copia aquí el mensaje que te ha llegado (SMS, WhatsApp o correo). No se envía a ningún sitio.</p>
+    <label>¿Quién lo manda? (si es un correo, su dirección)<input id="mFrom" placeholder="Por ejemplo: avisos@correos-envio.com" autocomplete="off"></label>
+    <label style="display:block;margin-top:10px">El mensaje<textarea id="mText" placeholder="Pega aquí el texto del mensaje"></textarea></label>
+    <div class="row" style="margin-top:10px"><button class="pri" id="bCheck">Comprobar</button><button id="bEx">Probar con un ejemplo</button></div>
+    <div id="mRes"></div>
+  </div>
+  <div id="pTel" hidden>
+    <p>Escribe el número que te ha llamado o escrito.</p>
+    <input id="tNum" inputmode="tel" placeholder="Por ejemplo: 806 00 00 00" autocomplete="off">
+    <p style="margin:14px 0 0"><b>¿Qué te pedía?</b> Pulsa lo que corresponda.</p>
+    <div class="chips" id="tAsk">
+      <button data-k="datos" aria-pressed="false">Claves o un código</button>
+      <button data-k="dinero" aria-pressed="false">Dinero o un Bizum</button>
+      <button data-k="banco" aria-pressed="false">Decía ser del banco</button>
+      <button data-k="familia" aria-pressed="false">Decía ser un familiar</button>
+      <button data-k="venta" aria-pressed="false">Venderme algo</button>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="pri" id="bTel">Comprobar número</button></div>
+    <div id="telRes"></div>
+  </div>
+</section>
+<section id="v-aprende" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>Aprende a protegerte</h2>
+  <p>Lecciones cortas. Puedes escucharlas.</p>
+  <div class="lessons" id="lList"></div>
+  <div id="lBody"></div>
+</section>
+<section id="v-periodico" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>El periódico</h2>
+  <div class="paper"><span id="pDate"></span><span>Edición de hoy</span></div>
+  <div class="reto" id="reto"></div>
+  <div class="week"><h3>La estafa de la semana</h3><p style="margin:6px 0 0">«Hola mamá, se me ha caído el móvil al váter, este es mi número nuevo». Varios vecinos han recibido este WhatsApp. Si te llega, <b>llama al número de siempre de tu hijo</b> antes de hacer nada.</p><button class="speak" id="sWeek" style="margin-top:10px">Escuchar</button></div>
+  <h3 style="margin-top:20px">Noticias</h3>
+  <p class="note">Noticias de ejemplo. En la versión real serían resúmenes propios con enlace a la fuente original.</p>
+  <div class="news" id="news"></div>
+</section>
+<section id="v-gente" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>Mi gente</h2>
+  <div class="safe"><b>Regla de oro aquí dentro:</b> nadie de esta comunidad te pedirá dinero, códigos ni datos del banco. Si alguien lo hace, es un estafador: pulsa <b>Avisar</b>.</div>
+  <form class="compose" id="postF">
+    <label>Escribe algo para todos<textarea id="postT" placeholder="Por ejemplo: ¿Alguien viene al paseo del jueves?"></textarea></label>
+    <p class="note" style="margin:0">Consejo: para no escribir, pulsa el micrófono de tu teclado y habla.</p>
+    <button class="pri" type="submit">Publicar</button>
+  </form>
+  <div id="feed"></div>
+</section>
+<section id="v-recuerdos" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>Mis recuerdos</h2>
+  <p>Cuenta una historia de tu vida para tu familia. Pulsa el micrófono del teclado y habla, sin prisa.</p>
+  <div class="prompt"><b>La pregunta de hoy:</b> <span id="memQ"></span><div class="row" style="margin-top:8px"><button class="speak" id="memOther">Otra pregunta</button></div></div>
+  <form id="memF" style="display:grid;gap:10px;margin-top:14px">
+    <textarea id="memT" placeholder="Escribe o dicta tu recuerdo…"></textarea>
+    <button class="pri" type="submit">Guardar recuerdo</button>
+  </form>
+  <div id="memList"></div>
+</section>
+<section id="v-movil" data-view hidden>
+  <a class="btn back" href="#inicio">← Inicio</a>
+  <h2>Cómo se hace en el móvil</h2>
+  <div class="guides" id="gList"></div>
+  <div id="gBody"></div>
+</section>
+
+</main>
+<nav class="dock" aria-label="Acciones rápidas"><div class="in">
+  <a class="btn" href="#inicio">Inicio</a>
+  <a class="btn nieto" id="nieto" href="https://wa.me/" target="_blank" rel="noopener">Pregúntale a tu nieto</a>
+</div></nav>
+
+<script src="datos/lecciones.js"></script>
+<script src="datos/retos.js"></script>
+<script src="datos/ejemplos.js"></script>
+<script src="datos/recuerdos.js"></script>
+<script src="datos/guias.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
