@@ -622,6 +622,8 @@ window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mo
   cfg:function(){return cfg},guardar:guardar,ganar:ganar,marcarDia:marcarDia,racha:rachaGeneral,
   hoyK:hoyK,ayerK:ayerK,enlaceLlamada:enlaceLlamada,soloNumeros:soloNumeros,bonito:bonito,
   SECCIONES:SECCIONES,ORDEN:ORDEN,EXTRAS:EXTRAS,progreso:progreso,abrirLeccion:abrirLeccion,
+  leccion:function(){return leccion},buscarLeccion:buscarLeccion,pasosDe:pasosDe,terminarLeccion:terminarLeccion,
+  vozAuto:function(){return !!(cfg&&cfg.vozAuto)},
   WEB:'https://manuelremirezsanchez.github.io/el-rincon/',
   whatsapp:function(texto,tel){var d=tel?soloNumeros(tel).replace(/^(\d{9})$/,'34$1'):'';return 'https://wa.me/'+d+'?text='+encodeURIComponent(texto)}};
 /* Se arranca cuando ya se han cargado todas las partes */
