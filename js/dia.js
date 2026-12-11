@@ -73,13 +73,15 @@ R.formLugar=formLugar;R.activarLugar=activarLugar;
 
 /* ======================= LA RADIO ======================= */
 var audio=null,sonando=null;
-var BUSCADORES=['https://de1.api.radio-browser.info','https://nl1.api.radio-browser.info','https://at1.api.radio-browser.info'];
+var BUSCADORES=['https://all.api.radio-browser.info','https://de2.api.radio-browser.info','https://nl1.api.radio-browser.info'];
+var normal=function(t){return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]+/g,' ').trim().split(/\s+/)};
 var direcciones=null;
 var cargarDirecciones=function(){if(direcciones)return Promise.resolve(direcciones);return getJSON('datos/radios.json').then(function(d){direcciones=d.radios||{};return direcciones}).catch(function(){direcciones={};return direcciones})};
 var buscarEmisora=function(r,k){
   k=k||0;if(k>=BUSCADORES.length)return Promise.reject('no');
-  return getJSON(BUSCADORES[k]+'/json/stations/search?countrycode=ES&hidebroken=true&order=votes&reverse=true&limit=10&name='+encodeURIComponent(r.buscar))
-    .then(function(l){var u=(l||[]).filter(function(s){return !s.hls&&s.url_resolved&&/^https:/.test(s.url_resolved)})[0];if(!u)throw new Error('vacío');return [u.url_resolved]})
+  var nombre=r.buscar.split('|')[0],b=normal(nombre);
+  return getJSON(BUSCADORES[k]+'/json/stations/search?countrycode=ES&hidebroken=true&order=votes&reverse=true&limit=20&name='+encodeURIComponent(nombre))
+    .then(function(l){var u=(l||[]).filter(function(s){var n=normal(s.name);return n.slice(0,b.length).join(' ')===b.join(' ')&&n.length<=b.length+1&&!s.hls&&/^https:/.test(s.url_resolved||'')}).map(function(s){return s.url_resolved});if(!u.length)throw new Error('vacío');return u.slice(0,3)})
     .catch(function(){return buscarEmisora(r,k+1)});
 };
 var barraRadio=function(){
@@ -99,7 +101,7 @@ var ponerRadio=function(r,aviso){
     return audio.play().catch(function(){return probar(urls,i+1)});
   };
   cargarDirecciones().then(function(d){
-    var urls=(d[r.id]||[]).slice();
+    var urls=(r.urls||[]).concat(d[r.id]||[]);
     return probar(urls,0).catch(function(){return buscarEmisora(r).then(function(u){return probar(u,0)})});
   }).then(function(){sonando=r;st.set('ultimaRadio',r.id);barraRadio();aviso('');if(location.hash==='#radio')R.mostrar()})
     .catch(function(){aviso('<p class="aviso">Ahora no se puede poner '+esc(r.t)+'. Pruebe otra emisora o más tarde.</p>')});

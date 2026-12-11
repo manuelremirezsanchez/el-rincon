@@ -22,12 +22,12 @@ RINCON.preguntasVida = [
 /* Emisoras de radio. «buscar» es el nombre con el que se busca la emisión en directo.
    La dirección exacta la busca el robot cada mañana (datos/radios.json) o el móvil al momento. */
 RINCON.radios = [
- {id:'rne',    t:'Radio Nacional', buscar:'Radio Nacional RNE',    c:'#c8102e', ico:'📻'},
- {id:'ser',    t:'Cadena SER',     buscar:'Cadena SER',            c:'#1e3a8a', ico:'🎙️'},
- {id:'cope',   t:'COPE',           buscar:'COPE',                  c:'#0369a1', ico:'📡'},
- {id:'ondacero',t:'Onda Cero',     buscar:'Onda Cero',             c:'#ea580c', ico:'🔶'},
- {id:'dial',   t:'Cadena Dial',    buscar:'Cadena Dial',           c:'#be185d', ico:'🎶'},
- {id:'clasica',t:'Radio Clásica',  buscar:'Radio Clasica RNE',     c:'#6b21a8', ico:'🎻'},
- {id:'cien',   t:'Cadena 100',     buscar:'Cadena 100',            c:'#15803d', ico:'💯'},
- {id:'marca',  t:'Radio Marca',    buscar:'Radio Marca',           c:'#b91c1c', ico:'⚽'}
+ {id:'rne',    t:'Radio Nacional', buscar:'Radio Nacional|RNE Radio Nacional|RNE',  c:'#c8102e', ico:'📻', urls:['https://crtve-rne1.cast.addradio.de/crtve/rne1/main/mp3/high']},
+ {id:'ser',    t:'Cadena SER',     buscar:'Cadena SER',            c:'#1e3a8a', ico:'🎙️', urls:['https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3']},
+ {id:'cope',   t:'COPE',           buscar:'COPE',                  c:'#0369a1', ico:'📡', urls:['https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3']},
+ {id:'ondacero',t:'Onda Cero',     buscar:'Onda Cero',             c:'#ea580c', ico:'🔶', urls:[]},
+ {id:'dial',   t:'Cadena Dial',    buscar:'Cadena Dial',           c:'#be185d', ico:'🎶', urls:['https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3']},
+ {id:'clasica',t:'Radio Clásica',  buscar:'Radio Clasica|RNE Radio Clasica', c:'#6b21a8', ico:'🎻', urls:['https://crtve-rnecla.cast.addradio.de/crtve/rnecla/main/mp3/high']},
+ {id:'cien',   t:'Cadena 100',     buscar:'Cadena 100',            c:'#15803d', ico:'💯', urls:[]},
+ {id:'marca',  t:'Radio Marca',    buscar:'Radio Marca',           c:'#b91c1c', ico:'⚽', urls:[]}
 ];

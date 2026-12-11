@@ -3,7 +3,7 @@ quita los sucesos y las noticias tristes, los ordena por secciones y los guarda 
 También busca la dirección en directo de las emisoras de radio y la guarda en datos/radios.json.
 Si algo falla, deja los archivos del día anterior (la web nunca se queda vacía).
 Solo usa lo que trae Python (sin instalar nada)."""
-import json, re, html, datetime, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import json, re, html, datetime, unicodedata, email.utils, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -27,10 +27,33 @@ FUERA = re.compile(r'muert|muere|mueren|fallec|asesin|mat[aó] a|crimen|cad[aá]
                    r'accident|atropell|herid|v[ií]ctima|detenid|arrest|prisi[oó]n|c[aá]rcel|robo|atraco|estafa|incendi|explosi|bomba|'
                    r'terror|yihad|guerra|bombarde|misil|ataque|masacre|abus|maltrat|machist|sexual|suicid|ahog|desaparec|secuestr|'
                    r'tragedia|luto|pederast|narco|droga|juicio|condena|fiscal|polic[ií]a|guardia civil|okup|pandemia|brote', re.I)
-# Lo que suena a buena noticia
-BUENAS = re.compile(r'r[eé]cord|premi|solidari|voluntari|rescat|salva|homenaje|centenari|cumple \d+|inaugura|abre sus puertas|'
-                    r'cura|avance|descubr|logra|consigue|celebra|fiesta|aniversario|ayuda|dona|regala|reabre|nace|nacimiento|'
-                    r'abuel|mayores|jubilad|alegr|sonris|emocion', re.I)
+# Peleas y política dura: tampoco
+PELEAS = re.compile(r'acusa|critica|arremete|carga contra|ataca|reprocha|exige|amenaz|pol[eé]mic|crisis|ruptura|vox\b|\bpp\b|psoe|'
+                    r'sumar|podemos|junts|bildu|erc\b|moci[oó]n|dimisi|imputad|corrupci|esc[aá]ndalo|ultimátum|tensi[oó]n|sanci[oó]n|'
+                    r'aranceles|nuclear|ir[aá]n|israel|gaza|ucrania|rusia|putin|trump|incómodo|insult', re.I)
+# Lo que suena a buena noticia (exigente: no basta con una palabra suelta)
+BUENAS = re.compile(r'solidari|voluntari|homenaje|centenari|cumple \d{2,3} años|\d{3} años|inaugura|abre sus puertas|reabre|'
+                    r'nace |nacimiento|descubren|hallazgo|investigador|cient[ií]fic|vacuna|tratamiento|r[eé]cord mundial|'
+                    r'premio nacional|premio princesa|patrimonio|aniversario|vecinos|pueblo|abuel|mayores|jubilad|centenaria', re.I)
+MALAS_BUENAS = re.compile(r'indemniz|pago|rescate|deuda|dinero|euros|millones|denuncia|juzgad|tribunal', re.I)
+# Programas de radio o tele (no son noticias)
+PROGRAMA = re.compile(r' - \d{2}/\d{2}/\d{2}|^(el ojo cr[ií]tico|biblioteca nacional|las ma[ñn]anas|informe semanal)\b| - .* - ', re.I)
+
+def reciente(it):
+    for n in ('pubDate', '{http://purl.org/dc/elements/1.1/}date', '{http://www.w3.org/2005/Atom}published', '{http://www.w3.org/2005/Atom}updated'):
+        e = it.find(n)
+        if e is not None and e.text:
+            try:
+                t = email.utils.parsedate_to_datetime(e.text.strip())
+            except Exception:
+                try:
+                    t = datetime.datetime.fromisoformat(e.text.strip().replace('Z', '+00:00'))
+                except Exception:
+                    continue
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=datetime.timezone.utc)
+            return datetime.datetime.now(datetime.timezone.utc) - t < datetime.timedelta(days=3)
+    return False
 
 def limpiar(t):
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t or ''))
@@ -63,11 +86,11 @@ def noticias_de(seccion, nombre, url):
         titulo = limpiar(campo('title', '{http://www.w3.org/2005/Atom}title'))
         texto = frase(campo('description', '{http://www.w3.org/2005/Atom}summary', '{http://purl.org/rss/1.0/modules/content/}encoded'))
         enlace = limpiar(campo('link', '{http://www.w3.org/2005/Atom}link'))
-        if not titulo or len(titulo) < 15 or FUERA.search(titulo + ' ' + texto):
+        if not titulo or len(titulo) < 15 or not reciente(it) or FUERA.search(titulo + ' ' + texto) or PELEAS.search(titulo) or PROGRAMA.search(titulo):
             continue
         if texto.lower().startswith(titulo.lower()[:40]):
             texto = ''
-        sec = 'buenas' if BUENAS.search(titulo) and seccion != 'deportes' else seccion
+        sec = 'buenas' if BUENAS.search(titulo) and not MALAS_BUENAS.search(titulo) and seccion != 'deportes' else seccion
         salida.append({'sec': sec, 't': titulo, 'x': texto, 'link': enlace if enlace.startswith('https://') else '', 'fuente': nombre})
     return salida
 
@@ -94,20 +117,34 @@ def noticias():
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 DIAS = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
 
+def normal(t):
+    t = unicodedata.normalize('NFD', t.lower())
+    return re.sub(r'[^a-z0-9 ]+', ' ', ''.join(c for c in t if unicodedata.category(c) != 'Mn')).split()
+
 def radios():
     lista = re.findall(r"id:'([^']+)',\s*t:'[^']*',\s*buscar:'([^']+)'", (RAIZ / 'datos' / 'vida.js').read_text(encoding='utf-8'))
     salida = {}
-    for ident, nombre in lista:
-        for servidor in ('https://de1.api.radio-browser.info', 'https://nl1.api.radio-browser.info'):
-            try:
-                q = urllib.parse.urlencode({'name': nombre, 'countrycode': 'ES', 'hidebroken': 'true', 'order': 'votes', 'reverse': 'true', 'limit': 10})
-                datos = json.loads(leer(servidor + '/json/stations/search?' + q))
-                urls = [d['url_resolved'] for d in datos if not d.get('hls') and d.get('url_resolved', '').startswith('https://')]
-                if urls:
-                    salida[ident] = urls[:3]
-                    break
-            except Exception as e:
-                print('✗ radio', nombre, e)
+    for ident, nombres in lista:
+        urls = []
+        for nombre in nombres.split('|'):
+            for servidor in ('https://all.api.radio-browser.info', 'https://de2.api.radio-browser.info', 'https://nl1.api.radio-browser.info', 'https://at1.api.radio-browser.info'):
+                try:
+                    q = urllib.parse.urlencode({'name': nombre, 'countrycode': 'ES', 'hidebroken': 'true', 'order': 'votes', 'reverse': 'true', 'limit': 20})
+                    datos = json.loads(leer(servidor + '/json/stations/search?' + q))
+                except Exception as e:
+                    print('✗ radio', nombre, servidor, e)
+                    continue
+                buscado = normal(nombre)
+                for d in datos:
+                    n = normal(d.get('name', ''))
+                    # Solo la emisora con ese nombre exacto (sin ciudades ni emisoras locales)
+                    if n[:len(buscado)] == buscado and len(n) <= len(buscado) + 1 and not d.get('hls') and d.get('url_resolved', '').startswith('https://'):
+                        if d['url_resolved'] not in urls:
+                            urls.append(d['url_resolved'])
+                break
+        if urls:
+            salida[ident] = urls[:3]
+        print('radio', ident, len(urls))
     return salida
 
 def main():
