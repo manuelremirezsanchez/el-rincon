@@ -1,36 +1,21 @@
-# Plan de desarrollo de El Rincón
+# Plan de El Rincón (versión 2)
 
-Antes de lanzarla al público, la app se desarrolla por bloques y se enseña a 3 personas mayores cada cierto tiempo.
-
-## Versión 2 (desde el 11/12/2026)
-
-| Bloque | Qué se hace | Probar con mayores | Estado |
-|---|---|---|---|
-| 1 | Nueva pantalla de inicio, primera configuración (acompañado/solo), esconder la versión 1 | — | Hecho |
-| 2 | «¿Es un engaño?» rehecho: reglas ampliadas, dirección de correo, un solo paso | — | Hecho |
-| 2b | Comprobador ampliado por tipos de engaño + 5 estilos (A–E) | — | Hecho |
-| 3 | Refranes + estrellas + planta + racha + «Retar a un amigo» | Sí (primera prueba) | Pendiente |
-| 4 | Camino de Aprender (tipo Duolingo): Android/iPhone, test de nivel, niveles 1 (Lo básico) y 2 (WhatsApp) | Sí | Hecho (faltan niveles 3–5) |
-| 5 | Noticias (una por pantalla) + el tiempo + la radio | — | Pendiente |
-| 6 | Contar mi vida (grabar la voz y mandarla a la familia) | Sí | Pendiente |
-| 7 | Fotos en Llamar, Parejas, Sopa de letras, más niveles del camino, funciones que se desbloquean | Sí | Pendiente |
-| 8 | Noticias automáticas (robot de GitHub cada mañana) | — | Pendiente |
-
-## Versión 1 (plan anterior, como referencia)
-
-| Bloque | Qué se hace | Estado |
+| Bloque | Qué | Estado |
 |---|---|---|
-| 1. Base | Estructura de carpetas, GitHub y publicación de pruebas en GitHub Pages | Hecho |
-| 2. Contenido | Más lecciones y retos (un año sin repetir), más guías, revisar textos de estafas | Pendiente |
-| 3. Comprobador mejorado | Más reglas y casos reales; después, IA (necesita una función de servidor para guardar la clave en secreto) | Pendiente |
-| 4. Primera vez fácil | Bienvenida guiada: letra, persona de confianza, cómo funciona cada botón | Pendiente |
-| 5. App instalable | Icono en el móvil y funcionamiento sin internet (PWA) | Pendiente |
-| 6. Red social real | Cuentas, servidor (por ejemplo, Supabase), moderación, avisos de números compartidos | Pendiente |
-| 7. Antes de lanzar | Privacidad y aviso legal, pruebas con mayores | Pendiente |
-| 8. Lanzamiento | Dirección pública y presentación en centros de mayores | Pendiente |
+| 1 | Inicio, primera vez, Llamar, estilos | ✅ |
+| 2 | Comprobar un mensaje (reglas, enlaces, teléfonos, correos, DNS) | ✅ |
+| 3 | Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes; estrellas, planta, racha, retar | ✅ |
+| 4 | Aprender: 5 niveles, 22 lecciones, «Practique aquí» con móvil de juguete | ✅ |
+| 5 | Noticias automáticas (robot), el tiempo, la radio | ✅ (revisar que el robot funciona cada mañana) |
+| 6 | Contar mi vida (voz, texto, libro imprimible) | ✅ |
+| 7 | Panel de la familia: mensaje, fotos, cumpleaños, pastillas y citas, voz, contraste, instalar, enlace, ver cómo lo usa | ✅ |
+| 8 | App instalable, sin internet, compartir mensaje desde WhatsApp, leer foto del mensaje, 017, 112 | ✅ |
+| 9 | Cartel con QR y hoja para nietos | ✅ |
 
-## Dónde se aloja en cada etapa
-
-- Páginas y contenido: GitHub Pages (gratis).
-- Base de datos y cuentas: Supabase (gratis hasta cierto uso).
-- IA: función de servidor en Cloudflare o Netlify (planes gratis) + coste por uso de la IA.
+## Siguiente (cuando Manuel lo pida)
+- Probar con los 3 mayores en SU móvil, sin explicar nada, y mirar «Ver cómo lo usa» en el panel.
+- Más juegos: brisca, dominó, parchís, crucigrama, puzle con foto de la familia.
+- Más lecciones y más preguntas de «Contar mi vida».
+- Clasificación entre amigos y red social (necesita servidor, p. ej. Supabase gratis).
+- IA en el comprobador (necesita una función de servidor para guardar la clave).
+- Aviso legal y privacidad.

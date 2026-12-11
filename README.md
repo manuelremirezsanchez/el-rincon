@@ -24,3 +24,9 @@ Los textos de lecciones, retos y guías están en la carpeta `datos/`. Cambia el
 ## Privacidad
 
 Por ahora todo lo que escribe cada persona se guarda solo en su propio dispositivo. No se envía nada a ningún servidor.
+
+
+## Novedades (diciembre 2026)
+Juegos con estrellas y planta, «Practique aquí» (móvil de juguete que comprueba cada paso), niveles de Fotos, Día a día y Seguro en internet,
+el tiempo, la radio, noticias automáticas cada mañana, Contar mi vida, avisos de pastillas y citas, lupa, panel completo para la familia,
+app instalable que funciona sin internet y cartel con QR (`cartel.html`). La versión anterior está guardada en `copia/`.
