@@ -24,7 +24,7 @@ var SECCIONES={
 };
 /* Los 5 estilos. La B es la de siempre (y la que sale si la persona está sola). */
 var TEMAS=[
-  {id:'b',t:'Ilustrado',x:'Alegre, con paisaje'},
+  {id:'b',t:'Ilustrado ⭐ Recomendado',x:'El más fácil de entender para personas que no saben de móviles'},
   {id:'a',t:'Cálido',x:'Tranquilo, color crema'},
   {id:'c',t:'Revista',x:'Elegante, como un periódico'},
   {id:'d',t:'Postales',x:'Azulejos y postales'},
@@ -55,6 +55,13 @@ var ponerLetra=function(px){document.documentElement.style.setProperty('--fs',px
 ponerLetra((cfg&&cfg.fs)||st.get('fs',26));
 ponerTema(cfg&&cfg.tema);
 
+/* Si se está cambiando una sola cosa (desde el panel de la familia o desde Llamar),
+   al pulsar «Seguir» se guarda y se vuelve a donde estaba. */
+var avanzar=function(b,siguientePaso){
+  if(b.volverA){var a=b.volverA;delete b.volverA;guardar(b);st.set('borrador',null);location.hash=a}
+  else{guardarBorrador(b);location.hash=siguientePaso}
+};
+var etiquetaPaso=function(b,n){return b.volverA?'':'<p class="paso">Paso '+n+' de 5</p>'};
 /* Borrador mientras se hace la configuración (por si se recarga la página a mitad) */
 var borrador=function(){return st.get('borrador',null)||migrar(cfg?copia(cfg):porDefecto())};
 var guardarBorrador=function(b){st.set('borrador',b)};
@@ -102,7 +109,9 @@ var botonSeccion=function(id,i){
   return a+'<span class="img">'+icono(id,84)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span></a>';
 };
 /* La cabecera de la pantalla de inicio en cada estilo */
-var PAISAJE='<svg class="paisaje" viewBox="0 0 390 96" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 80q60-30 130-8t130-6 130 4v26H0z" fill="#9fd39b"/><rect x="40" y="44" width="46" height="40" fill="#fff4dc"/><path d="M34 46l29-24 29 24z" fill="#d9774a"/><rect x="56" y="62" width="14" height="22" fill="#a86a3c"/><rect x="104" y="54" width="36" height="30" fill="#fde7c4"/><path d="M99 56l23-18 23 18z" fill="#c4643a"/><rect x="114" y="62" width="10" height="10" fill="#7fb7e0"/><path d="M300 84V58" stroke="#3f7d43" stroke-width="4"/><path d="M300 66c0-14-10-20-20-18 1 10 9 17 20 18z" fill="#6bb36b"/><path d="M300 62c0-13 10-20 20-18-1 10-9 16-20 18z" fill="#4e9a52"/><circle cx="300" cy="54" r="7" fill="#ff8fa3"/></svg>';
+var PAISAJE='<div class="paisaje" aria-hidden="true"><svg class="colina" viewBox="0 0 390 40" preserveAspectRatio="none"><path d="M0 24q60-30 130-8t130-6 130 4v26H0z" fill="#9fd39b"/></svg>'+
+  '<svg class="casas" viewBox="0 0 150 72" width="150" height="72"><rect x="10" y="30" width="46" height="42" fill="#fff4dc"/><path d="M4 32l29-24 29 24z" fill="#d9774a"/><rect x="26" y="50" width="14" height="22" fill="#a86a3c"/><rect x="74" y="40" width="36" height="32" fill="#fde7c4"/><path d="M69 42l23-18 23 18z" fill="#c4643a"/><rect x="84" y="48" width="10" height="10" fill="#7fb7e0"/></svg>'+
+  '<svg class="flor" viewBox="0 0 44 50" width="44" height="50"><path d="M22 50V22" stroke="#3f7d43" stroke-width="4"/><path d="M22 32c0-14-10-20-20-18 1 10 9 17 20 18z" fill="#6bb36b"/><path d="M22 28c0-13 10-20 20-18-1 10-9 16-20 18z" fill="#4e9a52"/><circle cx="22" cy="14" r="7" fill="#ff8fa3"/></svg></div>';
 var cabecera=function(){
   var tema=cfg.tema||'b',nom=cfg.nombre;
   var saludo=saludoHora()+(nom?', '+esc(nom):'');
@@ -129,19 +138,49 @@ P.bienvenida=function(){
 };
 P.acompanado=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
 P.solo=function(){st.set('borrador',null);var b=borrador();b.solo=true;guardarBorrador(b);location.replace('#letra');return null};
-P.apuntar=function(){st.set('borrador',null);var b=borrador();b.soloPersonas=true;guardarBorrador(b);location.replace('#personas');return null};
-P.familia=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
+P.apuntar=function(){st.set('borrador',null);var b=borrador();b.volverA='#llamar';guardarBorrador(b);location.replace('#personas');return null};
+P.todo=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
+['nombre','gustos','personas','letra','estilo'].forEach(function(paso){
+  P['cambiar-'+paso]=function(){st.set('borrador',null);var b=borrador();b.volverA='#familia';guardarBorrador(b);location.replace('#'+paso);return null};
+});
+
+/* Panel para la familia: primero un aviso, para que el abuelo no se pierda si lo toca sin querer */
+var esAyudante=false;
+P.familia=function(){
+  if(!cfg){location.replace('#bienvenida');return null}
+  if(!esAyudante)return {volver:'#inicio',html:
+    '<div class="grande-ico" aria-hidden="true">🤝</div>'+
+    '<h1 class="centro">Esta parte es para el familiar que le ayuda</h1>'+
+    '<p class="centro">Aquí se prepara El Rincón a su medida.</p>'+
+    '<div class="pila"><a class="btn pri ancho grande-btn" href="#inicio">← Volver al inicio</a>'+
+    '<button type="button" class="btn ancho" id="soy">Soy el familiar que ayuda: entrar</button></div>',
+    luego:function(){$('soy').onclick=function(){esAyudante=true;mostrar()}}};
+  var o=function(h,ico,t,x){return '<a class="btn opcion" href="'+h+'"><span class="ico" aria-hidden="true">'+ico+'</span><span><b>'+t+'</b><small>'+x+'</small></span></a>'};
+  var tema=TEMAS.filter(function(t){return t.id===(cfg.tema||'b')})[0];
+  return {volver:'#inicio',html:
+    '<h1>Panel para la familia</h1>'+
+    '<p>Prepare El Rincón para '+(cfg.nombre?esc(cfg.nombre):'su familiar')+'. Toque lo que quiera cambiar.</p>'+
+    '<div class="pila">'+
+      o('#cambiar-nombre','✏️','Su nombre',cfg.nombre?esc(cfg.nombre):'Sin poner')+
+      o('#cambiar-gustos','⭐','Los botones del inicio',cfg.gustos.map(function(g){return esc(SECCIONES[g].t)}).join(', '))+
+      o('#cambiar-personas','📞','Su gente de confianza',cfg.personas.length?cfg.personas.map(function(p){return esc(p.n)}).join(', '):'Nadie todavía')+
+      o('#cambiar-letra','🔠','Tamaño de la letra',(LETRAS.filter(function(l){return l.px===cfg.fs})[0]||LETRAS[1]).t)+
+      o('#cambiar-estilo','🎨','Estilo',esc(tema?tema.t.replace(' ⭐ Recomendado',''):'Ilustrado'))+
+      o('#todo','🧭','Hacerlo todo paso a paso','Las 5 preguntas del principio')+
+    '</div>'+
+    '<div class="pila"><a class="btn pri ancho" href="#inicio">✓ Terminar y volver al inicio</a></div>'};
+};
 
 /* Paso 1: nombre */
 P.nombre=function(){
   var b=borrador();
-  return {volver:cfg?'#inicio':'#bienvenida',html:
-    '<p class="paso">Paso 1 de 5</p>'+
+  return {volver:b.volverA||(cfg?'#familia':'#bienvenida'),html:
+    etiquetaPaso(b,1)+
     '<h1>¿Cómo se llama?</h1>'+
     '<form id="f"><label for="n">Su nombre</label><input id="n" autocomplete="given-name" autocapitalize="words" value="'+esc(b.nombre)+'" placeholder="Por ejemplo: Antonio">'+
     '<div class="pila"><button class="pri ancho" type="submit">Seguir →</button></div></form>',
     luego:function(){
-      $('f').onsubmit=function(e){e.preventDefault();b.nombre=$('n').value.trim().slice(0,30);guardarBorrador(b);location.hash='#gustos'};
+      $('f').onsubmit=function(e){e.preventDefault();b.nombre=$('n').value.trim().slice(0,30);avanzar(b,'#gustos')};
     }};
 };
 
@@ -152,8 +191,8 @@ P.gustos=function(){
     $('lista').innerHTML=ORDEN.map(function(id){var s=SECCIONES[id],on=b.gustos.indexOf(id)>=0;
       return '<button type="button" class="btn gusto" data-id="'+id+'" aria-pressed="'+on+'">'+icono(id,48)+esc(s.t)+'<span class="tic" aria-hidden="true">'+(on?'✓':'')+'</span></button>'}).join('');
   };
-  return {volver:'#nombre',html:
-    '<p class="paso">Paso 2 de 5</p>'+
+  return {volver:b.volverA||'#nombre',html:
+    etiquetaPaso(b,2)+
     '<h1>¿Qué le gusta?</h1>'+
     '<p>Toque hasta '+MAX_INICIO+'. Saldrán en grande al entrar.</p>'+
     '<div class="gustos" id="lista"></div>'+
@@ -171,7 +210,7 @@ P.gustos=function(){
       };
       $('seguir').onclick=function(){
         if(!b.gustos.length){$('msg').innerHTML='<p class="aviso">Toque al menos uno.</p>';return}
-        location.hash='#personas';
+        avanzar(b,'#personas');
       };
     }};
 };
@@ -189,14 +228,11 @@ P.personas=function(){
       '</div>'}).join('');
     $('mas').hidden=b.personas.length>=MAX_PERSONAS;
   };
-  var terminar=function(){
-    if(b.soloPersonas){delete b.soloPersonas;guardar(b);st.set('borrador',null);location.hash='#llamar'}
-    else{guardarBorrador(b);location.hash='#letra'}
-  };
-  return {volver:b.soloPersonas?'#llamar':'#gustos',html:
-    (b.soloPersonas?'':'<p class="paso">Paso 3 de 5</p>')+
-    '<h1>¿A quién quiere llamar?</h1>'+
-    '<p>Familia o amigos de confianza.</p>'+
+  var terminar=function(){avanzar(b,'#letra')};
+  return {volver:b.volverA||'#gustos',html:
+    etiquetaPaso(b,3)+
+    '<h1>Su gente de confianza</h1>'+
+    '<p>Apunte a la familia o amigos con los que más habla. Saldrán con un botón grande para llamarles cuando quiera.</p>'+
     '<div id="lista"></div>'+
     '<div class="pila"><button type="button" class="btn ancho" id="mas">＋ Añadir otra persona</button></div>'+
     '<div id="msg" aria-live="polite"></div>'+
@@ -229,8 +265,8 @@ P.letra=function(){
     $('lista').innerHTML=LETRAS.map(function(l){
       return '<button type="button" class="btn letra" data-px="'+l.px+'" aria-pressed="'+(b.fs===l.px)+'" style="font-size:'+l.px+'px">'+esc(l.t)+'</button>'}).join('');
   };
-  return {volver:b.solo?'#bienvenida':'#personas',html:
-    (b.solo?'':'<p class="paso">Paso 4 de 5</p>')+
+  return {volver:b.volverA||(b.solo?'#bienvenida':'#personas'),html:
+    (b.solo?'':etiquetaPaso(b,4))+
     '<h1>¿Lee bien esta letra?</h1>'+
     '<p>Toque el tamaño que vea mejor.</p>'+
     '<div class="letras" id="lista"></div>'+
@@ -240,7 +276,7 @@ P.letra=function(){
       $('lista').onclick=function(e){var el=e.target.closest('[data-px]');if(!el)return;b.fs=+el.dataset.px;ponerLetra(b.fs);guardarBorrador(b);pinta()};
       $('listo').onclick=function(){
         if(b.solo){delete b.solo;b.tema='b';guardar(b);st.set('borrador',null);location.hash='#inicio'}
-        else{guardarBorrador(b);location.hash='#estilo'}
+        else avanzar(b,'#estilo');
       };
     }};
 };
@@ -252,8 +288,8 @@ P.estilo=function(){
     $('lista').innerHTML=TEMAS.map(function(t){
       return '<button type="button" class="btn estilo" data-t="'+t.id+'" aria-pressed="'+(b.tema===t.id)+'"><img src="img/temas/'+t.id+'.jpg" alt="" width="120" height="196" loading="lazy"><span><b>'+esc(t.t)+'</b><small>'+esc(t.x)+'</small></span></button>'}).join('');
   };
-  return {volver:'#letra',html:
-    '<p class="paso">Paso 5 de 5</p>'+
+  return {volver:b.volverA||'#letra',html:
+    etiquetaPaso(b,5)+
     '<h1>¿Qué estilo le gusta más?</h1>'+
     '<p>Toque uno para verlo. Se puede cambiar cuando quiera.</p>'+
     '<div class="estilos" id="lista"></div>'+
@@ -261,7 +297,10 @@ P.estilo=function(){
     luego:function(){
       pinta();
       $('lista').onclick=function(e){var el=e.target.closest('[data-t]');if(!el)return;b.tema=el.dataset.t;ponerTema(b.tema);guardarBorrador(b);pinta()};
-      $('listo').onclick=function(){guardar(b);st.set('borrador',null);location.hash='#inicio'};
+      $('listo').onclick=function(){
+        if(b.volverA)avanzar(b);
+        else{guardar(b);st.set('borrador',null);location.hash='#inicio'}
+      };
     }};
 };
 
@@ -273,7 +312,7 @@ P.inicio=function(){
     '<div class="inicio">'+cabecera()+
     '<nav class="grandes" aria-label="Lo que puede hacer">'+cfg.gustos.map(botonSeccion).join('')+'</nav></div>'+
     (quedan.length?'<a class="btn mas" href="#mas">＋ Más cosas</a>':'')+
-    '<a class="btn familia" href="#familia">⚙️ Para la familia: cambiar</a>'};
+    '<a class="familia" href="#familia"><span aria-hidden="true">🤝</span> ¿Le está ayudando un familiar? Que toque aquí para prepararlo a su medida.</a>'};
 };
 
 /* Más cosas: lo que no está en la pantalla de inicio */
@@ -556,6 +595,7 @@ var mostrar=function(){
   var id=location.hash.slice(1)||'inicio';
   if(!P[id])id='inicio';
   if(id!=='estilo')ponerTema(cfg&&cfg.tema);
+  if(id==='inicio')esAyudante=false;
   var v=P[id]();
   if(!v)return; /* la pantalla ha mandado a otra */
   app.onclick=null;$('volver').onclick=null;
