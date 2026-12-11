@@ -1,15 +1,17 @@
-/* El Rincón — versión 2. Estilos de la pantalla de inicio y la primera configuración.
+/* El Rincón — versión 2.
    Ideas: muy pocos elementos, botones enormes, letra muy legible, mucho contraste.
-   Cada sección tiene su color, que se repite siempre igual para que se reconozca sin leer. */
+   Cada sección tiene su color y su dibujo, que se repiten siempre igual para reconocerla sin leer.
+   Hay 5 estilos (html[data-tema=a…e]); la B es la de siempre. */
 :root{
   --fs:24px;
   --bg:#ffffff;--ink:#151515;--mute:#4a4f55;--card:#f2f3f5;--line:#c9ced4;
   --azul:#1f5fa8;--verde:#1d7a45;--rojo:#c8102e;--naranja:#b3471b;--ocre:#8a5d00;--morado:#5b3fa0;
+  --pri:#2a6bc0;--titulo:"Nunito","Atkinson Hyperlegible",Verdana,sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.4 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:hidden}
-h1,h2{margin:0;line-height:1.15}
+h1,h2{margin:0;line-height:1.12;font-family:var(--titulo);font-weight:900}
 h1{font-size:1.6em}
 h2{font-size:1.35em}
 p{margin:.4em 0}
@@ -19,7 +21,7 @@ p{margin:.4em 0}
 
 /* Barra de arriba: Volver a la izquierda, Escuchar a la derecha. Siempre en el mismo sitio. */
 .top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:10px;padding:10px max(3vw,10px);background:var(--bg);border-bottom:2px solid var(--line)}
-.top .btn{min-height:56px;font-size:clamp(18px,5.4vw,24px);padding:6px 14px;white-space:nowrap;gap:8px}
+.top .btn{min-height:56px;font-size:clamp(18px,5.4vw,24px);padding:6px 14px;white-space:nowrap;gap:8px;border-radius:999px}
 .volver{visibility:hidden}
 .volver.si{visibility:visible}
 .escuchar{margin-left:auto;background:#fff6d1;border-color:#e0b400}
@@ -29,32 +31,109 @@ main{max-width:820px;margin:0 auto;padding:18px max(4vw,14px) 40px;outline:none}
 /* Botones generales */
 .btn,button{font-family:inherit;font-weight:700;font-size:1em;line-height:1.2;min-height:64px;padding:12px 18px;border-radius:16px;border:3px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;text-align:center;-webkit-tap-highlight-color:transparent}
 .btn:active,button:active{transform:scale(.98)}
-.pri{background:var(--azul);border-color:var(--azul);color:#fff}
+.pri{background:var(--pri);border-color:var(--pri);color:#fff}
 .ancho{display:flex;width:100%}
 .pila{display:grid;gap:14px;margin-top:20px}
 .suave{font-size:.8em;color:var(--mute)}
+svg.dib{display:block;flex:none;max-width:100%}
 
-/* Saludo */
-.saludo{margin:4px 0 16px}
-.saludo p{color:var(--mute);margin:2px 0 0;font-size:.85em}
-
-/* Botones grandes de la pantalla de inicio */
+/* ---------- Pantalla de inicio: base común ---------- */
 .grandes{display:grid;gap:14px}
-.grande{display:flex;align-items:center;gap:16px;min-height:110px;padding:14px 18px;border-radius:22px;color:#fff;text-decoration:none;font-weight:700;font-size:1.15em;line-height:1.15;border:0}
-.grande .ico{font-size:2.1em;line-height:1;flex:none;width:1.3em;text-align:center}
-.grande small{display:block;font-size:.65em;font-weight:400;opacity:.95;margin-top:4px}
-.c-jugar{background:var(--naranja)}
-.c-llamar{background:var(--verde)}
-.c-engano{background:var(--rojo)}
-.c-aprender{background:var(--azul)}
-.c-noticias{background:var(--ocre)}
-.c-recuerdos{background:var(--morado)}
-@media (min-width:640px){
-  .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .grande{flex-direction:column;justify-content:center;text-align:center;min-height:190px}
-}
-.mas{margin-top:16px;width:100%;background:var(--card);border-color:var(--line)}
+.tj{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.tj:active{transform:scale(.98)}
+.tj b{font-family:var(--titulo);font-weight:900;font-size:1.15em;line-height:1.1;display:block}
+.tj small{display:block;font-size:.72em;color:var(--mute);margin-top:4px;line-height:1.25}
+.tj .img{display:grid;place-items:center;flex:none;background:var(--cl)}
+.mas{margin-top:16px;width:100%;background:var(--card);border-color:var(--line);font-family:var(--titulo);font-weight:800}
 .familia{display:block;margin:28px auto 0;width:max-content;max-width:100%;min-height:48px;font-size:.7em;font-weight:400;color:var(--mute);border:0;background:none;text-decoration:underline}
+.cab p{color:var(--mute);font-size:.8em;margin:4px 0 0}
+
+/* ---------- A · Cálido ---------- */
+html[data-tema=a]{--bg:#fbf3e6;--ink:#2b2118;--mute:#7a6650;--card:#f3e7d4;--line:#e3d3bb;--pri:#c4643a}
+[data-tema=a] .cab{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+[data-tema=a] .cab>div{flex:1}
+[data-tema=a] .tj{background:#fff;border-radius:26px;padding:12px 18px 12px 12px;box-shadow:0 3px 0 #e8d9c2,0 8px 18px #b08a5a22}
+[data-tema=a] .tj .img{width:4.2em;height:4.2em;border-radius:22px}
+[data-tema=a] .tj .img svg{width:3.4em;height:3.4em}
+[data-tema=a] .mas{border:2px dashed #d6c2a3;background:transparent;color:var(--mute)}
+@media (min-width:640px){[data-tema=a] .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- B · Ilustrado (el de siempre) ---------- */
+html[data-tema=b]{--bg:#ffffff;--ink:#1d3b4f;--mute:#4f6475;--card:#f1f4f6;--line:#d5dee5;--pri:#2a6bc0}
+[data-tema=b] body{background:linear-gradient(#bfe3f5 0,#e9f6fc 260px,#fff 261px) no-repeat,#fff}
+[data-tema=b] .top{background:#bfe3f5;border-bottom:0}
+[data-tema=b] .escuchar{background:#fff;border-color:#fff;box-shadow:0 2px 8px #0002}
+[data-tema=b] .volver{background:#fff;border-color:#fff}
+[data-tema=b] .cab{position:relative;margin:-18px calc(-1*max(4vw,14px)) 18px;padding:4px max(4vw,14px) 0;background:linear-gradient(#bfe3f5,#e9f6fc)}
+[data-tema=b] .cab .paisaje{display:block;width:calc(100% + 2*max(4vw,14px));margin:6px calc(-1*max(4vw,14px)) 0;height:96px}
+[data-tema=b] .cab p{color:#2d4d63}
+[data-tema=b] .grandes{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+[data-tema=b] .tj{flex-direction:column;align-items:stretch;gap:0;border-radius:24px;overflow:hidden;background:var(--c);color:#fff;box-shadow:0 6px 16px #0002}
+[data-tema=b] .tj .img{height:5.4em}
+[data-tema=b] .tj .img svg{width:4.2em;height:4.2em}
+[data-tema=b] .tj b{padding:.5em .5em .6em;text-align:center;font-size:1.05em}
+[data-tema=b] .mas{border:0;color:var(--ink)}
+
+/* ---------- C · Revista ---------- */
+html[data-tema=c]{--bg:#f5efe3;--ink:#1c2a39;--mute:#6b5a45;--card:#ece2cf;--line:#d8c9ae;--pri:#1c2a39;--titulo:"Fraunces",Georgia,serif}
+[data-tema=c] .top{border-bottom:3px double var(--ink)}
+[data-tema=c] .logo{font:900 .8em Fraunces,Georgia,serif;letter-spacing:.18em;border-bottom:3px double var(--ink);padding-bottom:6px}
+[data-tema=c] .cab .fecha{text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#8a6f4d;font-size:.68em;margin:14px 0 4px}
+[data-tema=c] .cab h1{font-size:1.85em;line-height:1.02}
+[data-tema=c] .cab h1 i{color:#e4572e;font-weight:700}
+[data-tema=c] .pastillas span{display:inline-block;background:#fff;border-radius:999px;padding:6px 14px;box-shadow:0 1px 0 #e3d6bf;color:var(--ink);font-size:.95em}
+[data-tema=c] .grandes{gap:0;margin-top:10px}
+[data-tema=c] .tj{padding:14px 0;border-top:1.5px solid var(--line)}
+[data-tema=c] .tj .num{font:900 1.25em Fraunces,Georgia,serif;color:#c9b38c;width:1.8em;flex:none}
+[data-tema=c] .tj .txt{flex:1}
+[data-tema=c] .tj b{font-size:1.25em;line-height:1.02}
+[data-tema=c] .tj .img{width:3.2em;height:3.2em;border-radius:50%}
+[data-tema=c] .tj .img svg{width:2.4em;height:2.4em}
+[data-tema=c] .mas{background:transparent;border:2px solid var(--ink);font-family:Fraunces,Georgia,serif}
+[data-tema=c] .pri,[data-tema=c] .btn,[data-tema=c] button{border-radius:999px}
+
+/* ---------- D · Postales ---------- */
+html[data-tema=d]{--bg:#f4f0e6;--ink:#1f2f4a;--mute:#5a6b85;--card:#fffdf8;--line:#c9d3e3;--pri:#2f5d9e}
+[data-tema=d] body{background-color:#f4f0e6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%232f5d9e' stroke-opacity='.16' stroke-width='2'%3E%3Crect x='1' y='1' width='62' height='62'/%3E%3Cpath d='M32 6c8 10 8 18 0 26-8-8-8-16 0-26zM32 58c8-10 8-18 0-26-8 8-8 16 0 26zM6 32c10-8 18-8 26 0-8 8-16 8-26 0zM58 32c-10-8-18-8-26 0 8 8 16 8 26 0z'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3C/g%3E%3C/svg%3E")}
+[data-tema=d] .top{background:#f4f0e6ee;border-bottom:3px solid var(--pri)}
+[data-tema=d] .escuchar,[data-tema=d] .volver{background:#fff;border-color:var(--pri);color:var(--pri);border-radius:14px}
+[data-tema=d] .cab{background:#fff;border:3px solid var(--pri);border-radius:6px;outline:3px solid #fff;outline-offset:-9px;padding:16px 18px;margin-bottom:18px;text-align:center}
+[data-tema=d] .grandes{gap:16px;padding:0 4px}
+[data-tema=d] .tj{position:relative;background:#fffdf8;border-radius:10px;padding:12px 44px 12px 12px;box-shadow:0 6px 14px #1f2f4a26}
+[data-tema=d] .tj:nth-child(odd){transform:rotate(-1deg)}
+[data-tema=d] .tj:nth-child(even){transform:rotate(.8deg)}
+[data-tema=d] .tj .img{width:4.6em;height:3.8em;border-radius:6px}
+[data-tema=d] .tj .img svg{width:3.3em;height:3.3em}
+[data-tema=d] .tj small{font-style:italic}
+[data-tema=d] .sello{position:absolute;right:10px;top:10px;width:28px;height:34px;border:2px dashed #c98a12;border-radius:3px;display:grid;place-items:center;font-size:16px;color:#c98a12;transform:rotate(6deg)}
+[data-tema=d] .mas{background:#fff;border-color:var(--pri);color:var(--pri)}
+[data-tema=d] main>*:not(.inicio){background:transparent}
+
+/* ---------- E · Conversación ---------- */
+html[data-tema=e]{--bg:#efe7dc;--ink:#16332a;--mute:#4d5f58;--card:#f7f3ec;--line:#d6cbbb;--pri:#1f6f5c}
+[data-tema=e] body{background-color:#efe7dc;background-image:radial-gradient(#d9cdbb 1.2px,transparent 1.2px);background-size:22px 22px}
+[data-tema=e] .top{background:#1f6f5c;border-bottom:0}
+[data-tema=e] .escuchar,[data-tema=e] .volver{background:#fff;border-color:#fff;color:#1f6f5c}
+[data-tema=e] .cab{display:flex;align-items:center;gap:12px;margin:-18px calc(-1*max(4vw,14px)) 16px;padding:4px max(4vw,14px) 14px;background:#1f6f5c;color:#fff}
+[data-tema=e] .cab b{font:900 1em Nunito,sans-serif;display:block}
+[data-tema=e] .cab small{font-size:.65em;opacity:.9}
+[data-tema=e] .rosa svg{width:2.4em;height:2.4em}
+[data-tema=e] .globo{background:#fff;border-radius:4px 20px 20px 20px;padding:12px 16px;max-width:90%;box-shadow:0 1px 1px #0002;margin-bottom:10px;width:max-content}
+[data-tema=e] .grandes{gap:12px;margin-top:8px;justify-items:end}
+[data-tema=e] .tj{width:94%;background:#d6f5cf;border-radius:20px 4px 20px 20px;padding:10px 14px;box-shadow:0 2px 0 #b5dcab}
+[data-tema=e] .tj .img{width:2.4em;height:2.4em;border-radius:14px;background:#fff}
+[data-tema=e] .tj .img svg{width:2em;height:2em}
+[data-tema=e] .tj b{font-size:1em}
+[data-tema=e] .mas{background:#fff;border:2px solid #cfe3dc;color:#1f6f5c;border-radius:999px}
+
+/* ---------- Elegir estilo ---------- */
+.estilos{display:grid;gap:14px;margin-top:18px}
+@media (min-width:640px){.estilos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.estilo{justify-content:flex-start;text-align:left;border-color:var(--line);background:var(--card);padding:10px;gap:16px}
+.estilo img{width:96px;height:auto;border-radius:12px;box-shadow:0 2px 8px #0003;flex:none}
+.estilo b{display:block;font-family:var(--titulo);font-size:1.1em}
+.estilo small{display:block;font-weight:400;font-size:.75em;color:var(--mute);margin-top:4px}
+.estilo[aria-pressed=true]{border-color:var(--ink);background:#fff;box-shadow:0 0 0 3px var(--pri)}
 
 /* Primera configuración */
 .paso{font-size:.75em;color:var(--mute);font-weight:700;margin:0 0 6px}
@@ -70,7 +149,7 @@ input{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:1em;
 .gustos{display:grid;gap:12px;margin-top:18px}
 @media (min-width:640px){.gustos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .gusto{justify-content:flex-start;text-align:left;min-height:84px;border-color:var(--line);background:var(--card)}
-.gusto .ico{font-size:1.5em}
+.gusto .dib{width:2em;height:2em}
 .gusto .tic{margin-left:auto;width:1.4em;height:1.4em;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;flex:none;font-size:.9em;background:#fff}
 .gusto[aria-pressed=true]{border-color:var(--ink);background:#fff}
 .gusto[aria-pressed=true] .tic{background:var(--verde);border-color:var(--verde);color:#fff}
