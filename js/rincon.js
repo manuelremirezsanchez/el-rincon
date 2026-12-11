@@ -98,6 +98,7 @@ P.bienvenida=function(){
 };
 P.acompanado=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
 P.solo=function(){st.set('borrador',null);var b=borrador();b.solo=true;guardarBorrador(b);location.replace('#letra');return null};
+P.apuntar=function(){st.set('borrador',null);var b=borrador();b.soloPersonas=true;guardarBorrador(b);location.replace('#personas');return null};
 P.familia=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
 
 /* Paso 1: nombre */
@@ -157,8 +158,12 @@ P.personas=function(){
       '</div>'}).join('');
     $('mas').hidden=b.personas.length>=MAX_PERSONAS;
   };
-  return {volver:'#gustos',html:
-    '<p class="paso">Paso 3 de 4</p>'+
+  var terminar=function(){
+    if(b.soloPersonas){delete b.soloPersonas;guardar(b);st.set('borrador',null);location.hash='#llamar'}
+    else{guardarBorrador(b);location.hash='#letra'}
+  };
+  return {volver:b.soloPersonas?'#llamar':'#gustos',html:
+    (b.soloPersonas?'':'<p class="paso">Paso 3 de 4</p>')+
     '<h1>¿A quién quiere llamar?</h1>'+
     '<p>Familia o amigos de confianza.</p>'+
     '<div id="lista"></div>'+
@@ -180,9 +185,9 @@ P.personas=function(){
           pinta();
           $('msg').innerHTML='<p class="aviso">Falta el nombre o el teléfono no está completo: '+esc(malos.join(', '))+'.</p>';return;
         }
-        guardarBorrador(b);location.hash='#letra';
+        terminar();
       };
-      $('saltar').onclick=function(){b.personas=b.personas.filter(function(p){return p.n.trim()&&telefonoValido(p.t)});guardarBorrador(b);location.hash='#letra'};
+      $('saltar').onclick=function(){b.personas=b.personas.filter(function(p){return p.n.trim()&&telefonoValido(p.t)});terminar()};
     }};
 };
 
@@ -235,7 +240,7 @@ P.llamar=function(){
       '<h1>Llamar</h1>'+
       '<p>Todavía no hay nadie apuntado.</p>'+
       '<p>Pida a un familiar que le ayude a apuntar a su gente.</p>'+
-      '<div class="pila"><a class="btn pri ancho" href="#familia">Apuntar personas</a></div>'};
+      '<div class="pila"><a class="btn pri ancho" href="#apuntar">Apuntar a alguien</a></div>'};
   }
   return {volver:'#inicio',html:
     '<h1>¿A quién llama?</h1>'+

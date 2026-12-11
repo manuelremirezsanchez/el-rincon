@@ -59,13 +59,27 @@ var mirarRemitente=function(remitente,t,anotar){
   var r=normal(remitente).trim();
   var res={dominio:''};
   if(!r)return res;
-  /* Es un teléfono */
-  if(r.indexOf('@')<0&&/^[\d\s+().-]+$/.test(r)&&r.replace(/\D/g,'').length>=6){
+  /* Es un teléfono (o un número corto de los que mandan SMS) */
+  if(r.indexOf('@')<0&&/^[\d\s+().-]+$/.test(r)&&r.replace(/\D/g,'').length>=4){
     var d=r.replace(/[^\d+]/g,'');
     var extranjero=d.charAt(0)==='+'||d.indexOf('00')===0;
     var n=d.replace(/\D/g,'').replace(/^00/,'');
-    if(extranjero){if(n.indexOf('34')===0)n=n.slice(2);else anotar(2,'Es un número del extranjero.')}
-    if(/^(80[3-7]|905|118)/.test(n))anotar(2,'Es un número de pago: llamar le puede costar mucho dinero.');
+    if(extranjero){
+      if(n.indexOf('34')!==0){anotar(2,'Es un número del extranjero.');return res}
+      n=n.slice(2);
+    }else if(n.length===11&&n.indexOf('34')===0)n=n.slice(2);
+    if(n.length<=6){
+      if(/^(25|27|28|35|37|79|99)/.test(n))anotar(2,'Es un número corto de SMS de pago: contestar le puede costar dinero.');
+      else anotar(1,'Es un número corto, de los que usan empresas y publicidad. No conteste ni pulse enlaces.');
+    }else if(n.length!==9){
+      anotar(2,'Ese número no es un teléfono español normal: tiene '+n.length+' cifras y deberían ser 9.');
+    }else if(!/^[6789]/.test(n)){
+      anotar(2,'Ese número no existe en España: los teléfonos empiezan por 6, 7, 8 o 9.');
+    }else if(/^(80[3-7]|905|118)/.test(n)){
+      anotar(2,'Es un número de pago: llamar le puede costar mucho dinero.');
+    }else if(/^(901|902|70)/.test(n)){
+      anotar(1,'Es un número de coste: llamar no es gratis.');
+    }
     return res;
   }
   /* Es un correo */
