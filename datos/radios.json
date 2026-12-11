@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-11",
+ "radios": {
+  "ser": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3"
+  ],
+  "cope": [
+   "https://wecast-bl01.flumotion.com/copesedes/albacete.mp3",
+   "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
+   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036"
+  ],
+  "ondacero": [
+   "https://sonando-us.digitalproserver.com/litera.aac"
+  ],
+  "dial": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3",
+   "https://radiotvzafra.es/cadenadial"
+  ],
+  "cien": [
+   "https://str1.mediatelekom.net/proxy/cadena100/stream",
+   "https://stream.zeno.fm/fkq1xae5bzzuv",
+   "https://server9.emitironline.com:9373/radio"
+  ],
+  "marca": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
+   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
+   "https://marca-sansebastian.streaming-pro.com:6101/live"
+  ]
+ }
+}
