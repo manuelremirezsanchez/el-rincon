@@ -234,3 +234,59 @@ textarea{display:block;width:100%;min-height:170px;margin-top:14px;font-family:i
 .estrellas-fiesta span{animation:salto .6s ease-out both}
 .estrellas-fiesta span:nth-child(2){animation-delay:.15s}.estrellas-fiesta span:nth-child(3){animation-delay:.3s}
 @keyframes salto{0%{transform:scale(0) rotate(-30deg);opacity:0}70%{transform:scale(1.25)}100%{transform:scale(1);opacity:1}}
+
+/* ---------- Juegos ---------- */
+.tira{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 14px;border-radius:999px;background:#fff6d1;border:2px solid #f0d36b;color:#5a4500;font-weight:700;font-size:.78em;text-decoration:none;width:fit-content;max-width:100%}
+.tira-planta{font-size:1.5em;line-height:1}
+[data-tema=b] .tira{margin-top:4px}
+[data-tema=e] .tira{margin-left:auto}
+a.marcador{text-decoration:none}
+.refran-dia{display:block;width:100%;text-align:left;font-weight:400;min-height:0;margin:8px 0 6px}
+.refran-dia h2{margin:4px 0 6px;font-size:1.2em}
+.juegos{display:grid;gap:12px;margin-top:14px}
+.juego{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:20px;background:var(--c);color:#fff;text-decoration:none;box-shadow:0 4px 0 #0003;min-height:84px}
+.juego b{font-family:var(--titulo);font-size:1.12em;display:block;line-height:1.1}
+.juego small{display:block;font-size:.72em;opacity:.95;margin-top:3px}
+.jico{font-size:1.9em;flex:0 0 1.4em;text-align:center;line-height:1}
+.juego.cerrado{background:var(--card);color:var(--mute);box-shadow:none;border:2px dashed var(--line)}
+.juego:active{transform:scale(.98)}
+@media (min-width:700px){.juegos{grid-template-columns:1fr 1fr}}
+.pregunta-juego{margin:14px 0 6px;font-size:1.45em}
+.op{justify-content:center;text-align:center;background:var(--card);border-width:2px;border-color:var(--line)}
+.op.acierto{background:#d7f2df;border-color:var(--verde);color:#0c4d27}
+.op.fallo{background:#fde0e3;border-color:var(--rojo);color:#7a0d1e}
+.op:disabled{opacity:1}
+.grande-res{font-weight:400}
+.burbuja{background:#e7f7dc;border-radius:4px 18px 18px 18px;padding:12px 16px;margin:12px 0;box-shadow:0 2px 0 #0001;font-size:.95em;max-width:34em}
+.burbuja.grande{font-size:1.02em;margin-top:14px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.dos .btn{font-size:.85em;padding:10px}
+@media (max-width:340px){.dos{grid-template-columns:1fr}}
+.enlace{background:none;border:0;min-height:44px;color:var(--mute);text-decoration:underline;font-weight:400;font-size:.8em;margin-top:6px;padding:4px}
+.preg-engano{margin-top:18px}
+/* Parejas */
+.parejas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px auto;max-width:520px}
+.parejas.p8{grid-template-columns:repeat(4,1fr)}
+.parejas.p12{grid-template-columns:repeat(4,1fr)}
+.carta{aspect-ratio:3/4;min-height:0;padding:0;border-radius:14px;border:3px solid #1f4f8f;background:#2a6bc0;color:#fff;font-size:clamp(28px,9vw,56px);display:grid;place-items:center;position:relative}
+.carta .cara{display:none}
+.carta .dorso{opacity:.6}
+.carta.vista{background:#fff;color:inherit}
+.carta.vista .cara{display:block}
+.carta.vista .dorso{display:none}
+.carta.hecha{background:#d7f2df;border-color:var(--verde)}
+/* Sopa de letras */
+.palabras{list-style:none;padding:0;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px}
+.palabras li{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:700;font-size:.85em;letter-spacing:.04em}
+.palabras li.hecha{background:#d7f2df;border-color:var(--verde);text-decoration:line-through}
+.sopa{display:grid;gap:4px;margin:10px auto;max-width:560px}
+.sopa.t7{grid-template-columns:repeat(7,1fr)}
+.sopa.t8{grid-template-columns:repeat(8,1fr)}
+.sopa button{aspect-ratio:1;min-height:0;padding:0;border-radius:8px;border:2px solid var(--line);background:#fff;font-size:clamp(16px,5.4vw,30px);font-weight:700;display:grid;place-items:center}
+.sopa button.marca{background:#ffe08a;border-color:#d39e00}
+.sopa button.hallada{background:#bfe8cc;border-color:var(--verde)}
+.sopa button.pista{animation:latido 1s ease-in-out infinite;background:#ffe08a}
+/* Planta */
+.planta-grande{font-size:6em;line-height:1.1;animation:salto .7s ease-out both}
+.lista-grande{padding-left:0;list-style:none}
+.lista-grande li{padding:8px 0;border-bottom:1px solid var(--line)}

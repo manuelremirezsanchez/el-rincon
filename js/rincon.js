@@ -19,8 +19,12 @@ var SECCIONES={
   llamar:   {t:'Llamar',              sub:'A su familia',               charla:'Llamar a mi familia',      c:'#2e9d57',cl:'#d6f0dc',href:'#llamar'},
   engano:   {t:'Comprobar un mensaje',sub:'¿Es un engaño? Mírelo aquí', charla:'Comprobar un mensaje',     c:'#c8102e',cl:'#fde0e3',href:'#engano'},
   aprender: {t:'Aprender el móvil',   sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',href:'#aprender'},
-  noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',href:'antes.html#periodico'},
-  recuerdos:{t:'Recuerdos',           sub:'Cuente su vida',             charla:'Contar un recuerdo',       c:'#6b4fb3',cl:'#e8e0fa',href:'antes.html#recuerdos'}
+  noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',href:'#noticias'},
+  radio:    {t:'Radio',               sub:'Poner la radio',             charla:'Poner la radio',           c:'#c2410c',cl:'#ffe4d1',href:'#radio'},
+  tiempo:   {t:'El tiempo',           sub:'¿Qué tiempo hace hoy?',      charla:'Ver qué tiempo hace',      c:'#0e7490',cl:'#d4f1f7',href:'#tiempo'},
+  recuerdos:{t:'Contar mi vida',      sub:'Una pregunta cada día',      charla:'Contar un recuerdo',       c:'#6b4fb3',cl:'#e8e0fa',href:'#recuerdos'},
+  avisos:   {t:'Mis avisos',          sub:'Pastillas y citas',          charla:'Mis pastillas y citas',    c:'#be185d',cl:'#fce0ee',href:'#avisos'},
+  lupa:     {t:'Lupa',                sub:'Leer la letra pequeña',      charla:'Usar la lupa',             c:'#475569',cl:'#e2e8f0',href:'#lupa'}
 };
 /* Los 5 estilos. La B es la de siempre (y la que sale si la persona está sola). */
 var TEMAS=[
@@ -32,7 +36,7 @@ var TEMAS=[
 ];
 var ponerTema=function(t){document.documentElement.setAttribute('data-tema',t||'b')};
 var icono=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
-var ORDEN=['jugar','llamar','engano','aprender','noticias','recuerdos'];
+var ORDEN=['jugar','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','lupa'];
 var MAX_INICIO=4, MAX_PERSONAS=6;
 var LETRAS=[{px:22,t:'Normal'},{px:26,t:'Grande'},{px:30,t:'Muy grande'}];
 
@@ -304,12 +308,16 @@ P.estilo=function(){
     }};
 };
 
+/* Cosas pequeñas que otras partes añaden al inicio (mensaje del nieto, el tiempo, la planta…) */
+var EXTRAS=[];
+var extrasInicio=function(){return EXTRAS.map(function(f){try{return f()||''}catch(e){return ''}}).join('')};
+
 /* Pantalla de inicio */
 P.inicio=function(){
   if(!cfg){location.replace('#bienvenida');return null}
   var quedan=ORDEN.filter(function(id){return cfg.gustos.indexOf(id)<0});
   return {sinVolver:true,html:
-    '<div class="inicio">'+cabecera()+
+    '<div class="inicio">'+cabecera()+extrasInicio()+
     '<nav class="grandes" aria-label="Lo que puede hacer">'+cfg.gustos.map(botonSeccion).join('')+'</nav></div>'+
     (quedan.length?'<a class="btn mas" href="#mas">＋ Más cosas</a>':'')+
     '<a class="familia" href="#familia"><span aria-hidden="true">🤝</span> ¿Le está ayudando un familiar? Que toque aquí para prepararlo a su medida.</a>'};
@@ -406,6 +414,15 @@ P.resultado=function(){
     });
   }};
 };
+
+/* ---------- Estrellas y racha (comunes a juegos y lecciones) ---------- */
+var ganar=function(n){st.set('estrellas',st.get('estrellas',0)+n);return st.get('estrellas',0)};
+var marcarDia=function(){
+  var r=st.get('racha',{n:0,dia:''}),h=hoyK();
+  if(r.dia!==h){r.n=(r.dia===ayerK()?r.n:0)+1;r.dia=h;st.set('racha',r)}
+  return r.n;
+};
+var rachaGeneral=function(){var r=st.get('racha',{n:0,dia:''});return (r.dia===hoyK()||r.dia===ayerK())?r.n:0};
 
 /* ---------- Aprender el móvil (estilo Duolingo) ----------
    Progreso guardado en rincon.aprender: {movil, test, hechas:{id:'hecha'|'sabida'}, racha:{n,dia}}
@@ -563,7 +580,8 @@ var terminarLeccion=function(lec){
   var hoy=hoyK();
   if(a.racha.dia!==hoy){a.racha.n=(a.racha.dia===ayerK()?a.racha.n:0)+1;a.racha.dia=hoy}
   guardarProgreso(a);
-  if(nueva)st.set('estrellas',st.get('estrellas',0)+3);
+  if(nueva)ganar(3);
+  marcarDia();
   ultimaTerminada={lec:lec,nueva:nueva};
   location.hash='#bien';
 };
@@ -578,15 +596,6 @@ P.bien=function(){
     '<div class="pila">'+(sig?'<button type="button" class="pri ancho grande-btn" id="seguir">Siguiente lección: '+esc(sig.t)+' →</button>':'')+
     '<a class="btn ancho" href="#aprender">Ver mi camino</a><a class="btn ancho" href="#inicio">Volver al inicio</a></div>',
     luego:function(){if($('seguir'))$('seguir').onclick=function(){abrirLeccion(sig.id)}}};
-};
-
-/* Jugar (los juegos llegan en el bloque 3) */
-P.jugar=function(){
-  return {volver:'#inicio',html:
-    '<div class="pronto"><div class="ico" aria-hidden="true">🎲</div>'+
-    '<h1>Los juegos llegan muy pronto</h1>'+
-    '<p>Refranes, parejas y sopa de letras.</p></div>'+
-    '<div class="pila"><a class="btn pri ancho" href="#inicio">Volver al inicio</a></div>'};
 };
 
 /* ---------- Navegación ---------- */
@@ -607,5 +616,14 @@ var mostrar=function(){
   window.scrollTo(0,0);
 };
 window.addEventListener('hashchange',mostrar);
-mostrar();
+
+/* Lo que comparten las otras partes de El Rincón (juegos, prácticas, día a día, familia) */
+window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mostrar:mostrar,
+  cfg:function(){return cfg},guardar:guardar,ganar:ganar,marcarDia:marcarDia,racha:rachaGeneral,
+  hoyK:hoyK,ayerK:ayerK,enlaceLlamada:enlaceLlamada,soloNumeros:soloNumeros,bonito:bonito,
+  SECCIONES:SECCIONES,ORDEN:ORDEN,EXTRAS:EXTRAS,progreso:progreso,abrirLeccion:abrirLeccion,
+  WEB:'https://manuelremirezsanchez.github.io/el-rincon/',
+  whatsapp:function(texto,tel){var d=tel?soloNumeros(tel).replace(/^(\d{9})$/,'34$1'):'';return 'https://wa.me/'+d+'?text='+encodeURIComponent(texto)}};
+/* Se arranca cuando ya se han cargado todas las partes */
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mostrar);else setTimeout(mostrar,0);
 })();
