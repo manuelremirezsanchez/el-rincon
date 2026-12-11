@@ -1,27 +1,34 @@
 {
  "fecha": "2026-12-11",
  "radios": {
+  "rne": [
+   "https://d111.rndfnk.com/star/crtve/rne1/and/mp3/128/stream.mp3?cid=01GEP25GKPEYMHB1N41HBDTHHA&sid=3NKcUata0nbLmYFM1jQJzroBS8H&token=FUQ2s3fL4MHzmXw3w-RrlMj168c-ovDRElxKfBoUeRY&tvf=fAaxHOlM8BhkMTExLnJuZGZuay5jb20",
+   "https://dispatcher.rndfnk.com/crtve/rne1/cnr/mp3/high",
+   "https://f121.rndfnk.com/star/crtve/rne1/ara/mp3/128/stream.mp3?cid=01GENZWHP8NT4XFGV9EAFXK644&sid=3NKERbS52vsTPcCMDjtgr3mkjGu&token=-pZ3bbxBmwsVnUUUq6YDEjOE6fsoP645BaKm5Oecp1k&tvf=iG68yB5C8BhmMTIxLnJuZGZuay5jb20"
+  ],
   "ser": [
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3",
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3"
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_MAS_GRANADA.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_VALLADOLID.mp3"
   ],
   "cope": [
    "https://wecast-bl01.flumotion.com/copesedes/albacete.mp3",
-   "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
-   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036"
+   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036",
+   "https://wecast07-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3"
   ],
   "ondacero": [
    "https://sonando-us.digitalproserver.com/litera.aac"
   ],
   "dial": [
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3",
-   "https://radiotvzafra.es/cadenadial"
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3"
+  ],
+  "clasica": [
+   "https://d121.rndfnk.com/star/crtve/rnerc/main/mp3/128/stream.mp3?cid=01GEM633TKTAHEB3GYTNAEZB90&sid=3Mtl2D27zE2lEnhgFHoVxMvDl01&token=4nOhdo5LYkhM-tpPdE_iBuSPf8-pmEL9LPjopglaTvY&tvf=8cucyJhh7RhkMTIxLnJuZGZuay5jb20"
   ],
   "cien": [
    "https://str1.mediatelekom.net/proxy/cadena100/stream",
-   "https://stream.zeno.fm/fkq1xae5bzzuv",
-   "https://server9.emitironline.com:9373/radio"
+   "https://server9.emitironline.com:9373/radio",
+   "https://stream.zeno.fm/129gp05ccchvv"
   ],
   "marca": [
    "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
