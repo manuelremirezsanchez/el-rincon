@@ -317,8 +317,9 @@ P.inicio=function(){
   if(!cfg){location.replace('#bienvenida');return null}
   var quedan=ORDEN.filter(function(id){return cfg.gustos.indexOf(id)<0});
   return {sinVolver:true,html:
-    '<div class="inicio">'+cabecera()+extrasInicio()+
+    '<div class="inicio">'+cabecera()+
     '<nav class="grandes" aria-label="Lo que puede hacer">'+cfg.gustos.map(botonSeccion).join('')+'</nav></div>'+
+    '<div class="extras">'+extrasInicio()+'</div>'+
     (quedan.length?'<a class="btn mas" href="#mas">＋ Más cosas</a>':'')+
     '<a class="familia" href="#familia"><span aria-hidden="true">🤝</span> ¿Le está ayudando un familiar? Que toque aquí para prepararlo a su medida.</a>'};
 };

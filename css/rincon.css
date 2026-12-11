@@ -236,7 +236,7 @@ textarea{display:block;width:100%;min-height:170px;margin-top:14px;font-family:i
 @keyframes salto{0%{transform:scale(0) rotate(-30deg);opacity:0}70%{transform:scale(1.25)}100%{transform:scale(1);opacity:1}}
 
 /* ---------- Juegos ---------- */
-.tira{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 14px;border-radius:999px;background:#fff6d1;border:2px solid #f0d36b;color:#5a4500;font-weight:700;font-size:.78em;text-decoration:none;width:fit-content;max-width:100%}
+.tira{display:inline-flex;align-items:center;gap:8px;margin:0 8px 12px 0;padding:8px 14px;border-radius:999px;background:#fff6d1;border:2px solid #f0d36b;color:#5a4500;font-weight:700;font-size:.78em;text-decoration:none;width:fit-content;max-width:100%}
 .tira-planta{font-size:1.5em;line-height:1}
 [data-tema=b] .tira{margin-top:4px}
 [data-tema=e] .tira{margin-left:auto}
@@ -417,3 +417,45 @@ a.marcador{text-decoration:none}
 .ios .s-wa-cab,.ios .s-cab.s-wa{background:#f6f6f6;color:#111}
 .ios .s-enviar{background:#007aff}
 @media (max-width:340px){.s-movil{border-width:9px;font-size:16px}.s-app span{width:44px;height:44px;font-size:24px}}
+
+/* ---------- Día a día ---------- */
+.tiempo-hoy{display:flex;align-items:center;gap:16px;margin:12px 0}
+.tiempo-ico{font-size:4.2em;line-height:1}
+.tiempo-grados{font-size:2.6em;font-weight:900;font-family:var(--titulo);margin:0;line-height:1}
+.tiempo-dias{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;font-size:.78em}
+.tiempo-dias div{background:var(--card);border-radius:16px;padding:10px;text-align:center;display:grid;gap:2px}
+.tiempo-dias span[aria-hidden]{font-size:2em}
+.tiempo-dias small{color:var(--mute);font-size:.7em}
+.radios{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media (min-width:700px){.radios{grid-template-columns:repeat(4,1fr)}}
+.radio{flex-direction:column;gap:6px;font-size:.85em;padding:10px 6px;background:var(--c);border-color:var(--c);color:#fff;min-height:110px;font-family:var(--titulo);font-weight:800;text-align:center}
+.radio span{font-size:1.8em;line-height:1}
+.radio.on{outline:6px solid #ffb703;outline-offset:2px}
+.radio-barra{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px max(3vw,10px);background:#1f2937;color:#fff;font-size:clamp(16px,4.8vw,22px)}
+.radio-barra a{color:#fff;font-weight:700;text-decoration:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.radio-barra button{min-height:52px;background:#fff;color:#111;border:0;font-size:1em;padding:6px 14px}
+body:has(.radio-barra) main{padding-bottom:90px}
+.secciones{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
+.seccion{flex-direction:column;gap:6px;min-height:110px;background:var(--card);border-width:2px;border-color:var(--line);text-align:center}
+.seccion span{font-size:2em;line-height:1}
+.noticia{margin:16px 0}
+.noticia h1{font-size:1.45em;line-height:1.18;margin-bottom:12px}
+.pregunta-vida{font-size:1.5em;margin:8px 0 12px;color:#4c1d95}
+.grabando-btn{background:#dc2626;border-color:#dc2626;color:#fff;animation:latido 1.2s ease-in-out infinite}
+audio{width:100%;margin:10px 0}
+.libro section{border-bottom:2px solid var(--line);padding:12px 0}
+.libro h2{font-size:1.1em;color:#4c1d95}
+.solo-imprimir{display:none}
+@media print{.top,.pila,.radio-barra,audio,main>h1,main>p{display:none!important}.solo-imprimir{display:block!important;font-size:1.6em;margin-bottom:10px}body{font-size:16px}}
+.aviso-inicio{display:grid;gap:4px;margin:0 0 12px;padding:10px 14px;border-radius:16px;background:#fce0ee;border:2px solid #f9a8d4;color:#831843;font-weight:700;font-size:.8em;text-decoration:none}
+.pastilla.tomada{background:#e4f4ea;border-color:var(--verde)}
+.aviso-fila{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.aviso-botones{display:flex;gap:6px}
+.btn.mini{min-height:48px;padding:6px 12px;font-size:.75em;border-width:2px}
+[aria-pressed=true].btn{background:#e4f4ea;border-color:var(--verde)}
+.lupa{position:relative;overflow:hidden;border-radius:20px;background:#111;height:min(60vh,520px);margin:10px 0}
+.lupa video,.lupa canvas{width:100%;height:100%;object-fit:cover;transform-origin:center}
+
+.extras{margin-top:14px}
+.extras:empty{display:none}
+main h2{margin-top:.5em}
