@@ -26,7 +26,9 @@ FUENTES = [
 FUERA = re.compile(r'muert|muere|mueren|fallec|asesin|mat[aó] a|crimen|cad[aá]ver|homicid|violaci|violad|agresi|apuñal|tirote|disparo|'
                    r'accident|atropell|herid|v[ií]ctima|detenid|arrest|prisi[oó]n|c[aá]rcel|robo|atraco|estafa|incendi|explosi|bomba|'
                    r'terror|yihad|guerra|bombarde|misil|ataque|masacre|abus|maltrat|machist|sexual|suicid|ahog|desaparec|secuestr|'
-                   r'tragedia|luto|pederast|narco|droga|juicio|condena|fiscal|polic[ií]a|guardia civil|okup|pandemia|brote', re.I)
+                   r'tragedia|luto|pederast|narco|droga|juicio|condena|fiscal|polic[ií]a|guardia civil|okup|pandemia|brote|saltar|acoso|acosad|'
+                   r'absoluci|absuelt|magistrad|audiencia nacional|tribunal|separaci|divorci|rumor|infidel|franco\b|puigdemont|'
+                   r'plant[oó]n|peineta|jaleo|bronca|insult|odio|amenaz', re.I)
 # Peleas y política dura: tampoco
 PELEAS = re.compile(r'acusa|critica|arremete|carga contra|ataca|reprocha|exige|amenaz|pol[eé]mic|crisis|ruptura|vox\b|\bpp\b|psoe|'
                     r'sumar|podemos|junts|bildu|erc\b|moci[oó]n|dimisi|imputad|corrupci|esc[aá]ndalo|ultimátum|tensi[oó]n|sanci[oó]n|'
@@ -88,6 +90,8 @@ def noticias_de(seccion, nombre, url):
         enlace = limpiar(campo('link', '{http://www.w3.org/2005/Atom}link'))
         if not titulo or len(titulo) < 15 or not reciente(it) or FUERA.search(titulo + ' ' + texto) or PELEAS.search(titulo) or PROGRAMA.search(titulo):
             continue
+        if len(titulo.split()) < 5 or titulo.startswith(('...', '…', '"', '“')):
+            continue
         if texto.lower().startswith(titulo.lower()[:40]):
             texto = ''
         sec = 'buenas' if BUENAS.search(titulo) and not MALAS_BUENAS.search(titulo) and seccion != 'deportes' else seccion
@@ -100,8 +104,10 @@ def noticias():
         try:
             for n in noticias_de(seccion, nombre, url):
                 clave = re.sub(r'\W+', '', n['t'].lower())[:50]
-                if clave not in vistos:
+                tema = ' '.join(n['t'].lower().split()[:2])
+                if clave not in vistos and tema not in vistos:
                     vistos.add(clave)
+                    vistos.add(tema)
                     todas.append(n)
             print('✓', nombre, url)
         except Exception as e:
