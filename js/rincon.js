@@ -17,7 +17,7 @@ var copia=function(o){return JSON.parse(JSON.stringify(o))};
 var SECCIONES={
   jugar:    {ico:'🎲',t:'Jugar',            sub:'Refranes y más juegos', href:'#jugar'},
   llamar:   {ico:'📞',t:'Llamar',           sub:'A su familia',          href:'#llamar'},
-  engano:   {ico:'🚦',t:'¿Es un engaño?',   sub:'Mire si un mensaje es de fiar', href:'#engano'},
+  engano:   {ico:'🔍',t:'Comprobar un mensaje',sub:'¿Es un engaño? Mírelo aquí', href:'#engano'},
   aprender: {ico:'📱',t:'Aprender el móvil',sub:'Paso a paso',           href:'antes.html#movil'},
   noticias: {ico:'📰',t:'Noticias',         sub:'El periódico de hoy',   href:'antes.html#periodico'},
   recuerdos:{ico:'📷',t:'Recuerdos',        sub:'Cuente su vida',        href:'antes.html#recuerdos'}
@@ -259,8 +259,8 @@ var ultimo={texto:'',remitente:''};
 P.engano=function(){
   var puedePegar=!!(navigator.clipboard&&navigator.clipboard.readText);
   return {volver:'#inicio',html:
-    '<h1>¿Es un engaño?</h1>'+
-    '<p>Pegue aquí el mensaje que le ha llegado.</p>'+
+    '<h1>Comprobar un mensaje</h1>'+
+    '<p>Pegue aquí el mensaje que le ha llegado y le diremos si parece un engaño.</p>'+
     (puedePegar?'<div class="pila"><button type="button" class="btn ancho" id="pegar">📋 Pegar el mensaje</button></div>':'')+
     '<label for="m" class="oculto">El mensaje</label>'+
     '<textarea id="m" placeholder="Mantenga el dedo aquí y toque «Pegar»">'+esc(ultimo.texto)+'</textarea>'+
@@ -286,19 +286,20 @@ P.engano=function(){
 P.resultado=function(){
   if(!ultimo.texto&&!ultimo.remitente){location.replace('#engano');return null}
   var pinta=function(enInternet){
-    var a=RinconEngano.analizar(ultimo.texto,ultimo.remitente,enInternet);
-    var r=RESULTADO[a.color];
     var personas=(cfg&&cfg.personas)||[];
+    var a=RinconEngano.analizar(ultimo.texto,ultimo.remitente,{dominio:enInternet,personas:personas});
+    var r=RESULTADO[a.color];
     var p1=personas[0];
     var llamar=personas.length===1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a '+esc(p1.n)+'</span></a>'
       :personas.length>1?'<a class="llamada" href="#llamar"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a mi gente</span></a>'
       :'<p class="lee"><b>Pregunte a alguien de confianza antes de hacer nada.</b></p>';
     var wa=p1?'<a class="btn ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/'+soloNumeros(p1.t).replace(/^(\d{9})$/,'34$1')+'?text='+encodeURIComponent('¿Esto es un engaño? Me ha llegado este mensaje'+(ultimo.remitente?' de '+ultimo.remitente:'')+':\n\n'+ultimo.texto.slice(0,700)))+'">📲 Mandárselo a '+esc(p1.n)+' por WhatsApp</a>':'';
     app.innerHTML=
-      '<div class="semaforo '+a.color+'" role="status"><div class="luz" aria-hidden="true">'+r.luz+'</div><h1>'+r.t+'</h1><p>'+r.x+'</p></div>'+
+      '<div class="semaforo '+a.color+'" role="status"><div class="luz" aria-hidden="true">'+r.luz+'</div><h1>'+r.t+'</h1>'+(a.tipo?'<p class="tipo">Parece '+esc(a.tipo)+'.</p>':'')+'<p>'+esc(a.consejo||r.x)+'</p></div>'+
       '<div class="pila">'+llamar+wa+'</div>'+
       '<details class="porque"><summary>¿Por qué?</summary>'+
         (a.motivos.length?'<ul>'+a.motivos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'<p>No hemos encontrado las señales típicas de un engaño.</p>')+
+        (a.datos.length?'<p><b>Además:</b></p><ul>'+a.datos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'')+
       '</details>'+
       '<p class="suave">Esto le orienta, pero no es seguro al cien por cien. Ante la duda, pregunte.</p>'+
       '<div class="pila"><a class="btn ancho" href="#engano" id="otro">🔄 Mirar otro mensaje</a></div>';
