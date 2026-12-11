@@ -11,8 +11,9 @@
 NO es una web de ciberseguridad: es **la web de inicio para mayores y personas que se manejan poco con la tecnología**. Sirve para jugar, llamar a la familia, aprender a usar el móvil y, además, protegerse de engaños. Nombre: **El Rincón**. Publicada en GitHub Pages (https://manuelremirezsanchez.github.io/el-rincon/), que sale de la rama `main`. Todo se guarda solo en el dispositivo (localStorage, claves `rincon.*`).
 
 ## Estructura
-- index.html + css/rincon.css + js/rincon.js: **versión 2** (pantalla de inicio y primera configuración). Cada pantalla es una función en `P` dentro de js/rincon.js; la dirección (#inicio, #llamar, #jugar, #mas, #familia, #bienvenida, #nombre, #gustos, #personas, #letra) dice cuál se ve.
-- antes.html + css/estilos.css + js/app.js: **versión 1**, guardada sin borrar. Las secciones que aún no están rehechas (¿Es un engaño?, Aprender, Noticias, Recuerdos) abren antes.html#fiar, #movil, #periodico, #recuerdos. Ojo: la versión 1 habla de «tú».
+- index.html + css/rincon.css + js/rincon.js: **versión 2**. Cada pantalla es una función en `P` dentro de js/rincon.js; la dirección (#inicio, #llamar, #jugar, #mas, #familia, #bienvenida, #nombre, #gustos, #personas, #letra, #engano, #resultado) dice cuál se ve.
+- js/engano.js: reglas de «¿Es un engaño?» (muy grave 3 puntos → rojo; grave 2 → amarillo, dos graves → rojo; leve 1 → amarillo; nunca dice «está bien»). Mira el mensaje y la dirección de correo o el teléfono; consulta en dns.google si el dominio existe (solo se envía lo que va detrás de la @). Se puede probar en Node con `require('./js/engano.js').analizar(texto, remitente)`.
+- antes.html + css/estilos.css + js/app.js: **versión 1**, guardada sin borrar. Las secciones que aún no están rehechas (Aprender, Noticias, Recuerdos) abren antes.html#movil, #periodico, #recuerdos; antes.html#fiar redirige al comprobador nuevo. Ojo: la versión 1 habla de «tú».
 - datos/*.js: contenido editable de la versión 1 (lecciones, retos, guías, preguntas de recuerdos, ejemplos), cargado como scripts (window.RINCON).
 - docs/plan.md: plan por bloques.
 
@@ -42,6 +43,11 @@ Conclusión: hay demasiadas cosas a la vez y le pide aprender algo nuevo. La ayu
 - **Entre partidas:** a veces, «¿Esto es un engaño? Sí / No» con un mensaje falso real (como mucho una vez al día, se puede saltar).
 - **Noticias automáticas:** un robot de GitHub (GitHub Actions) recoge cada mañana titulares de fuentes públicas (p. ej. RTVE), quita sucesos y guarda titular + frase + enlace. Si falla, se ven las del día anterior.
 - **Sin mantenimiento:** Manuel no quiere estar pendiente a diario → contenido preparado para un año y todo automático.
+- **Aprender el móvil = camino tipo Duolingo** (idea de Manuel, 11/12/2026): test inicial de sí/no (no examen) que le coloca en el camino; antes, elegir con dibujos Android o iPhone; una lección de 3 minutos al día que se practica en su propio móvil («¿Lo ha conseguido?»); niveles: 1 Lo básico, 2 WhatsApp, 3 Fotos, 4 Día a día, 5 Seguro en internet (poco). Las lecciones se desbloquean al hacer la anterior (no por días). La racha solo da premios y nunca regaña ni quita lo conseguido.
+- **Funciones que se desbloquean al avanzar en las clases** (idea de Manuel): se irán añadiendo funciones nuevas que se ganan aprendiendo (radio, juegos nuevos, flores para la planta…). **Llamar y «¿Es un engaño?» nunca se bloquean.**
+- **Noticias:** una por pantalla, titular grande, «Siguiente →», secciones con dibujos (España, Deportes, Buenas noticias, El tiempo), sin sucesos. Con **el tiempo de hoy** (también pequeño en el inicio) y **la radio**.
+- **Recuerdos → «Contar mi vida»:** una pregunta al día, se contesta grabando la voz y se manda a la familia (en iPhone mandar audio puede fallar).
+- **Menos ciberseguridad:** que sea su app favorita; la seguridad va integrada, no como tema principal.
 - **Solo España** por ahora. Manuel tiene **3 personas mayores** para probar.
 - Antes de programar algo nuevo, proponer el diseño y esperar a que Manuel lo apruebe.
 

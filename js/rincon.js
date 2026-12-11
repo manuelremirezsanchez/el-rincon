@@ -17,7 +17,7 @@ var copia=function(o){return JSON.parse(JSON.stringify(o))};
 var SECCIONES={
   jugar:    {ico:'🎲',t:'Jugar',            sub:'Refranes y más juegos', href:'#jugar'},
   llamar:   {ico:'📞',t:'Llamar',           sub:'A su familia',          href:'#llamar'},
-  engano:   {ico:'🚦',t:'¿Es un engaño?',   sub:'Mire si un mensaje es de fiar', href:'antes.html#fiar'},
+  engano:   {ico:'🚦',t:'¿Es un engaño?',   sub:'Mire si un mensaje es de fiar', href:'#engano'},
   aprender: {ico:'📱',t:'Aprender el móvil',sub:'Paso a paso',           href:'antes.html#movil'},
   noticias: {ico:'📰',t:'Noticias',         sub:'El periódico de hoy',   href:'antes.html#periodico'},
   recuerdos:{ico:'📷',t:'Recuerdos',        sub:'Cuente su vida',        href:'antes.html#recuerdos'}
@@ -62,7 +62,7 @@ if(!hayVoz)$('escuchar').hidden=true;
 $('escuchar').onclick=function(){
   /* Lee lo que hay en la pantalla: el título, los textos y lo que dice cada botón */
   var partes=[];
-  app.querySelectorAll('h1,h2,p,.lee,a.grande,a.llamada,button:not(.familia)').forEach(function(el){
+  app.querySelectorAll('h1,h2,p,li,label,a.grande,a.llamada,button:not(.familia)').forEach(function(el){
     if(el.closest('[hidden]'))return;
     var t=(el.getAttribute('aria-label')||el.innerText||'').trim();
     if(t)partes.push(t.replace(/\n+/g,'. '));
@@ -242,6 +242,71 @@ P.llamar=function(){
     '<div class="llamadas">'+cfg.personas.map(function(p){
       return '<a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'"><span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span><span>'+esc(p.n)+'<small>📞 '+esc(bonito(p.t))+'</small></span></a>'}).join('')+
     '</div>'};
+};
+
+/* ¿Es un engaño? Un solo paso: pegar el mensaje y mirar */
+var RESULTADO={
+  rojo:    {luz:'🔴',t:'¡Cuidado! Parece un engaño',   x:'No conteste, no pulse nada y no dé ningún dato.'},
+  amarillo:{luz:'🟡',t:'Tenga cuidado',                x:'Tiene cosas raras. No pulse nada y pregunte antes.'},
+  verde:   {luz:'🟢',t:'No vemos señales de engaño',   x:'Pero si le pide dinero o datos, pregunte antes.'}
+};
+var ultimo={texto:'',remitente:''};
+P.engano=function(){
+  var puedePegar=!!(navigator.clipboard&&navigator.clipboard.readText);
+  return {volver:'#inicio',html:
+    '<h1>¿Es un engaño?</h1>'+
+    '<p>Pegue aquí el mensaje que le ha llegado.</p>'+
+    (puedePegar?'<div class="pila"><button type="button" class="btn ancho" id="pegar">📋 Pegar el mensaje</button></div>':'')+
+    '<label for="m" class="oculto">El mensaje</label>'+
+    '<textarea id="m" placeholder="Mantenga el dedo aquí y toque «Pegar»">'+esc(ultimo.texto)+'</textarea>'+
+    '<div id="msg" aria-live="polite"></div>'+
+    '<label for="r">¿Quién se lo manda? <span class="suave">(si lo sabe)</span></label>'+
+    '<input id="r" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Correo o teléfono" value="'+esc(ultimo.remitente)+'">'+
+    '<div class="pila"><button type="button" class="pri ancho grande-btn" id="mirar">🔍 Mirar</button></div>'+
+    '<p class="suave">El mensaje no se envía a ningún sitio.</p>',
+    luego:function(){
+      if(puedePegar)$('pegar').onclick=function(){
+        navigator.clipboard.readText().then(function(t){
+          if(t&&t.trim()){$('m').value=t;$('msg').innerHTML=''}
+          else $('msg').innerHTML='<p class="aviso">No hay nada copiado. Copie antes el mensaje.</p>';
+        }).catch(function(){$('msg').innerHTML='<p class="aviso">Mantenga el dedo en el cuadro blanco y toque «Pegar».</p>'});
+      };
+      $('mirar').onclick=function(){
+        ultimo={texto:$('m').value.trim(),remitente:$('r').value.trim()};
+        if(!ultimo.texto&&!ultimo.remitente){$('msg').innerHTML='<p class="aviso">Primero pegue el mensaje.</p>';return}
+        location.hash='#resultado';
+      };
+    }};
+};
+P.resultado=function(){
+  if(!ultimo.texto&&!ultimo.remitente){location.replace('#engano');return null}
+  var pinta=function(enInternet){
+    var a=RinconEngano.analizar(ultimo.texto,ultimo.remitente,enInternet);
+    var r=RESULTADO[a.color];
+    var personas=(cfg&&cfg.personas)||[];
+    var p1=personas[0];
+    var llamar=personas.length===1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a '+esc(p1.n)+'</span></a>'
+      :personas.length>1?'<a class="llamada" href="#llamar"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a mi gente</span></a>'
+      :'<p class="lee"><b>Pregunte a alguien de confianza antes de hacer nada.</b></p>';
+    var wa=p1?'<a class="btn ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/'+soloNumeros(p1.t).replace(/^(\d{9})$/,'34$1')+'?text='+encodeURIComponent('¿Esto es un engaño? Me ha llegado este mensaje'+(ultimo.remitente?' de '+ultimo.remitente:'')+':\n\n'+ultimo.texto.slice(0,700)))+'">📲 Mandárselo a '+esc(p1.n)+' por WhatsApp</a>':'';
+    app.innerHTML=
+      '<div class="semaforo '+a.color+'" role="status"><div class="luz" aria-hidden="true">'+r.luz+'</div><h1>'+r.t+'</h1><p>'+r.x+'</p></div>'+
+      '<div class="pila">'+llamar+wa+'</div>'+
+      '<details class="porque"><summary>¿Por qué?</summary>'+
+        (a.motivos.length?'<ul>'+a.motivos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'<p>No hemos encontrado las señales típicas de un engaño.</p>')+
+      '</details>'+
+      '<p class="suave">Esto le orienta, pero no es seguro al cien por cien. Ante la duda, pregunte.</p>'+
+      '<div class="pila"><a class="btn ancho" href="#engano" id="otro">🔄 Mirar otro mensaje</a></div>';
+    $('otro').onclick=function(){ultimo={texto:'',remitente:''}};
+    return a;
+  };
+  return {volver:'#engano',html:'',luego:function(){
+    var a=pinta();
+    /* Si hay una dirección de correo, miramos en internet si existe (solo se envía lo que va detrás de la @) */
+    if(a.dominio)RinconEngano.comprobarDominio(a.dominio).then(function(res){
+      if((res==='no-existe'||res==='sin-correo')&&location.hash==='#resultado')pinta(res);
+    });
+  }};
 };
 
 /* Jugar (los juegos llegan en el bloque 3) */

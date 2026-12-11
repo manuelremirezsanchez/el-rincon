@@ -7,13 +7,13 @@ Antes de lanzarla al público, la app se desarrolla por bloques y se enseña a 3
 | Bloque | Qué se hace | Probar con mayores | Estado |
 |---|---|---|---|
 | 1 | Nueva pantalla de inicio, primera configuración (acompañado/solo), esconder la versión 1 | — | Hecho |
-| 2 | Llamar, con fotos grandes de cada persona | — | Pendiente |
+| 2 | «¿Es un engaño?» rehecho: reglas ampliadas, dirección de correo, un solo paso | — | Hecho |
 | 3 | Refranes + estrellas + planta + racha + «Retar a un amigo» | Sí (primera prueba) | Pendiente |
-| 4 | «¿Es un engaño?» en un paso + pregunta entre partidas | — | Pendiente |
-| 5 | Parejas | Sí | Pendiente |
-| 6 | Aprender (guías «¿Cómo hago…?», un paso por pantalla) | Sí | Pendiente |
-| 7 | Noticias automáticas (robot de GitHub cada mañana) | — | Pendiente |
-| 8 | Sopa de letras | Sí | Pendiente |
+| 4 | Camino de Aprender (tipo Duolingo): Android/iPhone, test de nivel y nivel 1 | Sí | Pendiente |
+| 5 | Noticias (una por pantalla) + el tiempo + la radio | — | Pendiente |
+| 6 | Contar mi vida (grabar la voz y mandarla a la familia) | Sí | Pendiente |
+| 7 | Fotos en Llamar, Parejas, Sopa de letras, más niveles del camino, funciones que se desbloquean | Sí | Pendiente |
+| 8 | Noticias automáticas (robot de GitHub cada mañana) | — | Pendiente |
 
 ## Versión 1 (plan anterior, como referencia)
 

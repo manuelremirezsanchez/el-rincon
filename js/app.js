@@ -12,6 +12,7 @@ const longDate=now.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',mont
 /* ---------- navegación ---------- */
 const route=()=>{
   let h=location.hash.slice(1)||'inicio';
+  if(h.startsWith('fiar')){location.replace('index.html#engano');return}
   const view=h.startsWith('fiar')?'fiar':h;
   const el=$('v-'+view)?view:'inicio';
   document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.id!=='v-'+el);
