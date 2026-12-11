@@ -77,11 +77,11 @@ var decir=function(texto){
   try{
     callar();
     var limpio=texto.replace(/[←-⇿☀-➿️]|[\uD83C-\uDBFF][\uDC00-\uDFFF]/g,' ').replace(/\s+/g,' ').trim();
-    var u=new SpeechSynthesisUtterance(limpio);u.lang='es-ES';u.rate=.9;speechSynthesis.speak(u);
+    var u=new SpeechSynthesisUtterance(limpio);u.lang='es-ES';u.rate=(cfg&&cfg.vozVel)||.9;speechSynthesis.speak(u);
   }catch(e){}
 };
 if(!hayVoz)$('escuchar').hidden=true;
-$('escuchar').onclick=function(){
+var leerPantalla=function(){
   /* Lee lo que hay en la pantalla: el título, los textos y lo que dice cada botón */
   var partes=[];
   app.querySelectorAll('h1,h2,p,li,label,a.tj,a.llamada,.globo,button:not(.familia):not(.nodo)').forEach(function(el){
@@ -91,6 +91,7 @@ $('escuchar').onclick=function(){
   });
   decir(partes.join('. '));
 };
+$('escuchar').onclick=leerPantalla;
 
 /* ---------- Ayudas ---------- */
 var saludoHora=function(){var h=new Date().getHours();return h<13?'Buenos días':h<21?'Buenas tardes':'Buenas noches'};
@@ -343,11 +344,14 @@ P.llamar=function(){
       '<p>Pida a un familiar que le ayude a apuntar a su gente.</p>'+
       '<div class="pila"><a class="btn pri ancho" href="#apuntar">Apuntar a alguien</a></div>'};
   }
+  var movil=function(t){var d=soloNumeros(t).replace(/^34(\d{9})$/,'$1');return /^[67]\d{8}$/.test(d)};
   return {volver:'#inicio',html:
     '<h1>¿A quién llama?</h1>'+
     '<div class="llamadas">'+cfg.personas.map(function(p){
-      return '<a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'"><span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span><span>'+esc(p.n)+'<small>📞 '+esc(bonito(p.t))+'</small></span></a>'}).join('')+
-    '</div>'};
+      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span>'+esc(p.n)+'<small>📞 '+esc(bonito(p.t))+'</small></span></a>'+
+        (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp">💬<small>WhatsApp</small></a>':'')+'</div>'}).join('')+
+    '</div>'+
+    '<a class="emergencia" href="tel:112"><span aria-hidden="true">🚑</span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};
 };
 
 /* ¿Es un engaño? Un solo paso: pegar el mensaje y mirar */
@@ -363,6 +367,7 @@ P.engano=function(){
     '<h1>Comprobar un mensaje</h1>'+
     '<p>Pegue aquí el mensaje que le ha llegado y le diremos si parece un engaño.</p>'+
     (puedePegar?'<div class="pila"><button type="button" class="btn ancho" id="pegar">📋 Pegar el mensaje</button></div>':'')+
+    '<div class="pila"><label class="btn ancho" id="foto-l">📷 Tengo una foto o captura del mensaje<input type="file" accept="image/*" id="foto" hidden></label></div>'+
     '<label for="m" class="oculto">El mensaje</label>'+
     '<textarea id="m" placeholder="Mantenga el dedo aquí y toque «Pegar»">'+esc(ultimo.texto)+'</textarea>'+
     '<div id="msg" aria-live="polite"></div>'+
@@ -376,6 +381,18 @@ P.engano=function(){
           if(t&&t.trim()){$('m').value=t;$('msg').innerHTML=''}
           else $('msg').innerHTML='<p class="aviso">No hay nada copiado. Copie antes el mensaje.</p>';
         }).catch(function(){$('msg').innerHTML='<p class="aviso">Mantenga el dedo en el cuadro blanco y toque «Pegar».</p>'});
+      };
+      $('foto').onchange=function(){
+        var f=this.files&&this.files[0];if(!f)return;
+        $('msg').innerHTML='<p class="bien">📷 Leyendo la foto… La primera vez tarda un poco.</p>';
+        var leer=function(){window.Tesseract.recognize(f,'spa').then(function(r){
+          var t=(r&&r.data&&r.data.text||'').replace(/\n{2,}/g,'\n').trim();
+          if(t.length<4){$('msg').innerHTML='<p class="aviso">No hemos podido leer la foto. Pruebe a copiar el mensaje.</p>';return}
+          $('m').value=t;$('msg').innerHTML='<p class="bien">✅ Hemos leído la foto. Mire que esté bien y toque «Mirar».</p>';
+        }).catch(function(){$('msg').innerHTML='<p class="aviso">No hemos podido leer la foto. Pruebe a copiar el mensaje.</p>'})};
+        if(window.Tesseract)leer();
+        else{var sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=leer;
+          sc.onerror=function(){$('msg').innerHTML='<p class="aviso">Ahora no se puede leer la foto. Compruebe que tiene internet.</p>'};document.head.appendChild(sc)}
       };
       $('mirar').onclick=function(){
         ultimo={texto:$('m').value.trim(),remitente:$('r').value.trim()};
@@ -402,6 +419,7 @@ P.resultado=function(){
         (a.motivos.length?'<ul>'+a.motivos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'<p>No hemos encontrado las señales típicas de un engaño.</p>')+
         (a.datos.length?'<p><b>Además:</b></p><ul>'+a.datos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'')+
       '</details>'+
+      (a.color!=='verde'?'<a class="btn ancho ayuda017" href="tel:017"><span aria-hidden="true">🛟</span> Llamar al 017: ayuda gratis contra engaños por internet</a>':'')+
       '<p class="suave">Esto le orienta, pero no es seguro al cien por cien. Ante la duda, pregunte.</p>'+
       '<div class="pila"><a class="btn ancho" href="#engano" id="otro">🔄 Mirar otro mensaje</a></div>';
     $('otro').onclick=function(){ultimo={texto:'',remitente:''}};
@@ -602,7 +620,7 @@ P.bien=function(){
 /* ---------- Navegación ---------- */
 var mostrar=function(){
   callar();
-  var id=location.hash.slice(1)||'inicio';
+  var id=location.hash.slice(1).split(/[=?&]/)[0]||'inicio';
   if(!P[id])id='inicio';
   if(id!=='estilo')ponerTema(cfg&&cfg.tema);
   if(id==='inicio')esAyudante=false;
@@ -615,8 +633,13 @@ var mostrar=function(){
   volver.href=v.volver||'#inicio';
   if(v.luego)v.luego();
   window.scrollTo(0,0);
+  if(cfg&&cfg.vozAuto&&hayVoz)setTimeout(leerPantalla,350);
 };
 window.addEventListener('hashchange',mostrar);
+(function(){
+  var q=new URLSearchParams(location.search),t=[q.get('title'),q.get('text'),q.get('url')].filter(Boolean).join('\n').trim();
+  if(t){ultimo={texto:t.slice(0,4000),remitente:''};history.replaceState(null,'',location.pathname+'#resultado')}
+})();
 
 /* Lo que comparten las otras partes de El Rincón (juegos, prácticas, día a día, familia) */
 window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mostrar:mostrar,
@@ -624,7 +647,7 @@ window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mo
   hoyK:hoyK,ayerK:ayerK,enlaceLlamada:enlaceLlamada,soloNumeros:soloNumeros,bonito:bonito,
   SECCIONES:SECCIONES,ORDEN:ORDEN,EXTRAS:EXTRAS,progreso:progreso,abrirLeccion:abrirLeccion,
   leccion:function(){return leccion},buscarLeccion:buscarLeccion,pasosDe:pasosDe,terminarLeccion:terminarLeccion,
-  vozAuto:function(){return !!(cfg&&cfg.vozAuto)},
+  vozAuto:function(){return !!(cfg&&cfg.vozAuto)},esAyudante:function(){return esAyudante},
   WEB:'https://manuelremirezsanchez.github.io/el-rincon/',
   whatsapp:function(texto,tel){var d=tel?soloNumeros(tel).replace(/^(\d{9})$/,'34$1'):'';return 'https://wa.me/'+d+'?text='+encodeURIComponent(texto)}};
 /* Se arranca cuando ya se han cargado todas las partes */
