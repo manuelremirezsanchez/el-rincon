@@ -1,0 +1,95 @@
+/* El Rincón — versión 2. Estilos de la pantalla de inicio y la primera configuración.
+   Ideas: muy pocos elementos, botones enormes, letra muy legible, mucho contraste.
+   Cada sección tiene su color, que se repite siempre igual para que se reconozca sin leer. */
+:root{
+  --fs:24px;
+  --bg:#ffffff;--ink:#151515;--mute:#4a4f55;--card:#f2f3f5;--line:#c9ced4;
+  --azul:#1f5fa8;--verde:#1d7a45;--rojo:#c8102e;--naranja:#b3471b;--ocre:#8a5d00;--morado:#5b3fa0;
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.4 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:hidden}
+h1,h2{margin:0;line-height:1.15}
+h1{font-size:1.6em}
+h2{font-size:1.35em}
+p{margin:.4em 0}
+[hidden]{display:none!important}
+:focus-visible{outline:5px solid #ffb703;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Barra de arriba: Volver a la izquierda, Escuchar a la derecha. Siempre en el mismo sitio. */
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:10px;padding:10px max(3vw,10px);background:var(--bg);border-bottom:2px solid var(--line)}
+.top .btn{min-height:56px;font-size:clamp(18px,5.4vw,24px);padding:6px 14px;white-space:nowrap;gap:8px}
+.volver{visibility:hidden}
+.volver.si{visibility:visible}
+.escuchar{margin-left:auto;background:#fff6d1;border-color:#e0b400}
+
+main{max-width:820px;margin:0 auto;padding:18px max(4vw,14px) 40px;outline:none}
+
+/* Botones generales */
+.btn,button{font-family:inherit;font-weight:700;font-size:1em;line-height:1.2;min-height:64px;padding:12px 18px;border-radius:16px;border:3px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:12px;text-align:center;-webkit-tap-highlight-color:transparent}
+.btn:active,button:active{transform:scale(.98)}
+.pri{background:var(--azul);border-color:var(--azul);color:#fff}
+.ancho{display:flex;width:100%}
+.pila{display:grid;gap:14px;margin-top:20px}
+.suave{font-size:.8em;color:var(--mute)}
+
+/* Saludo */
+.saludo{margin:4px 0 16px}
+.saludo p{color:var(--mute);margin:2px 0 0;font-size:.85em}
+
+/* Botones grandes de la pantalla de inicio */
+.grandes{display:grid;gap:14px}
+.grande{display:flex;align-items:center;gap:16px;min-height:110px;padding:14px 18px;border-radius:22px;color:#fff;text-decoration:none;font-weight:700;font-size:1.15em;line-height:1.15;border:0}
+.grande .ico{font-size:2.1em;line-height:1;flex:none;width:1.3em;text-align:center}
+.grande small{display:block;font-size:.65em;font-weight:400;opacity:.95;margin-top:4px}
+.c-jugar{background:var(--naranja)}
+.c-llamar{background:var(--verde)}
+.c-engano{background:var(--rojo)}
+.c-aprender{background:var(--azul)}
+.c-noticias{background:var(--ocre)}
+.c-recuerdos{background:var(--morado)}
+@media (min-width:640px){
+  .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grande{flex-direction:column;justify-content:center;text-align:center;min-height:190px}
+}
+.mas{margin-top:16px;width:100%;background:var(--card);border-color:var(--line)}
+.familia{display:block;margin:28px auto 0;width:max-content;max-width:100%;min-height:48px;font-size:.7em;font-weight:400;color:var(--mute);border:0;background:none;text-decoration:underline}
+
+/* Primera configuración */
+.paso{font-size:.75em;color:var(--mute);font-weight:700;margin:0 0 6px}
+.eleccion{display:grid;gap:14px;margin-top:20px}
+.eleccion .btn{min-height:96px;font-size:1.05em;justify-content:flex-start;text-align:left}
+.eleccion .btn .ico{font-size:1.7em}
+label{display:block;font-weight:700;margin-top:14px}
+input{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:1em;padding:14px;border:3px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink)}
+.aviso{background:#fde8eb;border-left:8px solid var(--rojo);border-radius:10px;padding:10px 14px;margin-top:14px;font-weight:700}
+.bien{background:#e4f4ea;border-left:8px solid var(--verde);border-radius:10px;padding:10px 14px;margin-top:14px;font-weight:700}
+
+/* Elegir qué le gusta (se marcan con un tic) */
+.gustos{display:grid;gap:12px;margin-top:18px}
+@media (min-width:640px){.gustos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gusto{justify-content:flex-start;text-align:left;min-height:84px;border-color:var(--line);background:var(--card)}
+.gusto .ico{font-size:1.5em}
+.gusto .tic{margin-left:auto;width:1.4em;height:1.4em;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;flex:none;font-size:.9em;background:#fff}
+.gusto[aria-pressed=true]{border-color:var(--ink);background:#fff}
+.gusto[aria-pressed=true] .tic{background:var(--verde);border-color:var(--verde);color:#fff}
+
+/* Personas a las que llamar */
+.persona{background:var(--card);border-radius:18px;padding:6px 16px 16px;margin-top:14px}
+.persona .quitar{min-height:52px;font-size:.75em;margin-top:12px;border-width:2px}
+.llamadas{display:grid;gap:14px;margin-top:18px}
+@media (min-width:640px){.llamadas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.llamada{display:flex;align-items:center;gap:16px;min-height:120px;padding:14px 18px;border-radius:22px;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:1.15em}
+.inicial{width:2.6em;height:2.6em;border-radius:50%;background:#fff;color:var(--verde);display:grid;place-items:center;font-size:1.05em;flex:none}
+.llamada small{display:block;font-weight:400;font-size:.7em;margin-top:4px}
+
+/* Tamaño de letra */
+.letras{display:grid;gap:14px;margin-top:18px}
+.letra{justify-content:flex-start;text-align:left;border-color:var(--line);background:var(--card);min-height:84px}
+.letra[aria-pressed=true]{border-color:var(--ink);background:#fff}
+.letra[aria-pressed=true]::after{content:"✓";margin-left:auto;color:var(--verde);font-size:1.3em}
+
+/* Pantallas que todavía no están hechas */
+.pronto{text-align:center;padding:20px 0}
+.pronto .ico{font-size:4em;line-height:1.2}

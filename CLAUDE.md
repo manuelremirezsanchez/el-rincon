@@ -7,14 +7,13 @@
 - No busco ganar dinero: quiero ayudar a personas mayores y aprender. Coste: 0 € (todo gratis).
 - Uso limitado de Claude: trabaja por bloques pequeños y terminados.
 
-## Qué es la app
-Web para personas mayores (publicada en GitHub Pages: https://manuelremirezsanchez.github.io/el-rincon/).
-Ahora tiene: comprobador de mensajes y teléfonos sospechosos (semáforo, con reglas, sin IA), lecciones antiestafa, periódico con reto diario y racha, red social de ejemplo con avisos antiestafa, recuerdos, guías del móvil y botón «Pregúntale a tu nieto» (abre WhatsApp con la persona de confianza). Todo se guarda solo en el dispositivo (localStorage). Noticias y publicaciones son de ejemplo.
+## Qué es la app (rumbo decidido el 11/12/2026)
+NO es una web de ciberseguridad: es **la web de inicio para mayores y personas que se manejan poco con la tecnología**. Sirve para jugar, llamar a la familia, aprender a usar el móvil y, además, protegerse de engaños. Nombre: **El Rincón**. Publicada en GitHub Pages (https://manuelremirezsanchez.github.io/el-rincon/), que sale de la rama `main`. Todo se guarda solo en el dispositivo (localStorage, claves `rincon.*`).
 
 ## Estructura
-- index.html: todas las pantallas (se navega con #inicio, #fiar, #fiar-tel, #aprende, #periodico, #gente, #recuerdos, #movil).
-- css/estilos.css, js/app.js.
-- datos/*.js: contenido editable (lecciones, retos, guías, preguntas de recuerdos, ejemplos). Se cargan como scripts (window.RINCON) para que funcione también abriendo el archivo sin servidor.
+- index.html + css/rincon.css + js/rincon.js: **versión 2** (pantalla de inicio y primera configuración). Cada pantalla es una función en `P` dentro de js/rincon.js; la dirección (#inicio, #llamar, #jugar, #mas, #familia, #bienvenida, #nombre, #gustos, #personas, #letra) dice cuál se ve.
+- antes.html + css/estilos.css + js/app.js: **versión 1**, guardada sin borrar. Las secciones que aún no están rehechas (¿Es un engaño?, Aprender, Noticias, Recuerdos) abren antes.html#fiar, #movil, #periodico, #recuerdos. Ojo: la versión 1 habla de «tú».
+- datos/*.js: contenido editable de la versión 1 (lecciones, retos, guías, preguntas de recuerdos, ejemplos), cargado como scripts (window.RINCON).
 - docs/plan.md: plan por bloques.
 
 ## LO MÁS IMPORTANTE: primera prueba real (11/12/2026)
@@ -31,13 +30,20 @@ Conclusión: hay demasiadas cosas a la vez y le pide aprender algo nuevo. La ayu
 4. No hace falta «aprender» la app: tiene que entenderse sin explicaciones.
 5. Seguridad: nunca pedir datos bancarios; el comprobador orienta, no garantiza, y siempre anima a preguntar a la persona de confianza.
 
-## Versión 2 (lo siguiente)
-- Pantalla de inicio con 3 botones enormes y casi sin texto: [Su juego favorito] · «¿Es un engaño?» · «Llamar a [persona de confianza]». El resto, escondido o fuera por ahora.
-- Configuración la primera vez, hecha con un familiar: elegir juegos favoritos y persona de confianza.
-- Juegos clásicos que conocen (empezar por 2-3: brisca, parchís o dominó, sopa de letras, refranes, bingo…). Cartas/fichas grandes y diseño propio.
-- Entre partidas, una pregunta rápida: un mensaje falso real y «¿Esto es un engaño? Sí / No».
-- «¿Es un engaño?» en un solo paso, respuesta en grande con semáforo y botón de llamar.
-- Antes de programar, proponme el diseño y espera a que lo apruebe.
+## Versión 2: decisiones tomadas con Manuel (11/12/2026)
+- **Trato:** de usted, con cariño, como un vecino de toda la vida. Frases cortas. Nunca «configuración», «error» ni palabras técnicas.
+- **Secciones:** Jugar, Llamar, ¿Es un engaño?, Aprender el móvil, Noticias, Recuerdos. Más adelante: el tiempo, recordatorios de pastillas/citas.
+- **Inicio:** máximo 4 botones enormes que elige cada persona + «Más cosas» con el resto + enlace pequeño «Para la familia».
+- **Primera vez:** «¿Está con alguien que le ayude?». Acompañado → 4 pasos (nombre, qué le gusta, a quién llamar, tamaño de letra). Solo → solo el tamaño de letra y valores por defecto; un familiar lo completa luego desde «Para la familia».
+- **Llamar:** hasta 6 personas, botones grandes, llamada de teléfono normal (no WhatsApp). Fotos de cada persona en el bloque 2.
+- **Voz:** botón «🔊 Escuchar» siempre arriba a la derecha; lee la pantalla solo al pulsarlo. Volver siempre arriba a la izquierda.
+- **Juegos, de menos a más:** Refranes → Parejas → Sopa de letras → (más adelante brisca, dominó…).
+- **Motivación (que quieran entrar y recomendarla):** estrellas por partida que nunca se pierden; una planta que crece con ellas (🌱→🌷→🌳) en el inicio; racha de días con mensaje amable, sin regañar; sorpresa diaria (refrán del día, pregunta del día); botón «📲 Retar a un amigo» que abre WhatsApp con un mensaje y el enlace.
+- **Entre partidas:** a veces, «¿Esto es un engaño? Sí / No» con un mensaje falso real (como mucho una vez al día, se puede saltar).
+- **Noticias automáticas:** un robot de GitHub (GitHub Actions) recoge cada mañana titulares de fuentes públicas (p. ej. RTVE), quita sucesos y guarda titular + frase + enlace. Si falla, se ven las del día anterior.
+- **Sin mantenimiento:** Manuel no quiere estar pendiente a diario → contenido preparado para un año y todo automático.
+- **Solo España** por ahora. Manuel tiene **3 personas mayores** para probar.
+- Antes de programar algo nuevo, proponer el diseño y esperar a que Manuel lo apruebe.
 
 ## Pruebas con mayores
 Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU móvil, sin explicarle nada, observando qué pulsa. Preguntarle también si alguna vez le han intentado engañar.

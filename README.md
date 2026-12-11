@@ -1,6 +1,6 @@
 # El Rincón
 
-Aplicación web para personas mayores: comprobar si un mensaje o un teléfono es de fiar, aprender a protegerse de las estafas, un periódico diario con reto, una red social con avisos antiestafa, recuerdos para la familia y guías para usar el móvil.
+Web de inicio para personas mayores y para quien se maneja poco con la tecnología: juegos, llamar a la familia, aprender a usar el móvil y protegerse de engaños. Todo en grande y fácil.
 
 **Estado:** prototipo en desarrollo. Las noticias y publicaciones son de ejemplo.
 
@@ -8,11 +8,9 @@ Aplicación web para personas mayores: comprobar si un mensaje o un teléfono es
 
 | Carpeta | Qué contiene |
 |---|---|
-| `index.html` | La página principal (la estructura de todas las pantallas) |
-| `css/estilos.css` | El diseño: colores, letra, botones |
-| `js/app.js` | El funcionamiento: navegación, comprobador, reto, red social… |
+| `index.html`, `css/rincon.css`, `js/rincon.js` | Versión 2: pantalla de inicio y primera configuración |
+| `antes.html`, `css/estilos.css`, `js/app.js` | Versión 1, guardada. Algunas secciones aún se abren desde aquí |
 | `datos/` | El contenido que se puede cambiar sin tocar el código: lecciones, retos, guías, preguntas de recuerdos y ejemplos |
-| `img/` | Iconos e imágenes |
 | `docs/` | Notas y plan del proyecto |
 
 ## Cómo probarla en el ordenador

@@ -1,6 +1,21 @@
 # Plan de desarrollo de El Rincón
 
-Antes de lanzarla al público, la app se desarrolla por bloques y se enseña a 2 o 3 personas mayores cada cierto tiempo.
+Antes de lanzarla al público, la app se desarrolla por bloques y se enseña a 3 personas mayores cada cierto tiempo.
+
+## Versión 2 (desde el 11/12/2026)
+
+| Bloque | Qué se hace | Probar con mayores | Estado |
+|---|---|---|---|
+| 1 | Nueva pantalla de inicio, primera configuración (acompañado/solo), esconder la versión 1 | — | Hecho |
+| 2 | Llamar, con fotos grandes de cada persona | — | Pendiente |
+| 3 | Refranes + estrellas + planta + racha + «Retar a un amigo» | Sí (primera prueba) | Pendiente |
+| 4 | «¿Es un engaño?» en un paso + pregunta entre partidas | — | Pendiente |
+| 5 | Parejas | Sí | Pendiente |
+| 6 | Aprender (guías «¿Cómo hago…?», un paso por pantalla) | Sí | Pendiente |
+| 7 | Noticias automáticas (robot de GitHub cada mañana) | — | Pendiente |
+| 8 | Sopa de letras | Sí | Pendiente |
+
+## Versión 1 (plan anterior, como referencia)
 
 | Bloque | Qué se hace | Estado |
 |---|---|---|
