@@ -8,8 +8,9 @@ Antes de lanzarla al público, la app se desarrolla por bloques y se enseña a 3
 |---|---|---|---|
 | 1 | Nueva pantalla de inicio, primera configuración (acompañado/solo), esconder la versión 1 | — | Hecho |
 | 2 | «¿Es un engaño?» rehecho: reglas ampliadas, dirección de correo, un solo paso | — | Hecho |
+| 2b | Comprobador ampliado por tipos de engaño + 5 estilos (A–E) | — | Hecho |
 | 3 | Refranes + estrellas + planta + racha + «Retar a un amigo» | Sí (primera prueba) | Pendiente |
-| 4 | Camino de Aprender (tipo Duolingo): Android/iPhone, test de nivel y nivel 1 | Sí | Pendiente |
+| 4 | Camino de Aprender (tipo Duolingo): Android/iPhone, test de nivel, niveles 1 (Lo básico) y 2 (WhatsApp) | Sí | Hecho (faltan niveles 3–5) |
 | 5 | Noticias (una por pantalla) + el tiempo + la radio | — | Pendiente |
 | 6 | Contar mi vida (grabar la voz y mandarla a la familia) | Sí | Pendiente |
 | 7 | Fotos en Llamar, Parejas, Sopa de letras, más niveles del camino, funciones que se desbloquean | Sí | Pendiente |

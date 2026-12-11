@@ -73,7 +73,7 @@ if(!hayVoz)$('escuchar').hidden=true;
 $('escuchar').onclick=function(){
   /* Lee lo que hay en la pantalla: el título, los textos y lo que dice cada botón */
   var partes=[];
-  app.querySelectorAll('h1,h2,p,li,label,a.grande,a.llamada,button:not(.familia)').forEach(function(el){
+  app.querySelectorAll('h1,h2,p,li,label,a.tj,a.llamada,.globo,button:not(.familia):not(.nodo)').forEach(function(el){
     if(el.closest('[hidden]'))return;
     var t=(el.getAttribute('aria-label')||el.innerText||'').trim();
     if(t)partes.push(t.replace(/\n+/g,'. '));
@@ -368,8 +368,178 @@ P.resultado=function(){
   }};
 };
 
-/* Aprender el móvil: el camino llega en el siguiente bloque; mientras, las guías de antes */
-P.aprender=function(){location.replace('antes.html#movil');return null};
+/* ---------- Aprender el móvil (estilo Duolingo) ----------
+   Progreso guardado en rincon.aprender: {movil, test, hechas:{id:'hecha'|'sabida'}, racha:{n,dia}}
+   y las estrellas en rincon.estrellas (se compartirán con los juegos). */
+var CAMINO=(window.RINCON&&RINCON.camino)||[];
+var TEST=(window.RINCON&&RINCON.testMovil)||[];
+var progreso=function(){var a=st.get('aprender',{});a.hechas=a.hechas||{};a.racha=a.racha||{n:0,dia:''};return a};
+var guardarProgreso=function(a){st.set('aprender',a)};
+var diaDe=function(d){return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+var hoyK=function(){return diaDe(new Date())};
+var ayerK=function(){var d=new Date();d.setDate(d.getDate()-1);return diaDe(d)};
+var rachaActual=function(a){return (a.racha.dia===hoyK()||a.racha.dia===ayerK())?a.racha.n:0};
+var lecciones=function(){var l=[];CAMINO.forEach(function(n,ni){if(!n.pronto)n.lecciones.forEach(function(x){x.nivel=ni;l.push(x)})});return l};
+var siguiente=function(a){var l=lecciones();for(var i=0;i<l.length;i++)if(!a.hechas[l[i].id])return l[i];return null};
+var pasosDe=function(lec,a){return lec.pasos||lec[a.movil==='iphone'?'iphone':'android']||[]};
+var nombreTrato=function(){return cfg&&cfg.nombre?', '+esc(cfg.nombre):''};
+
+P.aprender=function(){
+  var a=progreso();
+  if(!a.movil){location.replace('#aprender-movil');return null}
+  if(!a.test){location.replace('#aprender-test');return null}
+  var sig=siguiente(a),racha=rachaActual(a),estrellas=st.get('estrellas',0);
+  var hoyHecha=a.racha.dia===hoyK();
+  var idSig=sig?sig.id:null,bloqueada=false,cont=0;
+  var camino=CAMINO.map(function(n){
+    var cab='<h2 class="nivel"><span aria-hidden="true">'+n.ico+'</span> '+esc(n.t)+(n.pronto?' <small>Muy pronto</small>':'')+'</h2>';
+    var nodos=n.lecciones.map(function(l){
+      var pos=['0%','18%','32%','18%'][cont++%4],estado;
+      if(n.pronto)estado='pronto';
+      else if(a.hechas[l.id])estado=a.hechas[l.id];
+      else if(l.id===idSig){estado='actual';bloqueada=true}
+      else estado='cerrada';
+      var ico=estado==='hecha'||estado==='sabida'?'✓':estado==='actual'?l.ico:'🔒';
+      return '<button type="button" class="nodo '+estado+'" style="margin-left:'+pos+'" data-l="'+(l.id||'')+'" data-e="'+estado+'"><span class="bola" aria-hidden="true">'+ico+'</span><span class="nt">'+esc(l.t)+(estado==='actual'?'<small>¡Empiece aquí!</small>':estado==='sabida'?'<small>Ya lo sabe</small>':'')+'</span></button>';
+    }).join('');
+    return '<section class="tramo'+(n.pronto?' pronto-tramo':'')+'">'+cab+'<div class="nodos">'+nodos+'</div></section>';
+  }).join('');
+  return {volver:'#inicio',html:
+    '<h1>Aprender el móvil</h1>'+
+    '<div class="marcador"><span>⭐ '+estrellas+' estrellas</span><span>🔥 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span></div>'+
+    (sig?'<div class="hoy-tarjeta"><p class="lee">'+(hoyHecha?'¡Hoy ya ha aprendido algo! ¿Una más?':'Su lección de hoy:')+'</p><h2><span aria-hidden="true">'+sig.ico+'</span> '+esc(sig.t)+'</h2><button type="button" class="pri ancho grande-btn" data-empezar="'+sig.id+'">Empezar →</button></div>'
+        :'<div class="hoy-tarjeta"><h2>🏆 ¡Ha terminado todas las lecciones!</h2><p>Muy pronto habrá más.</p></div>')+
+    '<div id="msg" aria-live="polite"></div>'+
+    '<div class="camino">'+camino+'</div>'+
+    '<div class="pila"><a class="btn ancho suave-btn" href="#aprender-movil">📱 Cambiar de móvil (ahora: '+(a.movil==='iphone'?'iPhone':'Android')+')</a>'+
+    '<a class="btn ancho suave-btn" href="#aprender-test">🔁 Repetir las preguntas del principio</a></div>',
+    luego:function(){
+      app.onclick=function(e){
+        var em=e.target.closest('[data-empezar]');if(em){abrirLeccion(em.dataset.empezar);return}
+        var n=e.target.closest('.nodo');if(!n)return;
+        var est=n.dataset.e;
+        if(est==='cerrada'){$('msg').innerHTML='<p class="aviso">🔒 Esta lección se abre al terminar la anterior.</p>';return}
+        if(est==='pronto'){$('msg').innerHTML='<p class="aviso">Estas lecciones llegan muy pronto.</p>';return}
+        abrirLeccion(n.dataset.l);
+      };
+    }};
+};
+
+/* ¿Qué móvil tiene? */
+P['aprender-movil']=function(){
+  return {volver:'#aprender',html:
+    '<h1>¿Qué móvil tiene?</h1>'+
+    '<p>Así le explicamos los pasos de su móvil.</p>'+
+    '<div class="eleccion">'+
+      '<button type="button" class="btn movil" data-m="android"><span class="ico" aria-hidden="true">🤖</span><span><b>Android</b><small>Samsung, Xiaomi, Motorola, Oppo, Realme…</small></span></button>'+
+      '<button type="button" class="btn movil" data-m="iphone"><span class="ico" aria-hidden="true">🍎</span><span><b>iPhone</b><small>Tiene una manzana dibujada detrás</small></span></button>'+
+      '<button type="button" class="btn movil" id="nose"><span class="ico" aria-hidden="true">🤔</span><span><b>No lo sé</b></span></button>'+
+    '</div><div id="msg" aria-live="polite"></div>',
+    luego:function(){
+      app.onclick=function(e){
+        var b=e.target.closest('[data-m]');
+        if(b){var a=progreso();a.movil=b.dataset.m;guardarProgreso(a);location.hash='#aprender';return}
+        if(e.target.closest('#nose'))$('msg').innerHTML='<p class="bien">Dele la vuelta al móvil. Si ve una manzana mordida, es un iPhone. Si no, es Android.</p>';
+      };
+    }};
+};
+
+/* Las preguntas del principio, una por pantalla */
+var respuestasTest=[];
+P['aprender-test']=function(){respuestasTest=[];location.replace('#pregunta');return null};
+P.pregunta=function(){
+  var i=respuestasTest.length;
+  if(i>=TEST.length){
+    var a=progreso();
+    Object.keys(a.hechas).forEach(function(k){if(a.hechas[k]==='sabida')delete a.hechas[k]});
+    var sabe=0;
+    TEST.forEach(function(q,j){if(respuestasTest[j]){sabe++;q.sabe.forEach(function(id){if(!a.hechas[id])a.hechas[id]='sabida'})}});
+    a.test=true;guardarProgreso(a);
+    var sig=siguiente(a);
+    return {volver:'#aprender',html:
+      '<div class="fiesta"><div class="grande-ico" aria-hidden="true">🎉</div>'+
+      '<h1>¡Muy bien'+nombreTrato()+'!</h1>'+
+      '<p>'+(sabe?'Ya sabe hacer '+sabe+(sabe===1?' cosa':' cosas')+' de la lista. Esas las hemos marcado.':'Empezamos desde el principio, poco a poco.')+'</p>'+
+      (sig?'<p>Su primera lección: <b>'+esc(sig.t)+'</b></p>':'')+'</div>'+
+      '<div class="pila"><a class="btn pri ancho grande-btn" href="#aprender">Ver mi camino →</a></div>'};
+  }
+  var q=TEST[i];
+  return {volver:i?'#pregunta':'#aprender',html:
+    '<p class="paso">Pregunta '+(i+1)+' de '+TEST.length+'</p>'+
+    '<div class="barra-progreso"><span style="width:'+Math.round(i/TEST.length*100)+'%"></span></div>'+
+    '<div class="grande-ico" aria-hidden="true">'+q.ico+'</div>'+
+    '<h1 class="centro">'+esc(q.q)+'</h1>'+
+    '<div class="pila"><button type="button" class="pri ancho grande-btn" data-r="1">👍 Sí, sé hacerlo</button>'+
+    '<button type="button" class="btn ancho grande-btn" data-r="0">🙋 No, todavía no</button></div>',
+    luego:function(){
+      app.onclick=function(e){var b=e.target.closest('[data-r]');if(!b)return;respuestasTest.push(b.dataset.r==='1');mostrar()};
+      $('volver').onclick=function(e){if(respuestasTest.length){e.preventDefault();respuestasTest.pop();mostrar()}};
+    }};
+};
+
+/* Una lección: un paso por pantalla, luego «pruébelo usted» */
+var leccion={id:null,paso:0};
+var abrirLeccion=function(id){leccion={id:id,paso:0};if(location.hash==='#leccion')mostrar();else location.hash='#leccion'};
+var buscarLeccion=function(id){return lecciones().filter(function(l){return l.id===id})[0]};
+P.leccion=function(){
+  var lec=buscarLeccion(leccion.id);
+  if(!lec){location.replace('#aprender');return null}
+  var a=progreso(),pasos=pasosDe(lec,a),total=pasos.length+1,i=leccion.paso;
+  var barra='<div class="barra-progreso"><span style="width:'+Math.round(i/total*100)+'%"></span></div>';
+  if(i<pasos.length){
+    return {volver:'#aprender',html:barra+
+      '<p class="paso">'+esc(lec.t)+' · Paso '+(i+1)+' de '+pasos.length+'</p>'+
+      '<div class="grande-ico" aria-hidden="true">'+lec.ico+'</div>'+
+      '<h2 class="paso-texto">'+esc(pasos[i])+'</h2>'+
+      '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">Siguiente →</button>'+
+      (i?'<button type="button" class="btn ancho" id="ant">← Paso anterior</button>':'')+'</div>',
+      luego:function(){
+        $('sig').onclick=function(){leccion.paso++;mostrar()};
+        if($('ant'))$('ant').onclick=function(){leccion.paso--;mostrar()};
+      }};
+  }
+  var p1=cfg&&cfg.personas&&cfg.personas[0];
+  return {volver:'#aprender',html:barra+
+    '<div class="grande-ico" aria-hidden="true">✋</div>'+
+    '<h1 class="centro">Ahora pruébelo usted en su móvil</h1>'+
+    '<p class="centro lee"><b>'+esc(lec.probar)+'</b></p>'+
+    '<p class="centro suave">Cuando termine, vuelva aquí.</p>'+
+    '<h2 class="centro" style="margin-top:20px">¿Lo ha conseguido?</h2>'+
+    '<div class="pila"><button type="button" class="pri ancho grande-btn" id="si">✅ Sí, lo he conseguido</button>'+
+    '<button type="button" class="btn ancho grande-btn" id="ayuda">🙋 Necesito ayuda</button>'+
+    '<button type="button" class="btn ancho" id="otra">🔁 Ver los pasos otra vez</button></div>'+
+    '<div id="ayuda-caja" hidden><div class="hoy-tarjeta"><p class="lee"><b>No pasa nada.</b> Aprender lleva su tiempo.</p>'+
+      (p1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true">📞</span><span>Pedir ayuda a '+esc(p1.n)+'</span></a>':'<p>Pida a alguien de su familia que le eche una mano.</p>')+
+    '</div></div>',
+    luego:function(){
+      $('si').onclick=function(){terminarLeccion(lec)};
+      $('ayuda').onclick=function(){$('ayuda-caja').hidden=false;$('ayuda-caja').scrollIntoView({behavior:'smooth'})};
+      $('otra').onclick=function(){leccion.paso=0;mostrar()};
+    }};
+};
+var ultimaTerminada=null;
+var terminarLeccion=function(lec){
+  var a=progreso(),nueva=a.hechas[lec.id]!=='hecha';
+  a.hechas[lec.id]='hecha';
+  var hoy=hoyK();
+  if(a.racha.dia!==hoy){a.racha.n=(a.racha.dia===ayerK()?a.racha.n:0)+1;a.racha.dia=hoy}
+  guardarProgreso(a);
+  if(nueva)st.set('estrellas',st.get('estrellas',0)+3);
+  ultimaTerminada={lec:lec,nueva:nueva};
+  location.hash='#bien';
+};
+P.bien=function(){
+  if(!ultimaTerminada){location.replace('#aprender');return null}
+  var a=progreso(),sig=siguiente(a),r=rachaActual(a);
+  return {volver:'#aprender',html:
+    '<div class="fiesta"><div class="estrellas-fiesta" aria-hidden="true"><span>⭐</span><span>⭐</span><span>⭐</span></div>'+
+    '<h1>¡Muy bien'+nombreTrato()+'!</h1>'+
+    '<p>'+(ultimaTerminada.nueva?'Ha ganado 3 estrellas.':'Ha repasado la lección.')+' Ya tiene '+st.get('estrellas',0)+' ⭐</p>'+
+    '<p>🔥 '+(r===1?'¡Primer día aprendiendo!':r+' días seguidos aprendiendo. ¡Siga así!')+'</p></div>'+
+    '<div class="pila">'+(sig?'<button type="button" class="pri ancho grande-btn" id="seguir">Siguiente lección: '+esc(sig.t)+' →</button>':'')+
+    '<a class="btn ancho" href="#aprender">Ver mi camino</a><a class="btn ancho" href="#inicio">Volver al inicio</a></div>',
+    luego:function(){if($('seguir'))$('seguir').onclick=function(){abrirLeccion(sig.id)}}};
+};
 
 /* Jugar (los juegos llegan en el bloque 3) */
 P.jugar=function(){
@@ -388,6 +558,7 @@ var mostrar=function(){
   if(id!=='estilo')ponerTema(cfg&&cfg.tema);
   var v=P[id]();
   if(!v)return; /* la pantalla ha mandado a otra */
+  app.onclick=null;$('volver').onclick=null;
   app.innerHTML=v.html;
   var volver=$('volver');
   volver.classList.toggle('si',!v.sinVolver);
