@@ -530,3 +530,60 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* El botón Escuchar late suave hasta que se usa por primera vez */
 .escuchar.invita{animation:late 1.8s ease-in-out infinite}
 @keyframes late{0%,100%{box-shadow:0 0 0 0 #ffb70300}50%{box-shadow:0 0 0 7px #ffb703aa}}
+
+/* ======== Vida (js/alegria.js) ======== */
+/* Botones que se hunden un poco al tocarlos, como uno de verdad */
+.btn,.tj,.juego,.llamada,button,.sorpresa{transition:transform .08s ease}
+.btn:active,.tj:active,.juego:active,.llamada:active,button:active,.sorpresa:active{transform:scale(.97)}
+/* La planta del inicio se mece */
+.tira-planta{display:inline-block;transform-origin:50% 100%;animation:mecer 3.5s ease-in-out infinite}
+@keyframes mecer{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+/* La frase del día */
+.frase-dia{margin:14px 0 0!important;padding:12px 16px;border-radius:16px;background:#fff;border:2px solid #e6dcc8;font-weight:700;line-height:1.35;color:#2b2b2b!important;text-align:center}
+/* Cielo del estilo Ilustrado según la hora */
+[data-tema=b] .cab{overflow:hidden;transition:background .6s}
+[data-tema=b] .cab>h1,[data-tema=b] .cab>p{position:relative;z-index:2}
+[data-tema=b] .cab[data-momento=tarde]{background:linear-gradient(#ffe2b8,#fff4e2)}
+[data-tema=b] .cab[data-momento=atardecer]{background:linear-gradient(#f9b88f,#fde3c8)}
+[data-tema=b] .cab[data-momento=noche]{background:linear-gradient(#17284a,#2f4a7a)}
+[data-tema=b] .cab[data-momento=noche] h1,[data-tema=b] .cab[data-momento=noche] p,[data-tema=b] .cab[data-momento=noche] .frase-dia{color:#fff!important}
+[data-tema=b] .cab[data-momento=noche] .colina path{fill:#3f6b4a}
+[data-tema=b] .cab[data-momento=noche] .ventana{fill:#ffd25a}
+[data-tema=b] .cab[data-clima=lluvia]:not([data-momento=noche]),[data-tema=b] .cab[data-clima=nubes]:not([data-momento=noche]){background:linear-gradient(#cdd8e1,#eef2f5)}
+[data-tema=b] .cab[data-clima=nieve]:not([data-momento=noche]){background:linear-gradient(#dfe8f0,#f7fafc)}
+.v-cielo{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+[data-tema=b] .paisaje{z-index:1}
+.v-sol{position:absolute;right:9%;bottom:30px;width:44px;height:44px;border-radius:50%;background:radial-gradient(#ffe066,#ffb703);box-shadow:0 0 0 8px #ffd16633,0 0 26px #ffb70399;animation:latir 4s ease-in-out infinite}
+.cab[data-momento=tarde] .v-sol,.cab[data-momento=atardecer] .v-sol{background:radial-gradient(#ffcf70,#ff8a3d);bottom:22px}
+@keyframes latir{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.v-luna{position:absolute;right:10%;bottom:34px;width:36px;height:36px;border-radius:50%;box-shadow:-9px 4px 0 0 #fff4c2;transform:rotate(-20deg)}
+.v-estrella{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:titilar 2.6s ease-in-out infinite}
+@keyframes titilar{0%,100%{opacity:.25}50%{opacity:1}}
+.v-nube{position:absolute;height:22px;border-radius:20px;background:#fff;opacity:.85;box-shadow:16px -10px 0 4px #fff,34px 0 0 0 #fff}
+.v-nube.n1{width:44px;right:22%;bottom:52px;animation:nube 30s linear infinite alternate}
+.v-nube.n2{width:34px;right:58%;bottom:64px;opacity:.65;animation:nube 40s linear infinite alternate-reverse}
+.cab[data-momento=noche] .v-nube{background:#8fa0bd;box-shadow:16px -10px 0 4px #8fa0bd,34px 0 0 0 #8fa0bd}
+@keyframes nube{to{transform:translateX(40px)}}
+.v-gota{position:absolute;top:-12px;width:2px;height:13px;border-radius:2px;background:#4a7fae;opacity:.7;animation:caer linear infinite}
+@keyframes caer{to{transform:translateY(260px)}}
+.v-copo{position:absolute;top:-14px;color:#fff;font-size:15px;text-shadow:0 0 3px #4f7ea8,0 0 1px #4f7ea8;font-style:normal;animation:nevar linear infinite}
+@keyframes nevar{0%{transform:translate(0,0)}50%{transform:translate(10px,130px)}100%{transform:translate(-6px,260px)}}
+.v-hoja{position:absolute;top:-20px;font-style:normal;font-size:15px;animation:hoja 9s linear infinite;opacity:0}
+@keyframes hoja{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:1}100%{opacity:0;transform:translate(-30px,240px) rotate(300deg)}}
+.v-florecilla{position:absolute;bottom:4px;font-style:normal;font-size:14px}
+.v-guirnalda{position:absolute;left:0;right:0;top:0;width:100%;height:26px}
+.v-bombilla{animation:bombilla 1.8s ease-in-out infinite}
+.v-bombilla.b0{fill:#ff4d6d}.v-bombilla.b1{fill:#ffd23f;animation-delay:.45s}.v-bombilla.b2{fill:#3a86ff;animation-delay:.9s}.v-bombilla.b3{fill:#2ec4b6;animation-delay:1.35s}
+@keyframes bombilla{0%,100%{opacity:1}50%{opacity:.35}}
+/* Confeti de celebración */
+.confeti{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.confeti i{position:absolute;top:-16px;width:10px;height:14px;border-radius:2px;animation:confeti ease-in forwards}
+@keyframes confeti{0%{transform:translate(0,0) rotate(0);opacity:1}85%{opacity:1}100%{transform:translate(var(--lado),105vh) rotate(var(--giro));opacity:0}}
+/* La sorpresa del día */
+.sorpresa{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:14px 16px;border:3px dashed #f2a93b;border-radius:18px;background:#fff7e6;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.sorpresa .s-ico{font-size:2em;flex:none}
+.sorpresa:not(.vista)[data-paso="0"] .s-ico{animation:regalo 2.4s ease-in-out infinite}
+@keyframes regalo{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-12deg)}90%{transform:rotate(12deg)}95%{transform:rotate(-6deg)}}
+.sorpresa .s-txt{display:flex;flex-direction:column;gap:4px}
+.sorpresa small{font-size:.8em;color:#5a4a2a}
+.sorpresa .s-sol{font:900 1.15em var(--titulo);color:#c2410c}

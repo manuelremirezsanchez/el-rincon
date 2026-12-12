@@ -152,7 +152,7 @@ var botonSeccion=function(id,i){
 };
 /* La cabecera de la pantalla de inicio en cada estilo */
 var PAISAJE='<div class="paisaje" aria-hidden="true"><svg class="colina" viewBox="0 0 390 40" preserveAspectRatio="none"><path d="M0 24q60-30 130-8t130-6 130 4v26H0z" fill="#9fd39b"/></svg>'+
-  '<svg class="casas" viewBox="0 0 150 72" width="150" height="72"><rect x="10" y="30" width="46" height="42" fill="#fff4dc"/><path d="M4 32l29-24 29 24z" fill="#d9774a"/><rect x="26" y="50" width="14" height="22" fill="#a86a3c"/><rect x="74" y="40" width="36" height="32" fill="#fde7c4"/><path d="M69 42l23-18 23 18z" fill="#c4643a"/><rect x="84" y="48" width="10" height="10" fill="#7fb7e0"/></svg>'+
+  '<svg class="casas" viewBox="0 0 150 72" width="150" height="72"><rect x="10" y="30" width="46" height="42" fill="#fff4dc"/><path d="M4 32l29-24 29 24z" fill="#d9774a"/><rect x="26" y="50" width="14" height="22" fill="#a86a3c"/><rect x="74" y="40" width="36" height="32" fill="#fde7c4"/><path d="M69 42l23-18 23 18z" fill="#c4643a"/><rect class="ventana" x="84" y="48" width="10" height="10" fill="#7fb7e0"/></svg>'+
   '<svg class="flor" viewBox="0 0 44 50" width="44" height="50"><path d="M22 50V22" stroke="#3f7d43" stroke-width="4"/><path d="M22 32c0-14-10-20-20-18 1 10 9 17 20 18z" fill="#6bb36b"/><path d="M22 28c0-13 10-20 20-18-1 10-9 16-20 18z" fill="#4e9a52"/><circle cx="22" cy="14" r="7" fill="#ff8fa3"/></svg></div>';
 var cabecera=function(){
   var tema=cfg.tema||'b',nom=cfg.nombre;
@@ -161,7 +161,7 @@ var cabecera=function(){
   if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1><p class="pastillas"><span>🌱 Su planta le espera</span></p></div>';
   if(tema==='d')return '<div class="cab"><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div>';
   if(tema==='e')return '<div class="cab"><span class="rosa">'+icono('rosa',56)+'</span><span><b>Rosa</b><small>Su vecina de El Rincón</small></span></div>'+
-    '<div class="globo">¡'+saludo+'! 🌞</div><div class="globo">¿Qué le apetece hacer?</div>';
+    '<div class="globo">¡'+saludo+'! '+(new Date().getHours()>=21||new Date().getHours()<7?'🌙':'🌞')+'</div><div class="globo">¿Qué le apetece hacer?</div>';
   return '<div class="cab"><div><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div><span class="planta">'+icono('planta',80)+'</span></div>';
 };
 

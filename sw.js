@@ -1,7 +1,7 @@
 /* El Rincón — funcionar sin internet.
    Siempre intenta traer lo más nuevo de internet; si no hay conexión, usa la copia guardada. */
 var CACHE='rincon-v1';
-var BASICO=['./','index.html','css/rincon.css','js/rincon.js','js/engano.js','js/juegos.js','js/practica.js','js/dia.js','js/familia.js',
+var BASICO=['./','index.html','css/rincon.css','js/rincon.js','js/engano.js','js/juegos.js','js/practica.js','js/dia.js','js/familia.js','js/alegria.js','datos/sorpresas.js','datos/ia.js',
   'datos/camino.js','datos/juegos.js','datos/vida.js','manifest.webmanifest','img/icono/192.png','img/temas/a.jpg','img/temas/b.jpg','img/temas/c.jpg','img/temas/d.jpg','img/temas/e.jpg'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(BASICO)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==CACHE}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
