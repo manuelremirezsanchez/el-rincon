@@ -36,3 +36,4 @@
 - Sin internet: avisos amables (📶) en vez de rojos en tiempo, noticias y radio.
 - «Más cosas»: dibujos algo menores, caben 6 secciones sin bajar con letra muy grande.
 - Panel de familia: recuerda hacer la copia de seguridad si hay cosas que perder y hace más de un mes.
+- El botón «🔊 Escuchar» late suave hasta que lo usan por primera vez.

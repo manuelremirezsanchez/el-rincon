@@ -527,3 +527,6 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* Más cosas: dibujos algo menores para que se vean más secciones sin bajar */
 [data-tema=b] .mas-cosas .tj .img{height:min(4.2em,max(12vh,72px))}
 [data-tema=b] .mas-cosas .tj .img svg{width:min(3.4em,max(9vh,56px));height:min(3.4em,max(9vh,56px))}
+/* El botón Escuchar late suave hasta que se usa por primera vez */
+.escuchar.invita{animation:late 1.8s ease-in-out infinite}
+@keyframes late{0%,100%{box-shadow:0 0 0 0 #ffb70300}50%{box-shadow:0 0 0 7px #ffb703aa}}

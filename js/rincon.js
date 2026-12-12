@@ -93,7 +93,9 @@ var leerPantalla=function(){
   });
   decir(partes.join('. '));
 };
-$('escuchar').onclick=leerPantalla;
+/* Hasta que lo usen la primera vez, el botón de Escuchar «late» un poco para que se vea */
+if(hayVoz&&!st.get('escuchado',false))$('escuchar').classList.add('invita');
+$('escuchar').onclick=function(){$('escuchar').classList.remove('invita');st.set('escuchado',true);leerPantalla()};
 
 /* ---------- Ayudas ---------- */
 var saludoHora=function(){var h=new Date().getHours();return h<13?'Buenos días':h<21?'Buenas tardes':'Buenas noches'};
