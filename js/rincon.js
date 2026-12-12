@@ -456,6 +456,46 @@ P.engano=function(){
       };
     }};
 };
+/* Segunda opinión con inteligencia artificial (opcional, solo si hay portero en datos/ia.js) */
+var IA_MAX_DIA=5;
+var iaQuedan=function(){var u=st.get('iaDia',{});return u.d===hoyK()?IA_MAX_DIA-u.n:IA_MAX_DIA};
+var iaHtml=function(){
+  var r=ultimo.ia;
+  if(!r)return '<button type="button" class="btn ancho" data-ia="preguntar">🤖 Pedir otra opinión a la inteligencia artificial</button>';
+  if(r==='confirmar')return '<p class="lee">El mensaje se enviará a Google para que su inteligencia artificial lo revise.</p>'+
+    '<p class="nota-ayuda">No lo envíe si lleva contraseñas, códigos o datos de su banco.</p>'+
+    '<div class="dos"><button type="button" class="btn pri" data-ia="enviar">Sí, enviar</button><button type="button" class="btn" data-ia="no">No</button></div>';
+  if(r==='pensando')return '<p class="lee centro">🤖 Pensando… <span class="ia-puntos" aria-hidden="true"></span></p>';
+  if(r.error)return '<p class="lee">🤖 '+esc(r.error)+'</p>';
+  var cab={timo:'🔴 La inteligencia artificial cree que es un timo',dudoso:'🟡 La inteligencia artificial tiene dudas',normal:'🤖 La inteligencia artificial no ve señales claras de timo'}[r.veredicto];
+  return '<div class="ia-opinion '+r.veredicto+'"><b>'+cab+'</b>'+
+    (r.explicacion?'<p>'+esc(r.explicacion)+'</p>':'')+(r.consejo?'<p><b>'+esc(r.consejo)+'</b></p>':'')+
+    (r.veredicto==='normal'?'<p>Aun así, si le piden dinero, códigos o datos, pregunte antes a su familia.</p>':'')+
+    '<p class="suave">La inteligencia artificial también se equivoca. Ante la duda, pregunte.</p></div>';
+};
+var iaPinta=function(){if($('ia'))$('ia').innerHTML=iaHtml()};
+var iaClic=function(e){
+  var b=e.target.closest('[data-ia]');if(!b)return;var q=b.dataset.ia;
+  if(q==='no'){ultimo.ia=null;iaPinta();return}
+  if(q==='preguntar'){
+    if(iaQuedan()<=0){ultimo.ia={error:'Por hoy ya no quedan más consultas. Mañana podrá volver a preguntar.'};iaPinta();return}
+    ultimo.ia='confirmar';iaPinta();return;
+  }
+  if(q!=='enviar')return;
+  ultimo.ia='pensando';iaPinta();
+  var u=st.get('iaDia',{});if(u.d!==hoyK())u={d:hoyK(),n:0};u.n++;st.set('iaDia',u);
+  var mio=ultimo,fallo=function(t){mio.ia={error:t};if(ultimo===mio)iaPinta()};
+  var cuerpo=JSON.stringify({texto:ultimo.texto,remitente:ultimo.remitente||''});
+  var ctl=window.AbortController?new AbortController():null;var reloj=setTimeout(function(){if(ctl)ctl.abort()},25000);
+  fetch(window.RINCON_IA,{method:'POST',headers:{'Content-Type':'application/json'},body:cuerpo,signal:ctl?ctl.signal:undefined})
+    .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d}})})
+    .then(function(x){
+      clearTimeout(reloj);
+      if(x.ok&&x.d&&x.d.veredicto){mio.ia=x.d;if(ultimo===mio)iaPinta();return}
+      fallo(x.d&&x.d.error==='limite'?'Hoy ya ha preguntado mucha gente. Pruebe mañana y, mientras, fíese del resultado de arriba.':'Ahora no ha podido contestar. Fíese del resultado de arriba y, ante la duda, pregunte.');
+    })
+    .catch(function(){clearTimeout(reloj);fallo('Ahora no ha podido contestar. Compruebe que tiene internet y, ante la duda, pregunte.')});
+};
 P.resultado=function(){
   if(!ultimo.texto&&!ultimo.remitente){location.replace('#engano');return null}
   var pinta=function(enInternet){
@@ -474,10 +514,12 @@ P.resultado=function(){
         (a.motivos.length?'<ul>'+a.motivos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'<p>No hemos encontrado las señales típicas de un engaño.</p>')+
         (a.datos.length?'<p><b>Además:</b></p><ul>'+a.datos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'')+
       '</details>'+
+      (window.RINCON_IA?'<div id="ia" class="ia-caja" aria-live="polite">'+iaHtml()+'</div>':'')+
       (a.color!=='verde'?'<a class="btn ancho ayuda017" href="tel:017"><span aria-hidden="true">🛟</span> Llamar al 017: ayuda gratis contra engaños por internet</a>':'')+
       '<p class="suave">Esto le orienta, pero no es seguro al cien por cien. Ante la duda, pregunte.</p>'+
       '<div class="pila"><a class="btn ancho" href="#engano" id="otro">🔄 Mirar otro mensaje</a></div>';
-    $('otro').onclick=function(){ultimo={texto:'',remitente:''}};
+    $('otro').onclick=function(){ultimo={texto:'',remitente:'',ia:null}};
+    if($('ia'))$('ia').onclick=iaClic;
     return a;
   };
   return {volver:'#engano',html:'',luego:function(){

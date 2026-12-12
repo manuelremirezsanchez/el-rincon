@@ -517,3 +517,10 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* Paso del nombre: se ve cómo le saludará la app */
 .saludo-previo{font:900 1.3em var(--titulo);background:#e9f6fc;border-radius:16px;padding:14px 18px;margin-top:6px;overflow-wrap:anywhere}
 .nota-ayuda{background:#fff4cc;border-left:8px solid #e0a800;border-radius:10px;padding:10px 14px;margin-top:14px}
+/* Segunda opinión con inteligencia artificial */
+.ia-caja{margin-top:18px}
+.ia-opinion{border-radius:16px;padding:14px 16px;background:#eef2ff;border-left:8px solid #5b3fa0}
+.ia-opinion.timo{background:#fde8eb;border-left-color:var(--rojo)}
+.ia-opinion.dudoso{background:#fff4cc;border-left-color:#e0a800}
+.ia-puntos::after{content:'';animation:puntos 1.2s steps(4) infinite}
+@keyframes puntos{0%{content:''}25%{content:'.'}50%{content:'..'}75%{content:'...'}}

@@ -70,6 +70,7 @@ Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU 
 
 ## Más adelante (no ahora)
 Red social real (mejor con grupos reales: hogar del jubilado, barrio), servidor (Supabase), IA en el comprobador (necesita función de servidor para guardar la clave), app instalable (PWA), privacidad y aviso legal.
+- **12/12/2026: IA (segunda opinión)** en el resultado del timo: botón «🤖 Pedir otra opinión…», avisa de que va a Google, 5 al día por móvil. La web llama a un «portero» (portero/portero.js, Cloudflare Worker gratis con la llave GEMINI_KEY en secreto). La dirección del portero va en datos/ia.js (vacía = sin botón). Guía para Manuel: docs/ia-paso-a-paso.md.
 - **12/12/2026:** el dibujo de Jugar es ahora un crucigrama con lápiz (prototipo 4 «Pasatiempos»; los otros 13 están en docs/logos-jugar*.png).
 - **12/12/2026:** botones por defecto del inicio: Jugar, Llamar, Clases del móvil, Noticias (quien tenía los de antes sin tocar pasa a estos). «Comprobar un mensaje» se llama «¿Este mensaje es un timo?» y queda en «Más cosas».
 - **12/12/2026:** los teléfonos se escriben con espacios solos (687 234 987). WhatsApp en el móvil se abre con `whatsapp://` (sin la página intermedia de wa.me, para que al volver se vea El Rincón); en Android, si no tiene WhatsApp, abre wa.me.
