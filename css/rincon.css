@@ -512,3 +512,5 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* Inicio: que los 4 botones quepan en la pantalla aunque la letra sea muy grande */
 [data-tema=b] .tj .img{height:min(5.4em,max(15vh,84px))}
 [data-tema=b] .tj .img svg{width:min(4.2em,max(11.5vh,64px));height:min(4.2em,max(11.5vh,64px))}
+/* Sin partir palabras con guiones en los botones grandes («men-saje» confunde) */
+.tj b,.tj small{-webkit-hyphens:manual;hyphens:manual}

@@ -70,4 +70,5 @@ Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU 
 
 ## Más adelante (no ahora)
 Red social real (mejor con grupos reales: hogar del jubilado, barrio), servidor (Supabase), IA en el comprobador (necesita función de servidor para guardar la clave), app instalable (PWA), privacidad y aviso legal.
+- **12/12/2026:** botones por defecto del inicio: Jugar, Llamar, Clases del móvil, Noticias (quien tenía los de antes sin tocar pasa a estos). «Comprobar un mensaje» se llama «¿Este mensaje es un timo?» y queda en «Más cosas».
 - **12/12/2026:** los teléfonos se escriben con espacios solos (687 234 987). WhatsApp en el móvil se abre con `whatsapp://` (sin la página intermedia de wa.me, para que al volver se vea El Rincón); en Android, si no tiene WhatsApp, abre wa.me.

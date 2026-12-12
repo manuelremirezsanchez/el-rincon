@@ -466,7 +466,7 @@ var REAL={
   bateria:function(){return navigator.getBattery?'<div class="pila"><button type="button" class="btn ancho grande-btn" id="r-bateria">🔋 ¿Cuánta batería tiene mi móvil?</button></div><div id="r-res" aria-live="polite"></div>':''},
   whatsapp:function(){var c=R.cfg(),p=c&&c.personas&&c.personas[0];return p?'<div class="pila"><a class="btn ancho grande-btn" target="_blank" rel="noopener" href="'+esc(R.whatsapp('¡Hola! Estoy aprendiendo a usar el móvil con El Rincón 😊',p.t))+'">💬 Abrir WhatsApp con el mensaje para '+esc(p.n)+'</a></div><p class="centro suave">Ya va escrito. Solo tiene que tocar la flecha para enviarlo.</p>':''},
   camara:function(){return '<div class="pila"><label class="btn ancho grande-btn">📷 Hacer una foto ahora<input type="file" accept="image/*" capture="environment" id="r-foto" hidden></label></div><div id="r-res" aria-live="polite"></div>'},
-  comprobar:function(){return '<div class="pila"><a class="btn ancho grande-btn" href="#engano">🔍 Abrir «Comprobar un mensaje»</a></div>'}
+  comprobar:function(){return '<div class="pila"><a class="btn ancho grande-btn" href="#engano">🔍 Abrir «¿Este mensaje es un timo?»</a></div>'}
 };
 var activarReal=function(){
   if($('r-sonido'))$('r-sonido').onclick=function(){tono(523,.5,.25);tono(659,.5,.25,.5);tono(784,.8,.25,1)};

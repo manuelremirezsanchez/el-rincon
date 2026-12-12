@@ -17,7 +17,7 @@ var copia=function(o){return JSON.parse(JSON.stringify(o))};
 var SECCIONES={
   jugar:    {t:'Jugar',               sub:'Refranes y juegos',          charla:'Jugar un rato',            c:'#e4572e',cl:'#ffe1cf',href:'#jugar'},
   llamar:   {t:'Llamar',              sub:'A su familia',               charla:'Llamar a mi familia',      c:'#2e9d57',cl:'#d6f0dc',href:'#llamar'},
-  engano:   {t:'Comprobar un mensaje',sub:'¿Es un engaño? Mírelo aquí', charla:'Comprobar un mensaje',     c:'#c8102e',cl:'#fde0e3',href:'#engano'},
+  engano:   {t:'¿Este mensaje es un timo?',sub:'Mírelo aquí antes de contestar', charla:'Mirar si un mensaje es un timo',     c:'#c8102e',cl:'#fde0e3',href:'#engano'},
   aprender: {t:'Clases del móvil',     sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',href:'#aprender'},
   noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',href:'#noticias'},
   radio:    {t:'Radio',               sub:'Poner la radio',             charla:'Poner la radio',           c:'#c2410c',cl:'#ffe4d1',href:'#radio'},
@@ -41,8 +41,10 @@ var MAX_INICIO=4, MAX_PERSONAS=6;
 var LETRAS=[{px:22,t:'Normal'},{px:26,t:'Grande'},{px:30,t:'Muy grande'}];
 
 /* ---------- Configuración guardada ---------- */
-var porDefecto=function(){return {nombre:'',gustos:['jugar','llamar','engano','aprender'],personas:[],fs:26,tema:'b'}};
+var porDefecto=function(){return {nombre:'',gustos:['jugar','llamar','aprender','noticias'],personas:[],fs:26,tema:'b'}};
 var cfg=st.get('cfg',null);
+/* 12/12/2026: los botones de siempre cambian (sale Noticias en vez de comprobar un mensaje). Solo si nadie los había tocado. */
+if(cfg&&cfg.gustos&&cfg.gustos.join()==='jugar,llamar,engano,aprender'){cfg.gustos=['jugar','llamar','aprender','noticias'];st.set('cfg',cfg)}
 /* Si ya tenía una persona de confianza de la versión anterior, la aprovechamos */
 var migrar=function(c){
   if(c.personas.length)return c;
@@ -413,8 +415,8 @@ var ultimo={texto:'',remitente:''};
 P.engano=function(){
   var puedePegar=!!(navigator.clipboard&&navigator.clipboard.readText);
   return {volver:'#inicio',html:
-    '<h1>Comprobar un mensaje</h1>'+
-    '<p>Pegue aquí el mensaje que le ha llegado y le diremos si parece un engaño.</p>'+
+    '<h1>¿Este mensaje es un timo?</h1>'+
+    '<p>Pegue aquí el mensaje que le ha llegado y le diremos si parece un timo.</p>'+
     (puedePegar?'<div class="pila"><button type="button" class="btn ancho" id="pegar">📋 Pegar el mensaje</button></div>':'')+
     '<div class="pila"><label class="btn ancho" id="foto-l">📷 Tengo una foto o captura del mensaje<input type="file" accept="image/*" id="foto" hidden></label></div>'+
     '<label for="m" class="oculto">El mensaje</label>'+

@@ -168,7 +168,7 @@ P['familia-enlace']=function(){
       (navigator.clipboard?navigator.clipboard.writeText(b.dataset.copiar):Promise.reject()).then(function(){$('cmsg').innerHTML='<p class="bien">✓ Copiado. Ahora péguelo donde quiera.</p>'}).catch(function(){prompt('Copie este enlace:',b.dataset.copiar)})}}};
 };
 var NOMBRES={inicio:'Inicio',jugar:'Jugar',refranes:'Refranes',parejas:'Parejas',sopa:'Sopa de letras',epoca:'Preguntas de antes','engano-juego':'¿Engaño o no?',fin:'Final de partida',
-  llamar:'Llamar',engano:'Comprobar un mensaje',resultado:'Resultado del mensaje',aprender:'Aprender (camino)',leccion:'Una lección',bien:'Lección terminada',
+  llamar:'Llamar',engano:'¿Este mensaje es un timo?',resultado:'Resultado del mensaje',aprender:'Aprender (camino)',leccion:'Una lección',bien:'Lección terminada',
   noticias:'Noticias',noticia:'Leyendo noticias',radio:'Radio',tiempo:'El tiempo',recuerdos:'Contar mi vida',libro:'Libro de recuerdos',avisos:'Mis avisos',lupa:'Lupa',mas:'Más cosas',planta:'Su planta',familia:'Panel de la familia'};
 P['familia-uso']=function(){
   var reg=st.get('registro',[]).filter(function(r){return r.h.indexOf('familia')!==0&&r.h.indexOf('cambiar-')!==0});
