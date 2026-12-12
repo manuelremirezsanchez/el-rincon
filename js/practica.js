@@ -482,7 +482,7 @@ P.leccion=function(){
   if(fase===0)return {volver:'#aprender',html:barraP+
     '<div class="grande-ico" aria-hidden="true">'+lec.ico+'</div><h1 class="centro">'+esc(lec.t)+'</h1>'+
     '<p class="centro">Lo vamos a practicar aquí, en un móvil de juguete. <b>No se puede romper nada.</b></p>'+
-    '<p class="centro lee">Siga la mano 👆</p>'+
+    '<p class="centro lee">Siga la mano 👆 y toque <b>el móvil del dibujo</b>, no el suyo.</p>'+
     '<div class="pila"><button type="button" class="pri ancho grande-btn" id="emp">Empezar →</button></div>'+
     (pasos.length?'<details class="porque"><summary>📖 Leer los pasos escritos</summary><ol class="pasos-lista">'+pasos.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ol></details>':''),
     luego:function(){$('emp').onclick=function(){L.paso=1;R.mostrar()}}};

@@ -39,12 +39,12 @@ P.jugar=function(){
   var n=estrellas(),r=D.refranes||[],hoy=r[diaDelAno()%r.length]||['',''];
   return {volver:'#inicio',html:
     '<h1>Jugar</h1>'+
-    '<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span><span>🔥 '+R.racha()+'</span></a>'+
-    '<button type="button" class="hoy-tarjeta refran-dia" id="rdia"><p class="paso">El refrán de hoy</p><h2>«'+esc(hoy[0])+'…»</h2><p id="rfin" class="suave">Toque para ver cómo termina</p></button>'+
+    (n>0?'<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span>'+(R.racha()>1?'<span>🔥 '+R.racha()+'</span>':'')+'</a>':'')+
     '<div class="juegos">'+JUEGOS.map(function(j){
       var cerrado=n<j.abre;
       return '<a class="juego'+(cerrado?' cerrado':'')+'" style="--c:'+j.c+'" href="'+(cerrado?'#planta':'#'+j.id)+'"><span class="jico" aria-hidden="true">'+(cerrado?'🔒':j.ico)+'</span><span><b>'+esc(j.t)+'</b><small>'+(cerrado?'Se abre con '+j.abre+' ⭐ (le faltan '+(j.abre-n)+')':esc(j.x))+'</small></span></a>';
     }).join('')+'</div>'+
+    '<button type="button" class="hoy-tarjeta refran-dia" id="rdia"><p class="paso">El refrán de hoy</p><h2>«'+esc(hoy[0])+'…»</h2><p id="rfin" class="suave">Toque para ver cómo termina</p></button>'+
     '<p class="suave centro">Las estrellas se ganan jugando y aprendiendo. Nunca se pierden.</p>',
     luego:function(){$('rdia').onclick=function(){$('rfin').className='lee';$('rfin').innerHTML='<b>«'+esc(hoy[0])+', '+esc(hoy[1])+'»</b>'}}};
 };

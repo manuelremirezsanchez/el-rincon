@@ -45,11 +45,12 @@ P.tiempo=function(){
         $('tiempo').innerHTML='<div class="tiempo-hoy"><div class="tiempo-ico" aria-hidden="true">'+cielo(t.ahora.c)[0]+'</div><div><p class="tiempo-grados">'+t.ahora.t+'°</p><p>'+cielo(t.ahora.c)[1]+'</p><p class="suave">Hoy: máxima '+h.max+'°, mínima '+h.min+'°</p></div></div>'+
           '<p class="bien">'+consejo(h)+'</p>'+
           '<div class="tiempo-dias">'+t.dias.slice(1).map(function(d,i){return '<div><b>'+nombreDia(d.f,i+1)+'</b><span aria-hidden="true">'+cielo(d.c)[0]+'</span><span>'+d.max+'° / '+d.min+'°</span><small>'+cielo(d.c)[1]+'</small></div>'}).join('')+'</div>';
-      }).catch(function(){$('tiempo').innerHTML='<p class="aviso">Ahora no se puede mirar el tiempo. Compruebe que tiene internet y pruebe más tarde.</p>'});
+      }).catch(function(){$('tiempo').innerHTML='<p class="nota-ayuda">📶 Ahora no se puede mirar el tiempo. Compruebe que tiene internet y pruebe más tarde.</p>'});
     }};
 };
-var formLugar=function(){return '<label for="pueblo">Pueblo o ciudad</label><input id="pueblo" placeholder="Por ejemplo: Zaragoza" autocomplete="address-level2">'+
-  '<div class="pila"><button type="button" class="pri ancho" id="buscar">🔍 Buscar</button>'+(navigator.geolocation?'<button type="button" class="btn ancho" id="aqui">📍 Usar dónde estoy ahora</button>':'')+'</div><div id="lugares" aria-live="polite"></div>'};
+var formLugar=function(){return (navigator.geolocation?'<div class="pila"><button type="button" class="pri ancho grande-btn" id="aqui">📍 Usar dónde estoy ahora</button></div><p class="lee">O escriba el nombre de su pueblo:</p>':'')+
+  '<label for="pueblo">Pueblo o ciudad</label><input id="pueblo" placeholder="Por ejemplo: Zaragoza" autocomplete="address-level2">'+
+  '<div class="pila"><button type="button" class="btn ancho" id="buscar">🔍 Buscar</button></div><div id="lugares" aria-live="polite"></div>'};
 var guardarLugar=function(l){var c=R.cfg();c.lugar=l;R.guardar(c);st.set('tiempo',null);R.mostrar()};
 var activarLugar=function(){
   $('buscar').onclick=function(){
@@ -60,11 +61,11 @@ var activarLugar=function(){
       if(!r.length){$('lugares').innerHTML='<p class="aviso">No lo encontramos. Pruebe a escribirlo de otra forma.</p>';return}
       $('lugares').innerHTML='<p>¿Cuál es?</p><div class="pila">'+r.map(function(x,i){return '<button type="button" class="btn ancho opcion" data-i="'+i+'"><span><b>'+esc(x.name)+'</b><small>'+esc([x.admin2,x.admin1].filter(Boolean).join(', '))+'</small></span></button>'}).join('')+'</div>';
       $('lugares').onclick=function(e){var b=e.target.closest('[data-i]');if(!b)return;var x=r[+b.dataset.i];guardarLugar({n:x.name,lat:+x.latitude.toFixed(3),lon:+x.longitude.toFixed(3)})};
-    }).catch(function(){$('lugares').innerHTML='<p class="aviso">Ahora no se puede buscar. Compruebe que tiene internet.</p>'});
+    }).catch(function(){$('lugares').innerHTML='<p class="nota-ayuda">📶 Ahora no se puede buscar. Compruebe que tiene internet.</p>'});
   };
   $('pueblo').onkeydown=function(e){if(e.key==='Enter')$('buscar').click()};
   if($('aqui'))$('aqui').onclick=function(){
-    $('lugares').innerHTML='<p class="suave">Si el móvil le pregunta, toque «Permitir».</p>';
+    $('lugares').innerHTML='<p class="nota-ayuda">Si el móvil le pregunta, toque «Permitir».</p>';$('lugares').scrollIntoView({block:'center'});
     navigator.geolocation.getCurrentPosition(function(p){guardarLugar({n:'su zona',lat:+p.coords.latitude.toFixed(3),lon:+p.coords.longitude.toFixed(3)})},
       function(){$('lugares').innerHTML='<p class="aviso">No hemos podido saber dónde está. Escriba el nombre del pueblo.</p>'},{timeout:15000});
   };
@@ -104,7 +105,7 @@ var ponerRadio=function(r,aviso){
     var urls=(r.urls||[]).concat(d[r.id]||[]);
     return probar(urls,0).catch(function(){return buscarEmisora(r).then(function(u){return probar(u,0)})});
   }).then(function(){sonando=r;st.set('ultimaRadio',r.id);barraRadio();aviso('');if(location.hash==='#radio')R.mostrar()})
-    .catch(function(){aviso('<p class="aviso">Ahora no se puede poner '+esc(r.t)+'. Pruebe otra emisora o más tarde.</p>')});
+    .catch(function(){aviso('<p class="nota-ayuda">📶 Ahora no se puede poner '+esc(r.t)+'. Pruebe otra emisora o más tarde.</p>')});
 };
 P.radio=function(){
   var lista=D.radios||[];
@@ -140,7 +141,7 @@ P.noticias=function(){
           secs.map(function(s){return '<button type="button" class="seccion" data-s="'+s+'"><span aria-hidden="true">'+SECC[s].ico+'</span>'+SECC[s].t+'</button>'}).join('')+'</div>'+
           '<p class="suave centro">Sin sucesos ni noticias tristes. Se actualizan solas cada mañana.</p>';
         $('nots').onclick=function(e){var b=e.target.closest('[data-s]');if(!b)return;nSec=b.dataset.s;nIdx=0;location.hash='#noticia'};
-      }).catch(function(){$('nots').innerHTML='<p class="aviso">Ahora no se pueden cargar las noticias. Compruebe que tiene internet.</p>'});
+      }).catch(function(){$('nots').innerHTML='<p class="nota-ayuda">📶 Ahora no se pueden cargar las noticias. Compruebe que tiene internet.</p>'});
     }};
 };
 P.noticia=function(){
@@ -194,6 +195,7 @@ P.recuerdos=function(){
       if($('grabar'))$('grabar').onclick=function(){
         var btn=$('grabar');
         if(btn.dataset.rec){btn.dataset.rec='';try{window._rec.stop()}catch(e){}return}
+        $('grab').innerHTML='<p class="nota-ayuda">Si el móvil le pregunta si puede usar el micrófono, toque «Permitir».</p>';
         navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
           var trozos=[],rec=new MediaRecorder(s);window._rec=rec;
           rec.ondataavailable=function(e){if(e.data.size)trozos.push(e.data)};

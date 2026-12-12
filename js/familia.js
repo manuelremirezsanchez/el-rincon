@@ -161,10 +161,10 @@ P['familia-enlace']=function(){
     '<div class="pila"><a class="btn pri ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/?text='+encodeURIComponent('Te he preparado El Rincón 😊 Ábrelo aquí: '+en))+'">📲 Mandarlo por WhatsApp</a>'+
     '<button type="button" class="btn ancho" data-copiar="'+esc(en)+'">📋 Copiar el enlace</button></div>'+
     '<h2>💾 Copia de seguridad</h2><p>Con todo: estrellas, lecciones, avisos y recuerdos escritos. Guárdelo por si cambia de móvil.</p>'+
-    '<div class="pila"><a class="btn ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/?text='+encodeURIComponent('Copia de seguridad de El Rincón (guárdala): '+todo))+'">💾 Guardarla en WhatsApp</a>'+
-    '<button type="button" class="btn ancho" data-copiar="'+esc(todo)+'">📋 Copiar la copia</button></div>'+
+    '<div class="pila"><a class="btn ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/?text='+encodeURIComponent('Copia de seguridad de El Rincón (guárdala): '+todo))+'" data-copia="1">💾 Guardarla en WhatsApp</a>'+
+    '<button type="button" class="btn ancho" data-copiar="'+esc(todo)+'" data-copia="1">📋 Copiar la copia</button></div>'+
     '<p class="suave">Las fotos y los audios no van en el enlace. Todo sigue guardado solo en los móviles, en ningún servidor.</p><div id="cmsg" aria-live="polite"></div>',
-    luego:function(){app.onclick=function(e){var b=e.target.closest('[data-copiar]');if(!b)return;
+    luego:function(){app.onclick=function(e){if(e.target.closest('[data-copia]'))st.set('copiaF',Date.now());var b=e.target.closest('[data-copiar]');if(!b)return;
       (navigator.clipboard?navigator.clipboard.writeText(b.dataset.copiar):Promise.reject()).then(function(){$('cmsg').innerHTML='<p class="bien">✓ Copiado. Ahora péguelo donde quiera.</p>'}).catch(function(){prompt('Copie este enlace:',b.dataset.copiar)})}}};
 };
 var NOMBRES={inicio:'Inicio',jugar:'Jugar',refranes:'Refranes',parejas:'Parejas',sopa:'Sopa de letras',epoca:'Preguntas de antes','engano-juego':'¿Engaño o no?',fin:'Final de partida',
@@ -187,6 +187,11 @@ P['familia-uso']=function(){
     luego:function(){$('borrar').onclick=function(){st.set('registro',[]);R.mostrar()}}};
 };
 
+/* ¿Toca recordar la copia de seguridad? Si ya hay cosas que perder y hace más de un mes (o nunca) */
+var copiaVieja=function(){
+  var hay=st.get('estrellas',0)>=10||Object.keys(st.get('vida',{})).length>0;
+  var f=st.get('copiaF',0);return hay&&(!f||Date.now()-f>30*864e5);
+};
 /* El panel de la familia (amplía el que hay en rincon.js) */
 var panelBase=P.familia;
 P.familia=function(){
@@ -202,9 +207,10 @@ P.familia=function(){
     o('#familia-ver','🔊','Voz y contraste',(c.vozAuto?'Lee sola':'Lee al tocar «Escuchar»')+(c.contraste?' · Más contraste':''))+
     '</div><h2 style="margin-top:22px">Para el móvil</h2><div class="pila">'+
     o('#familia-app','📲','Ponerlo como una app',instalada()?'Ya está puesto':'Con su dibujo en la pantalla')+
-    o('#familia-enlace','🔗','Pasar a otro móvil o hacer copia','Prepararlo en su móvil y mandárselo')+
+    o('#familia-enlace','🔗','Pasar a otro móvil o hacer copia',copiaVieja()?'💾 Conviene hacer una copia de seguridad':'Prepararlo en su móvil y mandárselo')+
     o('#familia-uso','👀','Ver cómo lo usa','Qué le gusta y dónde se lía')+
     '</div>';
+  if(copiaVieja())extra='<p class="nota-ayuda">💾 '+(st.get('copiaF',0)?'Hace más de un mes que no se hace':'Todavía no se ha hecho')+' una copia de seguridad. Si se borra el navegador o cambia de móvil, se perderían sus estrellas y recuerdos. <a href="#familia-enlace">Hacerla ahora</a>.</p>'+extra;
   v.html=v.html.replace('<div class="pila"><a class="btn pri ancho" href="#inicio">✓ Terminar',extra+'<div class="pila"><a class="btn pri ancho" href="#inicio">✓ Terminar');
   return v;
 };

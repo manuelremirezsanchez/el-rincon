@@ -371,7 +371,7 @@ P.mas=function(){
   var quedan=ORDEN.filter(function(id){return cfg.gustos.indexOf(id)<0});
   return {volver:'#inicio',html:
     '<h1>Más cosas</h1>'+
-    '<div class="inicio"><nav class="grandes" style="margin-top:18px">'+quedan.map(botonSeccion).join('')+'</nav></div>'};
+    '<div class="inicio mas-cosas"><nav class="grandes" style="margin-top:18px">'+quedan.map(botonSeccion).join('')+'</nav></div>'};
 };
 
 /* Llamar */
@@ -578,7 +578,7 @@ P.aprender=function(){
   }).join('');
   return {volver:'#inicio',html:
     '<h1>Clases del móvil</h1>'+
-    '<div class="marcador"><span>⭐ '+estrellas+' estrellas</span><span>🔥 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span></div>'+
+    (estrellas>0||racha>0?'<div class="marcador">'+(estrellas>0?'<span>⭐ '+estrellas+' estrellas</span>':'')+(racha>0?'<span>🔥 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span>':'')+'</div>':'')+
     (sig?'<div class="hoy-tarjeta"><p class="lee">'+(hoyHecha?'¡Hoy ya ha aprendido algo! ¿Una más?':'Su lección de hoy:')+'</p><h2><span aria-hidden="true">'+sig.ico+'</span> '+esc(sig.t)+'</h2><button type="button" class="pri ancho grande-btn" data-empezar="'+sig.id+'">Empezar →</button></div>'
         :'<div class="hoy-tarjeta"><h2>🏆 ¡Ha terminado todas las lecciones!</h2><p>Muy pronto habrá más.</p></div>')+
     '<div id="msg" aria-live="polite"></div>'+

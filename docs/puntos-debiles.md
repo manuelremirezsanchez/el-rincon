@@ -25,3 +25,14 @@
 - Recordar copia de seguridad al familiar.
 - iPhone: mandar audio puede fallar.
 - Sin internet: mensaje amable en radio y noticias.
+
+## Hecho mientras Manuel no estaba (12/12/2026, tarde)
+- ⭐0 / 🔥0 / planta ya no salen hasta tener algo (Jugar y Clases).
+- En Jugar, los juegos primero y el refrán del día debajo.
+- Textos grises de ayuda más grandes y oscuros.
+- El tiempo: primero «📍 Usar dónde estoy ahora» (sin escribir), y aviso de «Permitir».
+- Contar mi vida: aviso de «Permitir» antes de pedir el micrófono.
+- Práctica: «toque el móvil del dibujo, no el suyo».
+- Sin internet: avisos amables (📶) en vez de rojos en tiempo, noticias y radio.
+- «Más cosas»: dibujos algo menores, caben 6 secciones sin bajar con letra muy grande.
+- Panel de familia: recuerda hacer la copia de seguridad si hay cosas que perder y hace más de un mes.
