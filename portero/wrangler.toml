@@ -1,0 +1,5 @@
+# Para que GitHub suba el portero a Cloudflare solo (.github/workflows/portero.yml)
+name = "rincon-ia"
+main = "portero.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
