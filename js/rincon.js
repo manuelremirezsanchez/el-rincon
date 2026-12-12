@@ -18,7 +18,7 @@ var SECCIONES={
   jugar:    {t:'Jugar',               sub:'Refranes y juegos',          charla:'Jugar un rato',            c:'#e4572e',cl:'#ffe1cf',href:'#jugar'},
   llamar:   {t:'Llamar',              sub:'A su familia',               charla:'Llamar a mi familia',      c:'#2e9d57',cl:'#d6f0dc',href:'#llamar'},
   engano:   {t:'Comprobar un mensaje',sub:'¿Es un engaño? Mírelo aquí', charla:'Comprobar un mensaje',     c:'#c8102e',cl:'#fde0e3',href:'#engano'},
-  aprender: {t:'Aprender el móvil',   sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',href:'#aprender'},
+  aprender: {t:'Clases del móvil',     sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',href:'#aprender'},
   noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',href:'#noticias'},
   radio:    {t:'Radio',               sub:'Poner la radio',             charla:'Poner la radio',           c:'#c2410c',cl:'#ffe4d1',href:'#radio'},
   tiempo:   {t:'El tiempo',           sub:'¿Qué tiempo hace hoy?',      charla:'Ver qué tiempo hace',      c:'#0e7490',cl:'#d4f1f7',href:'#tiempo'},
@@ -99,6 +99,39 @@ var hoy=function(){var s=new Date().toLocaleDateString('es-ES',{weekday:'long',d
 var soloNumeros=function(t){return String(t||'').replace(/\D/g,'')};
 var telefonoValido=function(t){var d=soloNumeros(t);return d.length>=9&&d.length<=15};
 var enlaceLlamada=function(t){var d=soloNumeros(t);if(d.length===9)d='+34'+d;else if(d.indexOf('00')===0)d='+'+d.slice(2);else if(String(t).trim().charAt(0)==='+')d='+'+d;return 'tel:'+d};
+/* Al escribir un teléfono se ponen solos los espacios: 687 234 987 */
+var conEspacios=function(v){
+  var pre='',d=String(v||'');
+  var m=d.match(/^\s*(\+|00)\s*(34)?/);
+  if(m){pre=(m[1]==='+'?'+':'00')+(m[2]?m[2]+' ':'');d=d.slice(m[0].length)}
+  d=soloNumeros(d).slice(0,15);
+  return pre+d.replace(/(\d{3})(?=\d)/g,'$1 ');
+};
+document.addEventListener('input',function(e){
+  var el=e.target;if(!el||el.type!=='tel')return;
+  var alFinal=el.selectionStart==null||el.selectionStart>=el.value.length;
+  var nuevo=conEspacios(el.value);
+  if(nuevo!==el.value&&alFinal&&!(e.inputType||'').match(/^delete/))el.value=nuevo;
+},true);
+document.addEventListener('blur',function(e){var el=e.target;if(el&&el.type==='tel'&&el.value)el.value=conEspacios(el.value)},true);
+/* WhatsApp: en el móvil se abre la aplicación directamente (sin la página intermedia),
+   así al volver se sigue viendo El Rincón. Si no tiene WhatsApp, se abre la página normal. */
+var esMovil=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');
+  if(!a||!esMovil)return;
+  var u;try{u=new URL(a.href)}catch(_){return}
+  var tel=u.pathname.replace(/\D/g,''),txt=u.searchParams.get('text')||'';
+  e.preventDefault();
+  var fuera=false,marca=function(){if(document.hidden)fuera=true};
+  document.addEventListener('visibilitychange',marca);
+  location.href='whatsapp://send?'+(tel?'phone='+tel+'&':'')+'text='+encodeURIComponent(txt);
+  setTimeout(function(){
+    document.removeEventListener('visibilitychange',marca);
+    /* En iPhone el propio móvil pregunta «¿Abrir en WhatsApp?», así que allí no se hace nada más */
+    if(!fuera&&!document.hidden&&/Android/i.test(navigator.userAgent))location.href=a.href;
+  },2500);
+});
 var bonito=function(t){var d=soloNumeros(t);return d.length===9?d.replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3'):String(t)};
 /* Un botón grande de la pantalla de inicio, dibujado según el estilo elegido */
 var botonSeccion=function(id,i){
@@ -496,7 +529,7 @@ P.aprender=function(){
     return '<section class="tramo'+(n.pronto?' pronto-tramo':'')+'">'+cab+'<div class="nodos">'+nodos+'</div></section>';
   }).join('');
   return {volver:'#inicio',html:
-    '<h1>Aprender el móvil</h1>'+
+    '<h1>Clases del móvil</h1>'+
     '<div class="marcador"><span>⭐ '+estrellas+' estrellas</span><span>🔥 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span></div>'+
     (sig?'<div class="hoy-tarjeta"><p class="lee">'+(hoyHecha?'¡Hoy ya ha aprendido algo! ¿Una más?':'Su lección de hoy:')+'</p><h2><span aria-hidden="true">'+sig.ico+'</span> '+esc(sig.t)+'</h2><button type="button" class="pri ancho grande-btn" data-empezar="'+sig.id+'">Empezar →</button></div>'
         :'<div class="hoy-tarjeta"><h2>🏆 ¡Ha terminado todas las lecciones!</h2><p>Muy pronto habrá más.</p></div>')+

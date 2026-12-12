@@ -57,7 +57,7 @@ Conclusión: hay demasiadas cosas a la vez y le pide aprender algo nuevo. La ayu
 - **Entre partidas:** a veces, «¿Esto es un engaño? Sí / No» con un mensaje falso real (como mucho una vez al día, se puede saltar).
 - **Noticias automáticas:** un robot de GitHub (GitHub Actions) recoge cada mañana titulares de fuentes públicas (p. ej. RTVE), quita sucesos y guarda titular + frase + enlace. Si falla, se ven las del día anterior.
 - **Sin mantenimiento:** Manuel no quiere estar pendiente a diario → contenido preparado para un año y todo automático.
-- **Aprender el móvil = camino tipo Duolingo** (idea de Manuel, 11/12/2026): test inicial de sí/no (no examen) que le coloca en el camino; antes, elegir con dibujos Android o iPhone; una lección de 3 minutos al día que se practica en su propio móvil («¿Lo ha conseguido?»); niveles: 1 Lo básico, 2 WhatsApp, 3 Fotos, 4 Día a día, 5 Seguro en internet (poco). Las lecciones se desbloquean al hacer la anterior (no por días). La racha solo da premios y nunca regaña ni quita lo conseguido.
+- **Aprender el móvil (en pantalla: «Clases del móvil» desde el 12/12/2026) = camino tipo Duolingo** (idea de Manuel, 11/12/2026): test inicial de sí/no (no examen) que le coloca en el camino; antes, elegir con dibujos Android o iPhone; una lección de 3 minutos al día que se practica en su propio móvil («¿Lo ha conseguido?»); niveles: 1 Lo básico, 2 WhatsApp, 3 Fotos, 4 Día a día, 5 Seguro en internet (poco). Las lecciones se desbloquean al hacer la anterior (no por días). La racha solo da premios y nunca regaña ni quita lo conseguido.
 - **Funciones que se desbloquean al avanzar en las clases** (idea de Manuel): se irán añadiendo funciones nuevas que se ganan aprendiendo (radio, juegos nuevos, flores para la planta…). **Llamar y «¿Es un engaño?» nunca se bloquean.**
 - **Noticias:** una por pantalla, titular grande, «Siguiente →», secciones con dibujos (España, Deportes, Buenas noticias, El tiempo), sin sucesos. Con **el tiempo de hoy** (también pequeño en el inicio) y **la radio**.
 - **Recuerdos → «Contar mi vida»:** una pregunta al día, se contesta grabando la voz y se manda a la familia (en iPhone mandar audio puede fallar).
@@ -70,3 +70,4 @@ Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU 
 
 ## Más adelante (no ahora)
 Red social real (mejor con grupos reales: hogar del jubilado, barrio), servidor (Supabase), IA en el comprobador (necesita función de servidor para guardar la clave), app instalable (PWA), privacidad y aviso legal.
+- **12/12/2026:** los teléfonos se escriben con espacios solos (687 234 987). WhatsApp en el móvil se abre con `whatsapp://` (sin la página intermedia de wa.me, para que al volver se vea El Rincón); en Android, si no tiene WhatsApp, abre wa.me.
