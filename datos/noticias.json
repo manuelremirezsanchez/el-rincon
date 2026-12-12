@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-11",
- "fechaTexto": "Noticias del viernes 11 de diciembre",
+ "fecha": "2026-12-12",
+ "fechaTexto": "Noticias del sábado 12 de diciembre",
  "noticias": [
   {
    "sec": "espana",
@@ -80,13 +80,6 @@
    "fuente": "20minutos"
   },
   {
-   "sec": "buenas",
-   "t": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
-   "x": "Una carta abierta, apoyada por más de 2.600 investigadores, pide al futuro presidente que no suprima el departamento, como quiere Vox",
-   "link": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html",
-   "fuente": "El País"
-  },
-  {
    "sec": "deportes",
    "t": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
    "x": "",
@@ -144,6 +137,27 @@
   },
   {
    "sec": "cultura",
+   "t": "Hallado en Madrid un asentamiento alano del siglo V, el primero de la península Ibérica",
+   "x": "Los arqueólogos han encontrado en El Salmoral una necrópolis, 400 estructuras y porcelana china de la Ruta de la Seda",
+   "link": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "¿Montsegur? ¿Krak des Chévaliers? ¿Schloss Adler? Vote por su castillo favorito",
+   "x": "Un libro indispensable del historiador Dan Jones repasa la historia de las más célebres fortalezas del mundo e invita a escoger las que más nos gustan",
+   "link": "https://elpais.com/cultura/2026-12-12/montsegur-krak-des-chevaliers-schloss-adler-vote-por-su-castillo-favorito.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "RAE, ni antigua ni barbuda",
+   "x": "La imagen vetusta que a veces se tiene de la Real Academia Española contrasta con el rigor y la modernidad de sus trabajos sobre la lengua",
+   "link": "https://elpais.com/cultura/2026-12-11/rae-ni-antigua-ni-barbuda.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
    "t": "‘GTA VI’ arrasa en los Game Awards, los Oscar de los videojuegos, y se alza como Juego del Año 2026",
    "x": "La entrega del estudio Rockstar se lleva ocho de las nueve nominaciones a las que aspiraba. El remake de ‘Zelda: Ocarina of Time’ le arrebata mejor dirección artística",
    "link": "https://elpais.com/cultura/2026-12-11/gta-vi-arrasa-en-los-game-awards-los-oscar-de-los-videojuegos-y-se-alza-como-juego-del-ano-2026.html",
@@ -158,30 +172,9 @@
   },
   {
    "sec": "cultura",
-   "t": "RAE, ni antigua ni barbuda",
-   "x": "La imagen vetusta que a veces se tiene de la Real Academia Española contrasta con el rigor y la modernidad de sus trabajos sobre la lengua",
-   "link": "https://elpais.com/cultura/2026-12-11/rae-ni-antigua-ni-barbuda.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
    "t": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
    "x": "La Academia escogía entre la filóloga, que ocupa la silla P desde febrero de 2011, y el periodista y escritor Juan Luis Cebrián",
    "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Tomas Venclova, poeta lituano y disidente soviético, gana el premio Joan Margarit de poesía",
-   "x": "En su cuarta edición, el jurado reconoce la trayectoria del ensayista y traductor cuya obra “ha estado marcada por la exploración de las formas clásicas y su compromiso intelectual”",
-   "link": "https://elpais.com/cultura/2026-12-11/tomas-venclova-poeta-lituano-y-disidente-sovietico-gana-el-premio-joan-margarit-de-poesia.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "‘En nombre de otro’: los excesos de Oriol Paulo, un prestidigitador del juego criminal",
-   "x": "El director lleva década y media queriendo impactar con sus ‘thrillers’, pero partiendo de Alfred Hitchcock ha llegado a una especie de émulo de Brian De Palma aún más grandilocuente",
-   "link": "https://elpais.com/cultura/cine/2026-12-11/en-nombre-de-otro-los-excesos-de-oriol-paulo-un-prestidigitador-del-juego-criminal.html",
    "fuente": "El País Cultura"
   }
  ]
