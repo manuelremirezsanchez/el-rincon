@@ -11,6 +11,7 @@
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.4 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
 h1,h2{margin:0;line-height:1.12;font-family:var(--titulo);font-weight:900}
 h1{font-size:1.6em}
 h2{font-size:1.35em}
@@ -76,7 +77,7 @@ html[data-tema=b]{--bg:#ffffff;--ink:#1d3b4f;--mute:#4f6475;--card:#f1f4f6;--lin
 [data-tema=b] body{background:#fff}
 [data-tema=b] .cab p{color:#2d4d63}
 [data-tema=b] .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:330px){[data-tema=b] .grandes{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:290px){[data-tema=b] .grandes{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:900px){[data-tema=b] .tj .img{height:6.5em}[data-tema=b] .tj .img svg{width:5em;height:5em}}
 [data-tema=b] .tj{flex-direction:column;align-items:stretch;gap:0;border-radius:24px;overflow:hidden;background:var(--c);color:#fff;box-shadow:0 6px 16px #0002}
 [data-tema=b] .tj .img{height:5.4em}
@@ -491,3 +492,23 @@ html.contraste .btn,html.contraste button{border-width:4px}
 html.contraste .suave{color:#000}
 .nota-familia>span:first-child,.cumple>span:first-child{flex:none;width:1.5em;text-align:center}
 .nota-familia>span:last-child,.cumple>span:last-child{flex:1}
+
+/* ---- Arreglos tras la prueba del abuelo (12/12/2026) ---- */
+/* El botón de seguir siempre a la vista, pegado abajo */
+.pila.fija{position:sticky;bottom:0;z-index:6;background:var(--bg);margin:20px calc(-1*max(4vw,14px)) 0;padding:12px max(4vw,14px) calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 14px -10px #0003}
+body:has(.radio-barra) .pila.fija{bottom:70px}
+/* Dibujos que no tapan el texto */
+.btn .ico{flex:none}
+.movil .ico{font-size:1.6em;width:1.3em;text-align:center}
+/* Inicio: con letra grande, el paisaje de arriba más bajito para que quepan los botones */
+[data-tema=b] .paisaje{height:clamp(44px,calc(150px - 3.4*var(--fs)),84px)}
+[data-tema=b] .paisaje .casas{width:auto;height:min(72px,80%)}
+/* Lupa: mensaje dentro del cuadro negro */
+.lupa-espera{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;color:#fff}
+.lupa-espera span{font-size:2.4em}
+.lupa-espera .btn{background:#fff;color:#111}
+/* Resultado del engaño: el círculo, algo menor para que se lea el consejo sin bajar */
+.semaforo .luz{font-size:2.4em}
+/* Inicio: que los 4 botones quepan en la pantalla aunque la letra sea muy grande */
+[data-tema=b] .tj .img{height:min(5.4em,max(15vh,84px))}
+[data-tema=b] .tj .img svg{width:min(4.2em,max(11.5vh,64px));height:min(4.2em,max(11.5vh,64px))}

@@ -1,0 +1,270 @@
+/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras y Preguntas de antes.
+   También la planta que crece con las estrellas y lo que se desbloquea con ellas. */
+(function(){
+'use strict';
+var R=window.R,P=R.P,st=R.st,esc=R.esc,$=R.$;
+var D=window.RINCON||{};
+
+/* ---------- Ayudas ---------- */
+var barajar=function(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a};
+var diaDelAno=function(){var d=new Date(),i=new Date(d.getFullYear(),0,0);return Math.floor((d-i)/864e5)};
+var estrellas=function(){return st.get('estrellas',0)};
+var veces=function(j){return (st.get('partidas',{})[j])||0};
+var sumarVez=function(j){var p=st.get('partidas',{});p[j]=(p[j]||0)+1;st.set('partidas',p)};
+
+/* La planta: crece con las estrellas, que nunca se pierden */
+var PLANTA=[{min:0,e:'🌱',t:'Una semillita'},{min:10,e:'🌿',t:'Una plantita'},{min:30,e:'🌷',t:'Un tulipán'},{min:60,e:'🌻',t:'Un girasol'},{min:120,e:'🌳',t:'Un árbol'},{min:250,e:'🌸',t:'Un árbol en flor'}];
+var planta=function(n){n=n==null?estrellas():n;var p=PLANTA[0];PLANTA.forEach(function(x){if(n>=x.min)p=x});return p};
+var siguientePlanta=function(n){for(var i=0;i<PLANTA.length;i++)if(PLANTA[i].min>n)return PLANTA[i];return null};
+
+/* Los juegos y cuándo se abren (con estrellas, que se ganan jugando o aprendiendo) */
+var JUEGOS=[
+  {id:'refranes',t:'Refranes',x:'Termine el refrán',ico:'💬',c:'#e4572e',abre:0},
+  {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',c:'#2a6bc0',abre:0},
+  {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',c:'#c8102e',abre:0},
+  {id:'sopa',    t:'Sopa de letras',x:'Busque las palabras',ico:'🔤',c:'#2e9d57',abre:10},
+  {id:'epoca',   t:'Preguntas de antes',x:'¿Se acuerda de…?',ico:'📻',c:'#6b4fb3',abre:20}
+];
+R.planta=planta;R.JUEGOS=JUEGOS;
+
+/* En el inicio: una línea pequeña con la planta y las estrellas */
+R.EXTRAS.push(function(){
+  var n=estrellas(),p=planta(n),r=R.racha();
+  if(!n)return '';
+  return '<a class="tira" href="#planta" aria-label="Su planta: '+n+' estrellas"><span class="tira-planta" aria-hidden="true">'+p.e+'</span><span>⭐ '+n+(r>1?' · 🔥 '+r:'')+'</span></a>';
+});
+
+/* ---------- Menú de juegos ---------- */
+P.jugar=function(){
+  var n=estrellas(),r=D.refranes||[],hoy=r[diaDelAno()%r.length]||['',''];
+  return {volver:'#inicio',html:
+    '<h1>Jugar</h1>'+
+    '<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span><span>🔥 '+R.racha()+'</span></a>'+
+    '<button type="button" class="hoy-tarjeta refran-dia" id="rdia"><p class="paso">El refrán de hoy</p><h2>«'+esc(hoy[0])+'…»</h2><p id="rfin" class="suave">Toque para ver cómo termina</p></button>'+
+    '<div class="juegos">'+JUEGOS.map(function(j){
+      var cerrado=n<j.abre;
+      return '<a class="juego'+(cerrado?' cerrado':'')+'" style="--c:'+j.c+'" href="'+(cerrado?'#planta':'#'+j.id)+'"><span class="jico" aria-hidden="true">'+(cerrado?'🔒':j.ico)+'</span><span><b>'+esc(j.t)+'</b><small>'+(cerrado?'Se abre con '+j.abre+' ⭐ (le faltan '+(j.abre-n)+')':esc(j.x))+'</small></span></a>';
+    }).join('')+'</div>'+
+    '<p class="suave centro">Las estrellas se ganan jugando y aprendiendo. Nunca se pierden.</p>',
+    luego:function(){$('rdia').onclick=function(){$('rfin').className='lee';$('rfin').innerHTML='<b>«'+esc(hoy[0])+', '+esc(hoy[1])+'»</b>'}}};
+};
+
+/* ---------- Final de partida (común a todos los juegos) ---------- */
+var fin=null;
+var terminar=function(juego,aciertos,total,texto){
+  sumarVez(juego);
+  var perfecto=aciertos===total,gan=2+(perfecto?1:0);
+  var antes=estrellas();R.ganar(gan);R.marcarDia();
+  fin={juego:juego,aciertos:aciertos,total:total,gan:gan,antes:antes,texto:texto};
+  location.hash='#fin';
+};
+P.fin=function(){
+  if(!fin){location.replace('#jugar');return null}
+  var f=fin,n=estrellas(),p=planta(n),creció=planta(f.antes).e!==p.e;
+  var abierto=JUEGOS.filter(function(j){return j.abre>f.antes&&j.abre<=n})[0];
+  var j=JUEGOS.filter(function(x){return x.id===f.juego})[0];
+  var reto='¡He jugado a '+j.t+' en El Rincón'+(f.total>1?' y he acertado '+f.aciertos+' de '+f.total:'')+'! ¿A que no me ganas? 😄 '+R.WEB;
+  /* A veces, una pregunta rápida de «¿Esto es un engaño?» (como mucho una vez al día) */
+  var preg=null;
+  if(f.juego!=='engano-juego'&&st.get('engDia','')!==R.hoyK()&&(D.enganos||[]).length){preg=D.enganos[diaDelAno()%D.enganos.length]}
+  return {volver:'#jugar',html:
+    '<div class="fiesta"><div class="estrellas-fiesta" aria-hidden="true">'+'<span>⭐</span>'.repeat(f.gan)+'</div>'+
+    '<h1>'+(f.aciertos===f.total?'¡Perfecto!':f.aciertos>=f.total/2?'¡Muy bien!':'¡Bien jugado!')+'</h1>'+
+    (f.texto?'<p>'+esc(f.texto)+'</p>':'')+
+    '<p>Ha ganado '+f.gan+' estrellas. Ya tiene '+n+' ⭐</p>'+
+    (creció?'<p class="bien">'+p.e+' ¡Su planta ha crecido! Ahora es '+p.t.toLowerCase()+'.</p>':'')+
+    (abierto?'<p class="bien">🔓 ¡Ha abierto un juego nuevo: <b>'+esc(abierto.t)+'</b>!</p>':'')+'</div>'+
+    (preg?'<div class="hoy-tarjeta preg-engano" id="pe"><p class="paso">Una pregunta rápida</p><h2>¿Esto es un engaño?</h2><div class="burbuja">'+esc(preg[0])+'</div>'+
+      '<div class="dos"><button type="button" class="btn" data-pe="1">Sí, es un engaño</button><button type="button" class="btn" data-pe="0">No, es normal</button></div>'+
+      '<button type="button" class="enlace" data-pe="x">Saltar</button><div id="pe-r" aria-live="polite"></div></div>':'')+
+    '<div class="pila"><a class="btn pri ancho grande-btn" href="#'+f.juego+'" id="otra">🔁 Jugar otra vez</a>'+
+    '<a class="btn ancho" target="_blank" rel="noopener" href="'+esc(R.whatsapp(reto))+'">📲 Retar a un amigo</a>'+
+    '<a class="btn ancho" href="#jugar">Otros juegos</a></div>',
+    luego:function(){
+      $('otra').onclick=function(e){if(location.hash==='#'+f.juego){e.preventDefault();R.mostrar()}};
+      if(preg)$('pe').onclick=function(e){
+        var b=e.target.closest('[data-pe]');if(!b)return;
+        st.set('engDia',R.hoyK());
+        if(b.dataset.pe==='x'){$('pe').hidden=true;return}
+        var ok=(b.dataset.pe==='1')===preg[1];
+        if(ok)R.ganar(1);
+        $('pe').querySelectorAll('[data-pe]').forEach(function(x){x.disabled=true});
+        $('pe-r').innerHTML='<p class="'+(ok?'bien':'aviso')+'">'+(ok?'✅ ¡Muy bien! +1 ⭐ ':'Casi. ')+(preg[1]?'Sí, es un engaño. ':'Es un mensaje normal. ')+esc(preg[2])+'</p>';
+      };
+    }};
+};
+
+/* ---------- Preguntas con opciones (Refranes, ¿Engaño o no?, Preguntas de antes) ---------- */
+var ronda=null;
+var empezarRonda=function(juego,preguntas){ronda={juego:juego,qs:preguntas,i:0,bien:0,resp:null}};
+var pantallaPregunta=function(titulo,volver){
+  var q=ronda.qs[ronda.i],tot=ronda.qs.length;
+  return {volver:volver||'#jugar',html:
+    '<p class="paso">'+esc(titulo)+' · '+(ronda.i+1)+' de '+tot+'</p>'+
+    '<div class="barra-progreso"><span style="width:'+Math.round(ronda.i/tot*100)+'%"></span></div>'+
+    (q.burbuja?'<div class="burbuja grande">'+esc(q.burbuja)+'</div>':'')+
+    '<h1 class="centro pregunta-juego">'+esc(q.q)+'</h1>'+
+    '<div class="pila opciones" id="ops">'+q.o.map(function(o,k){return '<button type="button" class="btn ancho grande-btn op" data-k="'+k+'">'+esc(o)+'</button>'}).join('')+'</div>'+
+    '<div id="res" aria-live="polite"></div>',
+    luego:function(){
+      $('ops').onclick=function(e){
+        var b=e.target.closest('[data-k]');if(!b||ronda.resp!=null)return;
+        var k=+b.dataset.k,ok=k===q.c;ronda.resp=k;if(ok)ronda.bien++;
+        $('ops').querySelectorAll('.op').forEach(function(x,i){x.disabled=true;if(i===q.c)x.classList.add('acierto');else if(i===k)x.classList.add('fallo')});
+        var ult=ronda.i===tot-1;
+        $('res').innerHTML='<div class="'+(ok?'bien':'aviso')+' grande-res"><b>'+(ok?'✅ ¡Muy bien!':'Casi…')+'</b> '+esc(q.e||'')+'</div>'+
+          '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">'+(ult?'Terminar ✓':'Siguiente →')+'</button></div>';
+        $('sig').onclick=function(){
+          if(ult){terminar(ronda.juego,ronda.bien,tot);return}
+          ronda.i++;ronda.resp=null;R.mostrar();
+        };
+        $('sig').scrollIntoView({behavior:'smooth',block:'center'});
+      };
+    }};
+};
+
+/* Refranes: se muestra el principio y se elige el final entre 3 */
+P.refranes=function(){
+  if(!ronda||ronda.juego!=='refranes'||ronda.terminada){
+    var todos=D.refranes||[];
+    var elegidos=barajar(todos).slice(0,5);
+    empezarRonda('refranes',elegidos.map(function(r){
+      var otros=barajar(todos.filter(function(x){return x[1]!==r[1]})).slice(0,2).map(function(x){return x[1]});
+      var o=barajar([r[1]].concat(otros));
+      return {q:'«'+r[0]+'…»',o:o.map(function(x){return '…'+x}),c:o.indexOf(r[1]),e:'«'+r[0]+', '+r[1]+'».'};
+    }));
+  }
+  return pantallaPregunta('Refranes');
+};
+/* Preguntas de antes */
+P.epoca=function(){
+  if(estrellas()<20){location.replace('#jugar');return null}
+  if(!ronda||ronda.juego!=='epoca'||ronda.terminada){
+    empezarRonda('epoca',barajar(D.epoca||[]).slice(0,5).map(function(q){var o=barajar(q.o);return {q:q.q,o:o,c:o.indexOf(q.o[0]),e:q.e}}));
+  }
+  return pantallaPregunta('Preguntas de antes');
+};
+/* ¿Engaño o no? */
+P['engano-juego']=function(){
+  if(!ronda||ronda.juego!=='engano-juego'||ronda.terminada){
+    empezarRonda('engano-juego',barajar(D.enganos||[]).slice(0,5).map(function(m){return {burbuja:m[0],q:'¿Esto es un engaño?',o:['🚨 Sí, es un engaño','👍 No, es normal'],c:m[1]?0:1,e:m[2]}}));
+  }
+  return pantallaPregunta('¿Engaño o no?');
+};
+/* Al salir de una partida a medias se empieza de nuevo la próxima vez */
+window.addEventListener('hashchange',function(){if(ronda&&location.hash!=='#'+ronda.juego)ronda.terminada=true});
+
+/* ---------- Parejas ---------- */
+var DIBUJOS=['🍎','🌻','🐱','⚽','🎸','🚗','🏠','☕','🐟','🍇','🌙','🎂'];
+P.parejas=function(){
+  var v=veces('parejas'),pares=v<2?3:v<5?4:6;
+  var cartas=barajar(barajar(DIBUJOS).slice(0,pares).reduce(function(a,d){return a.concat([d,d])},[]));
+  var vueltas=[],hechas=0,intentos=0,espera=false;
+  return {volver:'#jugar',html:
+    '<h1>Parejas</h1><p>Toque dos cartas. Si son iguales, se quedan.</p>'+
+    '<div class="parejas p'+cartas.length+'" id="tab">'+cartas.map(function(d,i){return '<button type="button" class="carta" data-i="'+i+'" aria-label="Carta '+(i+1)+'"><span class="dorso" aria-hidden="true">✿</span><span class="cara" aria-hidden="true">'+d+'</span></button>'}).join('')+'</div>'+
+    '<p class="centro suave" id="cuenta">Parejas: 0 de '+pares+'</p>',
+    luego:function(){
+      $('tab').onclick=function(e){
+        var b=e.target.closest('.carta');if(!b||espera||b.classList.contains('vista'))return;
+        b.classList.add('vista');vueltas.push(b);
+        if(vueltas.length<2)return;
+        intentos++;
+        var a=vueltas[0],c=vueltas[1];
+        if(cartas[a.dataset.i]===cartas[c.dataset.i]){
+          a.classList.add('hecha');c.classList.add('hecha');vueltas=[];hechas++;
+          $('cuenta').textContent='Parejas: '+hechas+' de '+pares;
+          if(hechas===pares)setTimeout(function(){terminar('parejas',intentos<=pares*2?1:0,1,'Lo ha conseguido en '+intentos+' intentos.')},700);
+        }else{
+          espera=true;
+          setTimeout(function(){a.classList.remove('vista');c.classList.remove('vista');vueltas=[];espera=false},1100);
+        }
+      };
+    }};
+};
+
+/* ---------- Sopa de letras ---------- */
+var LETRAS='AAAAEEEEIIOOOUUBCDFGLMNPRRSSTTV';
+var hacerSopa=function(tam,palabras){
+  for(var intento=0;intento<60;intento++){
+    var g=[],ok=true,pos={};
+    for(var y=0;y<tam;y++){g.push([]);for(var x=0;x<tam;x++)g[y].push('')}
+    for(var k=0;k<palabras.length&&ok;k++){
+      var w=palabras[k],puesto=false;
+      for(var t=0;t<120&&!puesto;t++){
+        var hor=Math.random()<.5;
+        var x0=Math.floor(Math.random()*(tam-(hor?w.length:1)+1)),y0=Math.floor(Math.random()*(tam-(hor?1:w.length)+1));
+        var cabe=true;
+        for(var i=0;i<w.length;i++){var c=g[hor?y0:y0+i][hor?x0+i:x0];if(c&&c!==w[i]){cabe=false;break}}
+        if(!cabe)continue;
+        for(i=0;i<w.length;i++)g[hor?y0:y0+i][hor?x0+i:x0]=w[i];
+        pos[w]={x:x0,y:y0,h:hor};puesto=true;
+      }
+      if(!puesto)ok=false;
+    }
+    if(!ok)continue;
+    for(y=0;y<tam;y++)for(x=0;x<tam;x++)if(!g[y][x])g[y][x]=LETRAS[Math.floor(Math.random()*LETRAS.length)];
+    return {g:g,pos:pos};
+  }
+  return null;
+};
+P.sopa=function(){
+  if(estrellas()<10){location.replace('#jugar');return null}
+  var v=veces('sopa'),tam=v<3?7:8,cuantas=v<3?4:5;
+  var temas=D.sopa||[],tema=temas[(diaDelAno()+v)%temas.length];
+  var palabras=barajar(tema.p.filter(function(w){return w.length<=tam})).slice(0,cuantas);
+  var s=hacerSopa(tam,palabras);
+  if(!s){palabras=palabras.slice(0,3);s=hacerSopa(tam,palabras)}
+  var hallada={},inicio=null,pistas=0;
+  var celda=function(x,y){return $('sopa').querySelector('[data-x="'+x+'"][data-y="'+y+'"]')};
+  return {volver:'#jugar',html:
+    '<h1><span aria-hidden="true">'+tema.ico+'</span> '+esc(tema.t)+'</h1>'+
+    '<p>Toque la <b>primera letra</b> de una palabra y luego la <b>última</b>.</p>'+
+    '<ul class="palabras" id="pal">'+palabras.map(function(w){return '<li data-w="'+w+'">'+w+'</li>'}).join('')+'</ul>'+
+    '<div class="sopa t'+tam+'" id="sopa">'+s.g.map(function(f,y){return f.map(function(c,x){return '<button type="button" data-x="'+x+'" data-y="'+y+'">'+c+'</button>'}).join('')}).join('')+'</div>'+
+    '<div id="msg" aria-live="polite"></div>'+
+    '<div class="pila"><button type="button" class="btn ancho" id="pista">💡 Una pista</button></div>',
+    luego:function(){
+      $('sopa').onclick=function(e){
+        var b=e.target.closest('button');if(!b)return;
+        var x=+b.dataset.x,y=+b.dataset.y;
+        if(!inicio){inicio={x:x,y:y};b.classList.add('marca');$('msg').innerHTML='<p class="bien">Ahora toque la última letra.</p>';return}
+        var a=inicio;inicio=null;
+        $('sopa').querySelectorAll('.marca').forEach(function(c){c.classList.remove('marca')});
+        var hallado=null;
+        palabras.forEach(function(w){if(hallada[w])return;var p=s.pos[w],fx=p.h?p.x+w.length-1:p.x,fy=p.h?p.y:p.y+w.length-1;
+          if((a.x===p.x&&a.y===p.y&&x===fx&&y===fy)||(x===p.x&&y===p.y&&a.x===fx&&a.y===fy))hallado=w});
+        if(hallado){
+          hallada[hallado]=true;var p=s.pos[hallado];
+          for(var i=0;i<hallado.length;i++)celda(p.h?p.x+i:p.x,p.h?p.y:p.y+i).classList.add('hallada');
+          $('pal').querySelector('[data-w="'+hallado+'"]').classList.add('hecha');
+          $('msg').innerHTML='<p class="bien">✅ ¡'+hallado+'!</p>';
+          if(Object.keys(hallada).length===palabras.length)setTimeout(function(){terminar('sopa',pistas?0:1,1,'Ha encontrado todas las palabras.')},700);
+        }else if(a.x===x&&a.y===y){$('msg').innerHTML=''}
+        else $('msg').innerHTML='<p class="aviso">No es esa. Toque la primera letra y luego la última.</p>';
+      };
+      $('pista').onclick=function(){
+        var w=palabras.filter(function(w){return !hallada[w]})[0];if(!w)return;pistas++;
+        var p=s.pos[w],c=celda(p.x,p.y);c.classList.add('pista');setTimeout(function(){c.classList.remove('pista')},2500);
+        $('msg').innerHTML='<p class="bien">La palabra '+w+' empieza en la letra que brilla.</p>';
+      };
+    }};
+};
+
+/* ---------- La planta ---------- */
+P.planta=function(){
+  var n=estrellas(),p=planta(n),sig=siguientePlanta(n);
+  var texto='Mi planta de El Rincón ya es '+p.t.toLowerCase()+' '+p.e+' y tengo '+n+' estrellas. ¡Entra tú también! '+R.WEB;
+  return {volver:'#inicio',html:
+    '<div class="fiesta"><div class="planta-grande" aria-hidden="true">'+p.e+'</div>'+
+    '<h1>Su planta: '+esc(p.t.toLowerCase())+'</h1>'+
+    '<p>Tiene <b>'+n+' ⭐</b>. '+(sig?'Con '+sig.min+' ⭐ será '+sig.t.toLowerCase()+' '+sig.e+'.':'¡Ha llegado a lo más alto!')+'</p>'+
+    (sig?'<div class="barra-progreso"><span style="width:'+Math.round((n-p.min)/(sig.min-p.min)*100)+'%"></span></div>':'')+
+    '<p>🔥 '+(R.racha()>1?R.racha()+' días seguidos. ¡Qué constancia!':'Vuelva mañana y empezará su racha.')+'</p></div>'+
+    '<h2>Cómo ganar estrellas</h2><ul class="lista-grande"><li>🎲 Cada partida: 2 ⭐ (3 si es perfecta)</li><li>📱 Cada lección nueva: 3 ⭐</li><li>🕵️ La pregunta del engaño: 1 ⭐</li></ul>'+
+    '<h2>Lo que se abre con estrellas</h2><ul class="lista-grande">'+JUEGOS.filter(function(j){return j.abre}).map(function(j){return '<li>'+(n>=j.abre?'✅':'🔒')+' '+esc(j.t)+' — '+j.abre+' ⭐</li>'}).join('')+
+      PLANTA.slice(1).map(function(x){return '<li>'+(n>=x.min?'✅':'🔒')+' '+x.e+' '+esc(x.t)+' — '+x.min+' ⭐</li>'}).join('')+'</ul>'+
+    '<div class="pila"><a class="btn pri ancho" href="#jugar">🎲 Jugar</a><a class="btn ancho" href="#aprender">📱 Aprender</a>'+
+    '<a class="btn ancho" target="_blank" rel="noopener" href="'+esc(R.whatsapp(texto))+'">📲 Enseñar mi planta a la familia</a></div>'};
+};
+})();

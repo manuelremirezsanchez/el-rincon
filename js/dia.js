@@ -293,18 +293,27 @@ window.addEventListener('hashchange',function(){if(location.hash!=='#lupa')parar
 P.lupa=function(){
   var zoom=2.5,luz=false,quieta=false;
   return {volver:'#inicio',html:'<h1>Lupa</h1><p>Ponga el móvil encima de la letra pequeña.</p>'+
-    '<div class="lupa" id="lupa"><video id="vid" playsinline muted autoplay></video><canvas id="foto" hidden></canvas></div>'+
+    '<div class="lupa" id="lupa"><video id="vid" playsinline muted autoplay></video><canvas id="foto" hidden></canvas>'+
+      '<div class="lupa-espera" id="espera"><span aria-hidden="true">📷</span><b>Si el móvil le pregunta, toque «Permitir».</b></div></div>'+
     '<div id="lupa-msg" aria-live="polite"></div>'+
     '<div class="dos"><button type="button" class="btn" id="menos">➖ Menos</button><button type="button" class="btn" id="mas">➕ Más</button></div>'+
     '<div class="pila"><button type="button" class="pri ancho grande-btn" id="quieta">⏸ Dejar quieta la imagen</button><button type="button" class="btn ancho" id="luz" hidden>🔦 Encender la luz</button></div>',
     luego:function(){
       var v=$('vid'),pon=function(){v.style.transform='scale('+zoom+')';$('foto').style.transform='scale('+zoom+')'};pon();
-      if(!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia)){$('lupa-msg').innerHTML='<p class="aviso">Este móvil no deja usar la cámara desde aquí.</p>';return}
+      var sinCamara=function(t){
+        if(!$('espera'))return;
+        $('espera').innerHTML='<span aria-hidden="true">😕</span><b>'+t+'</b>'+
+          '<button type="button" class="btn" id="otra">🔄 Probar otra vez</button>';
+        $('otra').onclick=function(){R.mostrar()};
+        $('menos').parentNode.hidden=true;$('quieta').parentNode.hidden=true;
+      };
+      if(!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia)){sinCamara('Este móvil no deja usar la cámara desde aquí. Use la lupa de su móvil o unas gafas.');return}
       navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1920}}}).then(function(s){
-        flujo=s;v.srcObject=s;
+        if(!$('espera')){s.getTracks().forEach(function(t){t.stop()});return}
+        flujo=s;v.srcObject=s;$('espera').hidden=true;
         var pista=s.getVideoTracks()[0],cap=pista.getCapabilities?pista.getCapabilities():{};
         if(cap.torch){$('luz').hidden=false;$('luz').onclick=function(){luz=!luz;pista.applyConstraints({advanced:[{torch:luz}]});this.textContent=luz?'🔦 Apagar la luz':'🔦 Encender la luz'}}
-      }).catch(function(){$('lupa-msg').innerHTML='<p class="aviso">Para usar la lupa hay que dejar usar la cámara. Si el móvil pregunta, toque «Permitir».</p>'});
+      }).catch(function(){sinCamara('La lupa necesita la cámara y el móvil no la ha dejado usar. Pida a un familiar que le dé permiso.')});
       $('mas').onclick=function(){zoom=Math.min(6,zoom+.5);pon()};
       $('menos').onclick=function(){zoom=Math.max(1,zoom-.5);pon()};
       $('quieta').onclick=function(){

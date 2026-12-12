@@ -135,7 +135,8 @@ var P={};
 P.bienvenida=function(){
   return {sinVolver:true,html:
     '<h1>¡Bienvenido a El Rincón!</h1>'+
-    '<p>¿Está con alguien que le ayude?</p>'+
+    '<p class="lee">Aquí puede jugar, llamar a los suyos y saber si un mensaje es un engaño.</p>'+
+    '<p>Antes, una pregunta: <b>¿hay alguien a su lado ayudándole?</b></p>'+
     '<div class="eleccion">'+
       '<a class="btn" href="#acompanado"><span class="ico" aria-hidden="true">👥</span>Sí, estoy acompañado</a>'+
       '<a class="btn" href="#solo"><span class="ico" aria-hidden="true">🙋</span>No, estoy solo</a>'+
@@ -183,7 +184,7 @@ P.nombre=function(){
     etiquetaPaso(b,1)+
     '<h1>¿Cómo se llama?</h1>'+
     '<form id="f"><label for="n">Su nombre</label><input id="n" autocomplete="given-name" autocapitalize="words" value="'+esc(b.nombre)+'" placeholder="Por ejemplo: Antonio">'+
-    '<div class="pila"><button class="pri ancho" type="submit">Seguir →</button></div></form>',
+    '<div class="pila fija"><button class="pri ancho" type="submit">Seguir →</button></div></form>',
     luego:function(){
       $('f').onsubmit=function(e){e.preventDefault();b.nombre=$('n').value.trim().slice(0,30);avanzar(b,'#gustos')};
     }};
@@ -202,7 +203,7 @@ P.gustos=function(){
     '<p>Toque hasta '+MAX_INICIO+'. Saldrán en grande al entrar.</p>'+
     '<div class="gustos" id="lista"></div>'+
     '<div id="msg" aria-live="polite"></div>'+
-    '<div class="pila"><button class="pri ancho" id="seguir" type="button">Seguir →</button></div>',
+    '<div class="pila fija"><button class="pri ancho" id="seguir" type="button">Seguir →</button></div>',
     luego:function(){
       pinta();
       $('lista').onclick=function(e){
@@ -241,7 +242,7 @@ P.personas=function(){
     '<div id="lista"></div>'+
     '<div class="pila"><button type="button" class="btn ancho" id="mas">＋ Añadir otra persona</button></div>'+
     '<div id="msg" aria-live="polite"></div>'+
-    '<div class="pila"><button class="pri ancho" id="seguir" type="button">Seguir →</button>'+
+    '<div class="pila fija"><button class="pri ancho" id="seguir" type="button">Seguir →</button>'+
     '<button type="button" class="btn ancho" id="saltar">Ahora no</button></div>',
     luego:function(){
       pinta();
@@ -275,7 +276,7 @@ P.letra=function(){
     '<h1>¿Lee bien esta letra?</h1>'+
     '<p>Toque el tamaño que vea mejor.</p>'+
     '<div class="letras" id="lista"></div>'+
-    '<div class="pila"><button class="pri ancho" id="listo" type="button">Así está bien ✓</button></div>',
+    '<div class="pila fija"><button class="pri ancho" id="listo" type="button">Así está bien ✓</button></div>',
     luego:function(){
       pinta();
       $('lista').onclick=function(e){var el=e.target.closest('[data-px]');if(!el)return;b.fs=+el.dataset.px;ponerLetra(b.fs);guardarBorrador(b);pinta()};
@@ -298,7 +299,7 @@ P.estilo=function(){
     '<h1>¿Qué estilo le gusta más?</h1>'+
     '<p>Toque uno para verlo. Se puede cambiar cuando quiera.</p>'+
     '<div class="estilos" id="lista"></div>'+
-    '<div class="pila"><button class="pri ancho" id="listo" type="button">Así me gusta ✓</button></div>',
+    '<div class="pila fija"><button class="pri ancho" id="listo" type="button">Así me gusta ✓</button></div>',
     luego:function(){
       pinta();
       $('lista').onclick=function(e){var el=e.target.closest('[data-t]');if(!el)return;b.tema=el.dataset.t;ponerTema(b.tema);guardarBorrador(b);pinta()};
@@ -340,9 +341,24 @@ P.llamar=function(){
   if(!cfg.personas.length){
     return {volver:'#inicio',html:
       '<h1>Llamar</h1>'+
-      '<p>Todavía no hay nadie apuntado.</p>'+
-      '<p>Pida a un familiar que le ayude a apuntar a su gente.</p>'+
-      '<div class="pila"><a class="btn pri ancho" href="#apuntar">Apuntar a alguien</a></div>'};
+      '<p>Apunte aquí a la persona que más llama. Saldrá con un botón grande.</p>'+
+      '<form id="f" class="persona">'+
+        '<label for="n">Nombre</label><input id="n" autocapitalize="words" autocomplete="off" placeholder="Por ejemplo: mi hija Lucía">'+
+        '<label for="t">Teléfono</label><input id="t" inputmode="tel" type="tel" autocomplete="off" placeholder="600 000 000">'+
+        '<div id="msg" aria-live="polite"></div>'+
+        '<div class="pila"><button class="pri ancho" type="submit">✓ Guardar</button></div>'+
+      '</form>'+
+      '<p class="lee">Si le cuesta, pida ayuda a un familiar.</p>'+
+      '<a class="emergencia" href="tel:112"><span aria-hidden="true">🚑</span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>',
+      luego:function(){
+        $('f').onsubmit=function(e){
+          e.preventDefault();
+          var n=$('n').value.trim().slice(0,30),t=$('t').value.trim();
+          if(!n){$('msg').innerHTML='<p class="aviso">Escriba el nombre.</p>';$('n').focus();return}
+          if(!telefonoValido(t)){$('msg').innerHTML='<p class="aviso">Al teléfono le faltan números. Son 9.</p>';$('t').focus();return}
+          cfg.personas.push({n:n,t:t});guardar(cfg);mostrar();
+        };
+      }};
   }
   var movil=function(t){var d=soloNumeros(t).replace(/^34(\d{9})$/,'$1');return /^[67]\d{8}$/.test(d)};
   return {volver:'#inicio',html:
@@ -503,18 +519,16 @@ P.aprender=function(){
 /* ¿Qué móvil tiene? */
 P['aprender-movil']=function(){
   return {volver:'#aprender',html:
-    '<h1>¿Qué móvil tiene?</h1>'+
-    '<p>Así le explicamos los pasos de su móvil.</p>'+
+    '<h1>Dele la vuelta a su móvil</h1>'+
+    '<p class="lee">¿Tiene una manzana dibujada detrás?</p>'+
     '<div class="eleccion">'+
-      '<button type="button" class="btn movil" data-m="android"><span class="ico" aria-hidden="true">🤖</span><span><b>Android</b><small>Samsung, Xiaomi, Motorola, Oppo, Realme…</small></span></button>'+
-      '<button type="button" class="btn movil" data-m="iphone"><span class="ico" aria-hidden="true">🍎</span><span><b>iPhone</b><small>Tiene una manzana dibujada detrás</small></span></button>'+
-      '<button type="button" class="btn movil" id="nose"><span class="ico" aria-hidden="true">🤔</span><span><b>No lo sé</b></span></button>'+
+      '<button type="button" class="btn movil" data-m="iphone"><span class="ico" aria-hidden="true">🍎</span><span><b>Sí, tiene una manzana</b></span></button>'+
+      '<button type="button" class="btn movil" data-m="android"><span class="ico" aria-hidden="true">📱</span><span><b>No, no tiene manzana</b></span></button>'+
     '</div><div id="msg" aria-live="polite"></div>',
     luego:function(){
       app.onclick=function(e){
         var b=e.target.closest('[data-m]');
         if(b){var a=progreso();a.movil=b.dataset.m;guardarProgreso(a);location.hash='#aprender';return}
-        if(e.target.closest('#nose'))$('msg').innerHTML='<p class="bien">Dele la vuelta al móvil. Si ve una manzana mordida, es un iPhone. Si no, es Android.</p>';
       };
     }};
 };

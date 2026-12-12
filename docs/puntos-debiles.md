@@ -1,6 +1,6 @@
 # Puntos débiles (prueba simulada de un abuelo solo, letra «Muy grande», 11/12/2026)
 
-## Graves
+## Graves (arreglados el 12/12/2026; la versión de antes está en anterior/)
 1. El botón de seguir no se ve con letra grande (letra, refranes, resultado del engaño, inicio) → botón principal fijo abajo.
 2. El dibujo de arriba del inicio ocupa media pantalla; solo se ven 2 de 4 botones → más pequeño con letra grande.
 3. La bienvenida no explica qué es El Rincón ni por qué pregunta «¿Está con alguien?».

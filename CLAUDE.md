@@ -26,6 +26,7 @@ NO es una web de ciberseguridad: es **la web de inicio para mayores y personas q
 - Estrellas `rincon.estrellas` (partida 2, perfecta 3, lección nueva 3, pregunta del engaño 1, recuerdo 2). Racha general `rincon.racha`. Planta: 🌱0 🌿10 🌷30 🌻60 🌳120 🌸250.
 - cartel.html: cartel con QR (img/qr.png) y hoja para nietos, para imprimir.
 - **copia/**: la versión del 11/12/2026 antes de las grandes mejoras, entera, por si Manuel quiere volver atrás (se abre en …/el-rincon/copia/). Para volver atrás de verdad: restaurar los archivos desde el commit 2a29fd7.
+- **anterior/**: la versión del 12/12/2026 justo antes de los arreglos de la prueba del abuelo (se abre en …/el-rincon/anterior/). Para volver atrás de verdad: restaurar index.html, css/ y js/ desde el commit c4a064d.
 - antes.html + css/estilos.css + js/app.js + datos (lecciones, retos, guías, ejemplos): **versión 1**, guardada sin borrar.
 - docs/plan.md: plan por bloques.
 
