@@ -514,3 +514,6 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 [data-tema=b] .tj .img svg{width:min(4.2em,max(11.5vh,64px));height:min(4.2em,max(11.5vh,64px))}
 /* Sin partir palabras con guiones en los botones grandes («men-saje» confunde) */
 .tj b,.tj small{-webkit-hyphens:manual;hyphens:manual}
+/* Paso del nombre: se ve cómo le saludará la app */
+.saludo-previo{font:900 1.3em var(--titulo);background:#e9f6fc;border-radius:16px;padding:14px 18px;margin-top:6px;overflow-wrap:anywhere}
+.nota-ayuda{background:#fff4cc;border-left:8px solid #e0a800;border-radius:10px;padding:10px 14px;margin-top:14px}

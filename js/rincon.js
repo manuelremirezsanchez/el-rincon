@@ -169,12 +169,12 @@ var P={};
 /* Primera vez */
 P.bienvenida=function(){
   return {sinVolver:true,html:
-    '<h1>¡Bienvenido a El Rincón!</h1>'+
+    '<h1>¡Hola! Esto es El Rincón</h1>'+
     '<p class="lee">Aquí puede jugar, llamar a los suyos y saber si un mensaje es un engaño.</p>'+
     '<p>Antes, una pregunta: <b>¿hay alguien a su lado ayudándole?</b></p>'+
     '<div class="eleccion">'+
-      '<a class="btn" href="#acompanado"><span class="ico" aria-hidden="true">👥</span>Sí, estoy acompañado</a>'+
-      '<a class="btn" href="#solo"><span class="ico" aria-hidden="true">🙋</span>No, estoy solo</a>'+
+      '<a class="btn" href="#acompanado"><span class="ico" aria-hidden="true">👥</span>Sí, alguien me ayuda</a>'+
+      '<a class="btn" href="#solo"><span class="ico" aria-hidden="true">🙋</span>No, lo hago sin ayuda</a>'+
     '</div>'};
 };
 P.acompanado=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
@@ -217,10 +217,14 @@ P.nombre=function(){
   var b=borrador();
   return {volver:b.volverA||(cfg?'#familia':'#bienvenida'),html:
     etiquetaPaso(b,1)+
-    '<h1>¿Cómo se llama?</h1>'+
-    '<form id="f"><label for="n">Su nombre</label><input id="n" autocomplete="given-name" autocapitalize="words" value="'+esc(b.nombre)+'" placeholder="Por ejemplo: Antonio">'+
+    '<h1>¿Quién va a usar este móvil?</h1>'+
+    '<p class="nota-ayuda">👋 Si usted solo está ayudando, escriba el nombre de la persona a la que ayuda, <b>no el suyo</b>.</p>'+
+    '<form id="f"><label for="n">Nombre de quien usa este móvil</label><input id="n" autocomplete="off" autocapitalize="words" value="'+esc(b.nombre)+'" placeholder="Por ejemplo: Carmen">'+
+    '<p class="lee">Así le saludaremos al entrar:</p><div class="saludo-previo" id="prev"></div>'+
     '<div class="pila fija"><button class="pri ancho" type="submit">Seguir →</button></div></form>',
     luego:function(){
+      var prev=function(){var n=$('n').value.trim().slice(0,30);$('prev').textContent=saludoHora()+(n?', '+n:'')};prev();
+      $('n').oninput=prev;
       $('f').onsubmit=function(e){e.preventDefault();b.nombre=$('n').value.trim().slice(0,30);avanzar(b,'#gustos')};
     }};
 };
