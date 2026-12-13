@@ -68,6 +68,15 @@ var vestirInicio=function(){
   var mom=momento(),cli=clima();
   cab.setAttribute('data-momento',mom);cab.setAttribute('data-clima',cli);
   var viejo=cab.querySelector('.v-cielo');if(viejo)viejo.remove();
+  /* Si hay fotos de pueblos, una cada día de fondo (con una sombra para que el saludo se lea bien) */
+  var fotos=D.fotosInicio||[];
+  if(fotos.length){
+    var f=fotos[diaDelAno%fotos.length],osc=mom==='noche'?'.45,.75':'.15,.62';
+    cab.classList.add('con-foto');
+    cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
+    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">📍 '+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):'')+'</small>');
+    return;
+  }
   cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
 };
 var inicioBase=P.inicio;
