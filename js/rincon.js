@@ -580,7 +580,7 @@ P.aprender=function(){
   }).join('');
   return {volver:'#inicio',html:
     '<h1>Clases del móvil</h1>'+
-    (estrellas>0||racha>0?'<div class="marcador">'+(estrellas>0?'<span>⭐ '+estrellas+' estrellas</span>':'')+(racha>0?'<span>🔥 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span>':'')+'</div>':'')+
+    (estrellas>0||racha>0?'<div class="marcador">'+(estrellas>0?'<span>⭐ '+estrellas+' estrellas</span>':'')+(racha>0?'<span>📅 '+racha+' '+(racha===1?'día seguido':'días seguidos')+'</span>':'')+'</div>':'')+
     (sig?'<div class="hoy-tarjeta"><p class="lee">'+(hoyHecha?'¡Hoy ya ha aprendido algo! ¿Una más?':'Su lección de hoy:')+'</p><h2><span aria-hidden="true">'+sig.ico+'</span> '+esc(sig.t)+'</h2><button type="button" class="pri ancho grande-btn" data-empezar="'+sig.id+'">Empezar →</button></div>'
         :'<div class="hoy-tarjeta"><h2>🏆 ¡Ha terminado todas las lecciones!</h2><p>Muy pronto habrá más.</p></div>')+
     '<div id="msg" aria-live="polite"></div>'+
@@ -708,7 +708,7 @@ P.bien=function(){
     '<div class="fiesta"><div class="estrellas-fiesta" aria-hidden="true"><span>⭐</span><span>⭐</span><span>⭐</span></div>'+
     '<h1>¡Muy bien'+nombreTrato()+'!</h1>'+
     '<p>'+(ultimaTerminada.nueva?'Ha ganado 3 estrellas.':'Ha repasado la lección.')+' Ya tiene '+st.get('estrellas',0)+' ⭐</p>'+
-    '<p>🔥 '+(r===1?'¡Primer día aprendiendo!':r+' días seguidos aprendiendo. ¡Siga así!')+'</p></div>'+
+    '<p>📅 '+(r===1?'¡Primer día aprendiendo!':r+' días seguidos aprendiendo. ¡Siga así!')+'</p></div>'+
     '<div class="pila">'+(sig?'<button type="button" class="pri ancho grande-btn" id="seguir">Siguiente lección: '+esc(sig.t)+' →</button>':'')+
     '<a class="btn ancho" href="#aprender">Ver mi camino</a><a class="btn ancho" href="#inicio">Volver al inicio</a></div>',
     luego:function(){if($('seguir'))$('seguir').onclick=function(){abrirLeccion(sig.id)}}};

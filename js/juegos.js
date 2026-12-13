@@ -31,7 +31,7 @@ R.planta=planta;R.JUEGOS=JUEGOS;
 R.EXTRAS.push(function(){
   var n=estrellas(),p=planta(n),r=R.racha();
   if(!n)return '';
-  return '<a class="tira" href="#planta" aria-label="Su planta: '+n+' estrellas"><span class="tira-planta" aria-hidden="true">'+p.e+'</span><span>⭐ '+n+(r>1?' · 🔥 '+r:'')+'</span></a>';
+  return '<a class="tira" href="#planta" aria-label="Su planta: '+n+' estrellas"><span class="tira-planta" aria-hidden="true">'+p.e+'</span><span>⭐ '+n+'</span></a>';
 });
 
 /* ---------- Menú de juegos ---------- */
@@ -39,7 +39,7 @@ P.jugar=function(){
   var n=estrellas(),r=D.refranes||[],hoy=r[diaDelAno()%r.length]||['',''];
   return {volver:'#inicio',html:
     '<h1>Jugar</h1>'+
-    (n>0?'<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span>'+(R.racha()>1?'<span>🔥 '+R.racha()+'</span>':'')+'</a>':'')+
+    (n>0?'<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span>'+'</a>':'')+
     '<div class="juegos">'+JUEGOS.map(function(j){
       var cerrado=n<j.abre;
       return '<a class="juego'+(cerrado?' cerrado':'')+'" style="--c:'+j.c+'" href="'+(cerrado?'#planta':'#'+j.id)+'"><span class="jico" aria-hidden="true">'+(cerrado?'🔒':j.ico)+'</span><span><b>'+esc(j.t)+'</b><small>'+(cerrado?'Se abre con '+j.abre+' ⭐ (le faltan '+(j.abre-n)+')':esc(j.x))+'</small></span></a>';
@@ -260,7 +260,7 @@ P.planta=function(){
     '<h1>Su planta: '+esc(p.t.toLowerCase())+'</h1>'+
     '<p>Tiene <b>'+n+' ⭐</b>. '+(sig?'Con '+sig.min+' ⭐ será '+sig.t.toLowerCase()+' '+sig.e+'.':'¡Ha llegado a lo más alto!')+'</p>'+
     (sig?'<div class="barra-progreso"><span style="width:'+Math.round((n-p.min)/(sig.min-p.min)*100)+'%"></span></div>':'')+
-    '<p>🔥 '+(R.racha()>1?R.racha()+' días seguidos. ¡Qué constancia!':'Vuelva mañana y empezará su racha.')+'</p></div>'+
+    '<p>📅 '+(R.racha()>1?R.racha()+' días seguidos. ¡Qué constancia!':'Vuelva mañana y empezará su racha.')+'</p></div>'+
     '<h2>Cómo ganar estrellas</h2><ul class="lista-grande"><li>🎲 Cada partida: 2 ⭐ (3 si es perfecta)</li><li>📱 Cada lección nueva: 3 ⭐</li><li>🕵️ La pregunta del engaño: 1 ⭐</li></ul>'+
     '<h2>Lo que se abre con estrellas</h2><ul class="lista-grande">'+JUEGOS.filter(function(j){return j.abre}).map(function(j){return '<li>'+(n>=j.abre?'✅':'🔒')+' '+esc(j.t)+' — '+j.abre+' ⭐</li>'}).join('')+
       PLANTA.slice(1).map(function(x){return '<li>'+(n>=x.min?'✅':'🔒')+' '+x.e+' '+esc(x.t)+' — '+x.min+' ⭐</li>'}).join('')+'</ul>'+

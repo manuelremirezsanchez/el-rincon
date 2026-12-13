@@ -83,7 +83,7 @@ RINCON.santos={
 RINCON.fiestas={
   '1-1':'🎉 ¡Feliz Año Nuevo!','5-1':'👑 Esta noche llegan los Reyes Magos.','6-1':'👑 ¡Feliz día de Reyes!',
   '14-2':'❤️ Hoy es San Valentín.','19-3':'👨 Hoy es el Día del Padre.',
-  '1-5':'🌼 Hoy es el Día del Trabajo. ¡Buen día de descanso!','24-6':'🔥 Hoy es San Juan, la noche más corta del año.',
+  '1-5':'🌼 Hoy es el Día del Trabajo. ¡Buen día de descanso!','24-6':'🌙 Hoy es San Juan, la noche más corta del año.',
   '26-7':'👵👴 ¡Hoy es el Día de los Abuelos! Felicidades.','15-8':'☀️ Hoy es la Virgen de agosto, día de fiesta.',
   '12-10':'🇪🇸 Hoy es la Fiesta Nacional y la Virgen del Pilar.','1-11':'🕯️ Hoy es Todos los Santos.',
   '6-12':'📜 Hoy es el Día de la Constitución.','8-12':'⭐ Hoy es la Inmaculada, día de fiesta.',

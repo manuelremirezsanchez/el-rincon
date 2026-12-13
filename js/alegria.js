@@ -1,5 +1,5 @@
 /* El Rincón — «que tenga vida», sin añadir nada que aprender:
-   1. El paisaje del inicio cambia con la hora, el tiempo de su pueblo y las fiestas.
+   1. El cielo del inicio cambia con la hora (sol, luna) y con nubes si está nublado. Sin nada que caiga ni parpadee.
    2. Una frase distinta cada día bajo la fecha (fiestas, su santo, el tiempo, su racha).
    3. Celebraciones: confeti y un sonido suave al terminar una partida o una clase.
    4. La sorpresa del día en el inicio: una adivinanza o un chiste (1 ⭐ la primera vez al día).
@@ -22,28 +22,14 @@ var clima=function(){
   if(c===3||c===45||c===48)return 'nubes';
   return '';
 };
-var temporada=function(){
-  var m=hoy.getMonth()+1,d=hoy.getDate(),n=m*100+d;
-  if(n>=1215||n<=107)return 'navidad';
-  if(n>=321&&n<=620)return 'primavera';
-  if(n>=922&&n<=1130)return 'otono';
-  return '';
-};
 
 /* Lo que se dibuja encima del paisaje (solo en el estilo Ilustrado, que es el de casi todos) */
-var trozos=function(n,f){var o='';for(var i=0;i<n;i++)o+=f(i);return o};
-var azar=function(i,k){var x=Math.sin(i*99.7+k*13.1)*10000;return x-Math.floor(x)};
-var adornos=function(mom,cli,tem){
+/* Sencillo y quieto: solo sol de día, luna de noche y nubes si está nublado. Nada cae ni parpadea. */
+var adornos=function(mom,cli){
   var o='';
-  if(mom==='noche')o+='<span class="v-luna" aria-hidden="true"></span>'+trozos(14,function(i){return '<i class="v-estrella" style="left:'+(azar(i,1)*96+2)+'%;top:'+(azar(i,2)*55+4)+'%;animation-delay:-'+(azar(i,3)*3).toFixed(1)+'s"></i>'});
-  else if(!cli)o+='<span class="v-sol" aria-hidden="true"></span>';
-  if(cli==='nubes'||cli==='lluvia'||cli==='nieve')o+='<span class="v-nube n1"></span><span class="v-nube n2"></span>';
-  if(cli==='lluvia')o+=trozos(26,function(i){return '<i class="v-gota" style="left:'+(azar(i,4)*100)+'%;animation-delay:-'+(azar(i,5)*1.4).toFixed(2)+'s;animation-duration:'+(0.7+azar(i,6)*0.5).toFixed(2)+'s"></i>'});
-  if(cli==='nieve')o+=trozos(22,function(i){return '<i class="v-copo" style="left:'+(azar(i,7)*100)+'%;animation-delay:-'+(azar(i,8)*5).toFixed(1)+'s;animation-duration:'+(4+azar(i,9)*4).toFixed(1)+'s">❄</i>'});
-  if(tem==='otono'&&!cli)o+=trozos(6,function(i){return '<i class="v-hoja" style="left:'+(azar(i,10)*90+5)+'%;animation-delay:-'+(azar(i,11)*8).toFixed(1)+'s">'+(i%2?'🍂':'🍁')+'</i>'});
-  if(tem==='primavera')o+=trozos(5,function(i){return '<i class="v-florecilla" style="left:'+(20+i*14+azar(i,12)*6)+'%">'+['🌼','🌷','🌸'][i%3]+'</i>'});
-  if(tem==='navidad')o+='<svg class="v-guirnalda" viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q50 26 100 8 T200 8 T300 8 T400 4" fill="none" stroke="#3f6b3a" stroke-width="2"/>'+
-    trozos(16,function(i){var x=12+i*24.5,y=8+Math.abs(Math.sin((x/100)*Math.PI))*12;return '<circle class="v-bombilla b'+(i%4)+'" cx="'+x.toFixed(1)+'" cy="'+(y+4).toFixed(1)+'" r="4"/>'})+'</svg>';
+  if(mom==='noche')o+='<span class="v-luna"></span>';
+  else if(!cli)o+='<span class="v-sol"></span>';
+  if(cli)o+='<span class="v-nube n1"></span><span class="v-nube n2"></span>';
   return '<div class="v-cielo" aria-hidden="true">'+o+'</div>';
 };
 
@@ -56,7 +42,7 @@ var fraseDelDia=function(){
   if(madre)return '💐 Hoy es el Día de la Madre.';
   if((D.fiestas||{})[dm])return D.fiestas[dm];
   var r=R.racha();
-  if(r>=2&&(r<=3||r%5===0))opciones.push('🔥 '+(r===2?'Segundo':r===3?'Tercer':r)+(r>3?' días':' día')+' seguido viniendo. ¡Qué alegría verle!');
+  if(r>=2&&(r<=3||r%5===0))opciones.push('Hoy es su '+(r===2?'segundo':r===3?'tercer':r+'.º')+' día seguido por aquí. Qué alegría verle.');
   var t=tiempoGuardado(),l=c.lugar;
   if(t&&l){var d=t.dias&&t.dias[0],cl=clima(),T=t.ahora.t,donde=T+'° en '+(l.n==='su zona'?'su zona':l.n)+'. ';
     opciones.push(cl==='nieve'?'❄️ '+donde+'Está nevando: mejor quedarse calentito.':
@@ -79,10 +65,10 @@ var vestirInicio=function(){
     var gr=document.querySelector('#app .grandes');if(gr)gr.insertAdjacentHTML('afterend','<p class="frase-dia">'+esc(f)+'</p>')
   }
   if(tema!=='b')return;
-  var mom=momento(),cli=clima(),tem=temporada();
-  cab.setAttribute('data-momento',mom);cab.setAttribute('data-clima',cli);cab.setAttribute('data-temporada',tem);
+  var mom=momento(),cli=clima();
+  cab.setAttribute('data-momento',mom);cab.setAttribute('data-clima',cli);
   var viejo=cab.querySelector('.v-cielo');if(viejo)viejo.remove();
-  cab.insertAdjacentHTML('afterbegin',adornos(mom,cli,tem));
+  cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
 };
 var inicioBase=P.inicio;
 P.inicio=function(){
