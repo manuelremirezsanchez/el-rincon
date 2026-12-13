@@ -74,7 +74,7 @@ var vestirInicio=function(){
     var f=fotos[diaDelAno%fotos.length],osc=mom==='noche'?'.45,.75':'.15,.62';
     cab.classList.add('con-foto');
     cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
-    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">📍 '+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):'')+'</small>');
+    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">📍 '+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):(f.web?' · Foto: '+esc(f.web):''))+'</small>');
     return;
   }
   cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
@@ -91,6 +91,24 @@ P.inicio=function(){
     setTimeout(function(){if(location.hash==='#inicio'||location.hash===''){var f=document.querySelector('.frase-dia');if(f&&!tiempoGuardado.antes&&tiempoGuardado())f.remove();vestirInicio()}},2500);
   };
   tiempoGuardado.antes=!!tiempoGuardado();
+  return v;
+};
+
+/* La bienvenida, con una foto de manos (abuelo y nieto) que da calidez */
+var bienvenidaBase=P.bienvenida;
+if(bienvenidaBase)P.bienvenida=function(){
+  var v=bienvenidaBase.apply(this,arguments),fb=D.fotoBienvenida;
+  if(v&&fb&&fb.f){
+    v.html='<div class="foto-bienvenida" role="img" aria-label="Las manos de un abuelo y su nieto" style="background-image:url(\''+fb.f+'\')"></div>'+v.html;
+    /* Los dos botones tienen que verse sin bajar: si no caben, la foto se encoge, y si queda muy pequeña, se quita */
+    var luego=v.luego;v.luego=function(){
+      if(luego)luego.apply(this,arguments);
+      var foto=document.querySelector('.foto-bienvenida'),bs=document.querySelectorAll('.eleccion .btn'),ult=bs[bs.length-1];
+      if(!foto||!ult)return;
+      var sobra=ult.getBoundingClientRect().bottom+12-innerHeight;
+      if(sobra>0){var h=foto.getBoundingClientRect().height-sobra;if(h<80)foto.remove();else foto.style.height=h+'px'}
+    };
+  }
   return v;
 };
 

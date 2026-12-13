@@ -5,4 +5,11 @@
    Si la lista está vacía, sale el dibujo de las casitas como siempre. */
 window.RINCON=window.RINCON||{};
 RINCON.fotosInicio=[
+  {f:'img/fondo/calpe.jpg', lugar:'Calpe (Alicante)', web:'Unsplash'},
+  {f:'img/fondo/cadaques.jpg', lugar:'Cadaqués (Girona)', web:'Unsplash'},
+  {f:'img/fondo/valencia.jpg', lugar:'Valencia', web:'Unsplash'},
+  {f:'img/fondo/andalucia.jpg', lugar:'Andalucía', web:'Unsplash'},
+  {f:'img/fondo/valencia-calle.jpg', lugar:'Valencia', web:'Unsplash'}
 ];
+/* Foto de la pantalla de bienvenida (la primera vez) */
+RINCON.fotoBienvenida={f:'img/fondo/manos.jpg', web:'Unsplash'};

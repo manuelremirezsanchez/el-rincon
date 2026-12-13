@@ -587,3 +587,4 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 [data-tema=b] .cab.con-foto .paisaje{display:none}
 [data-tema=b] .cab.con-foto{padding-top:clamp(20px,6vh,56px);padding-bottom:clamp(34px,7vh,64px)}
 .foto-pie{position:absolute;right:10px;bottom:6px;z-index:2;max-width:calc(100% - 20px);font-size:max(12px,.48em);color:#fff;opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foto-bienvenida{height:clamp(84px,19vh,190px);margin:0 0 14px;border-radius:20px;background:#d9cfc4 center 62%/cover no-repeat}
