@@ -1,33 +1,47 @@
 {
- "fecha": "2026-12-12",
- "fechaTexto": "Noticias del sábado 12 de diciembre",
+ "fecha": "2026-12-13",
+ "fechaTexto": "Noticias del domingo 13 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "España ya conoce a sus rivales para la defensa del trono en el Mundial 2027",
-   "x": "Las vigentes campeonas del mundo se medirán a Argentina, Australia y Malawi.",
-   "link": "https://www.20minutos.es/deportes/futbol/sorteo-mundial-femenino-futbol-brasil-2027-directo-ultima-hora-los-rivales-espana_7072334_6.html",
+   "t": "Hipotecas y créditos más caros aguardan una nueva subida de tipos del BCE antes de acabar el año",
+   "x": "xxxx",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-prepara-subida-tipos-afecta-hipotecas-euribor_7072312_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Un acertante de Euromillones se lleva el bote de 157 millones de euros",
-   "x": "En España ha habido un nuevo millonario gracias al sorteo de El Millón.",
-   "link": "https://www.20minutos.es/nacional/un-acertante-euromillones-se-lleva-bote-157-millones-euros_7072530_0.html",
+   "t": "Marouane y Toni, de los mercadillos a vender duchas por toda España gracias a un vídeo viral: \"Le hemos salido a la gente hasta en la sopa\"",
+   "x": "Dos jóvenes murcianos han convertido su experiencia en los mercadillos en un negocio que vende por toda España. Un vídeo en el que ponían a prueba sus platos de ducha disparó su popularidad.",
+   "link": "https://www.20minutos.es/nacional/marouane-toni-los-mercadillos-vender-duchas-por-toda-espana-gracias-un-video-viral-le-hemos-salido-gente-hasta-sopa_7069880_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La verdad sobre el 'virus misterioso' que no es ni gripe ni covid y causa miles de pacientes este invierno: \"Va a ser una estación dura\"",
-   "x": "Uno de los candidatos es el virus sincitial respiratorio (VSR), pero son varios los que están circulando en niveles altos.",
-   "link": "https://www.20minutos.es/salud/verdad-virus-misterioso-no-gripe-covid-causa-miles-pacientes-invierno_7072432_0.html",
+   "t": "Los alimentos navideños que más se han encarecido en el último año",
+   "x": "Los precios de los alimentos frescos navideños han experimentado un notable ascenso durante el último año. Su coste ha experimentado una subida media del 8,6% desde diciembre de 2025, según la OCU.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-alimentos-navidenos-que-mas-se-han-encarecido-ultimo-ano_7071151_1.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Hacienda confirma el inicio de la campaña de la Renta 2027: esta es la fecha para presentar la declaración",
-   "x": "Los primeros en poder presentar sus declaraciones serán aquellos que opten por la vía telemática.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-confirma-inicio-campana-renta-fecha-presentar-declaracion_7072352_0.html",
+   "t": "Un trabajador de un estanco revela cuál es el sueldo neto que gana al año en España",
+   "x": "Aunque un estanco puede llegar a facturar \"uno o dos millones\" al año, el sueldo neto de un estanquero es muy inferior a esa cantidad.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/un-trabajador-un-estanco-revela-cual-es-sueldo-neto-que-gana-ano-espana_7072683_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "La apertura de la Casa de Vargas, el Arco de la Victoria y un museo en el Templo de Debod: los proyectos en Moncloa-Aravaca",
+   "x": "El Ayuntamiento de Madrid destina 11,9 millones de euros en inversiones territorializadas en el distrito de Moncloa-Aravaca durante 2027.",
+   "link": "https://www.20minutos.es/madrid/apertura-casa-vargas-arco-victoria-un-museo-templo-debod-los-proyectos-moncloa-aravaca-para-2027_7071947_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Los dos síntomas específicos de Perijove, la nueva variante de covid que vigila la OMS y que ya ha llegado a España",
+   "x": "Los médicos sostienen que esta cepa es más activa y se une con mayor eficacia a nuestras células para causar la covid-19.",
+   "link": "https://www.20minutos.es/salud/sintomas-especificos-perijove-nueva-variante-covid-vigila-oms-llegado-espana_7072572_0.html",
    "fuente": "20minutos"
   },
   {
@@ -39,45 +53,45 @@
   },
   {
    "sec": "espana",
-   "t": "España abona el penúltimo pago del rescate de 41.000 millones a la banca de 2012",
-   "x": "El Mecanismo Europeo de Estabilidad concedió a España un préstamo de más de 41.000 millones de euros.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-abona-penultimo-pago-rescate-41-000-millones-banca-2012_7072451_0.html",
+   "t": "Dos acertantes de la Primitiva ganan más de 600.000 euros y el bote sube a 16,3 millones",
+   "x": "En la segunda categoría, otro acertante de la Primitiva ha ganado un premio de más de 200.000 euros.",
+   "link": "https://www.20minutos.es/nacional/dos-acertantes-primitiva-ganan-mas-600-000-euros-bote-sube-16-3-millones_7072701_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Picardo se despide del Gobierno de Gibraltar recreando el mítico baile del actor Hugh Grant en la película 'Love Actually'",
-   "x": "En la grabación, realizada en la sede del Gobierno gibraltareño, Picardo aparece bailando al ritmo del tema 'Jump (For My Love)', de The Pointer Sisters.",
-   "link": "https://www.20minutos.es/internacional/fabian-picardo-se-despide-gobierno-gibraltar-recreando-mitico-baile-actor-hugh-grant-pelicula-love-actually_7072457_0.html",
+   "t": "Una carta, disputas Sánchez-Feijóo y una rabieta en Bruselas: la intrahistoria del 'eurodrama' por el Consejo Europeo aplazado",
+   "x": "Costa decidió posponer la cumbre al asumir que no podía firmarse el acuerdo sin el voto de España y los líderes europeos quedaron en shock porque el presupuesto mete mucha prisa a los 27.",
+   "link": "https://www.20minutos.es/internacional/una-carta-disputas-sanchez-feijoo-una-rabieta-bruselas-intrahistoria-eurodrama-por-consejo-europeo-aplazado_7072135_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El reparto original de 'Los vigilantes de la playa', irreconocible en el estreno del 'remake' de la serie",
-   "x": "No estuvieron en el evento, los dos protagonistas más famosos de la serie: David Hasselhoff y Pamela Anderson.",
-   "link": "https://www.20minutos.es/television/reparto-original-vigilantes-playa-irreconocible-estreno-remaje-mitica-serie_7072486_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "Georgina se saca el carnet en la misma autoescuela que Belén Esteban y lo celebra con un lujoso vehículo",
-   "x": "La 'influencer' acudió en la autoescuela de San Cristóbal de Cuena, donde también aprobaron famosos como Manuel Carrasco, Quevedo y Laura Escanes.",
-   "link": "https://www.20minutos.es/gente/georgina-se-saca-carnet-misma-autoescuela-cuenca-que-belen-esteban-celebra-comprandose-un-lujoso-coche-dorado_7071597_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "Este es el perfil de los mejores dueños de perros, según la ciencia: jóvenes, sin hijos o con niños pequeños",
-   "x": "En general, el 12% de los dueños de mascotas coincidieron en que su mascota era más importante para ellos que cualquier ser humano.",
-   "link": "https://www.20minutos.es/animaleros/perros/perfil-mejores-duenos-perros-segun-ciencia-jovenes-sin-hijos-ninos-pequenos_7072499_0.html",
+   "t": "La misteriosa emisora de radio rusa secreta que solo emite zumbidos aumenta la actividad y lanza 23 nuevos mensajes",
+   "x": "Se cree que la emisora forma parte de una red de radio militar rusa de alta frecuencia utilizada para mantener en secreto el mando y control sobre las tropas del país.",
+   "link": "https://www.20minutos.es/internacional/misteriosa-emisora-radio-rusa-secreta-solo-emite-zumbidos-aumenta-actividad-lanza-nuevos-mensajes_7072614_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "buenas",
-   "t": "El 'sol artificial' creado por China bate un nuevo récord mundial: genera un ciclo continuo de plasma durante tres horas",
-   "x": "Se trata de un avance fundamental en la búsqueda de energía limpia ilimitada mediante la fusión nuclear.",
-   "link": "https://www.20minutos.es/ciencia/sol-artificial-creado-china-bat-nuevo-record-mundial-genera-ciclo-continuo-plasma-durante-tres-horas_7072475_0.html",
+   "t": "Croquetas e investigación: las segundas vidas de ideas que cambiaron el tratamiento del cáncer",
+   "x": "De la inmunoterapia a las CAR-T y los anticuerpos conjugados, la investigación ha convertido ideas arrinconadas en tratamientos que hoy mejoran la vida de muchas personas con cáncer.",
+   "link": "https://www.20minutos.es/salud/croquetas-investigacion-segundas-vidas-ideas-cambiaron-tratamiento-cancer_7069663_0.html",
    "fuente": "20minutos"
+  },
+  {
+   "sec": "buenas",
+   "t": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
+   "x": "La población extranjera muestra temor de que el nuevo gobierno cumpla sus promesas xenófobas pero cree que el día a día en el poder se lo impedirá",
+   "link": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
+   "fuente": "El País"
+  },
+  {
+   "sec": "buenas",
+   "t": "La abuela no cocinaba con carragenina: cómo abandonamos los fogones para tirar de ultraprocesados",
+   "x": "La falta de tiempo ha vaciado las cocinas españolas, algo que está impactando en nuestra salud",
+   "link": "https://elpais.com/salud-y-bienestar/2026-12-13/la-abuela-no-cocinaba-con-carragenina-como-abandonamos-los-fogones-para-tirar-de-ultraprocesados.html",
+   "fuente": "El País"
   },
   {
    "sec": "deportes",
@@ -137,9 +151,16 @@
   },
   {
    "sec": "cultura",
-   "t": "Hallado en Madrid un asentamiento alano del siglo V, el primero de la península Ibérica",
-   "x": "Los arqueólogos han encontrado en El Salmoral una necrópolis, 400 estructuras y porcelana china de la Ruta de la Seda",
-   "link": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+   "t": "Álex Grijelmo, ante su ingreso en la RAE: “El lenguaje es un termómetro de la sociedad: nos dice si está más o menos enferma”",
+   "x": "El periodista y escritor pronunciará su discurso esta tarde en la Real Academia Española, donde pasará a ocupar el sillón o",
+   "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Las cartas de amor de Chopin a otros hombres desmienten al mujeriego de su nuevo ‘biopic’",
+   "x": "El investigador Moritz Weber impugna dos siglos de manipulaciones sobre la vida sentimental del compositor polaco y documenta la huella de sus amores masculinos en algunas de sus obras",
+   "link": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
    "fuente": "El País Cultura"
   },
   {
@@ -158,23 +179,16 @@
   },
   {
    "sec": "cultura",
-   "t": "‘GTA VI’ arrasa en los Game Awards, los Oscar de los videojuegos, y se alza como Juego del Año 2026",
-   "x": "La entrega del estudio Rockstar se lleva ocho de las nueve nominaciones a las que aspiraba. El remake de ‘Zelda: Ocarina of Time’ le arrebata mejor dirección artística",
-   "link": "https://elpais.com/cultura/2026-12-11/gta-vi-arrasa-en-los-game-awards-los-oscar-de-los-videojuegos-y-se-alza-como-juego-del-ano-2026.html",
+   "t": "Inés Fernández-Ordóñez, una directora para renovar la tradición de la RAE",
+   "x": "La primera mujer al frente de la institución llega respaldada por una trayectoria filológica dedicada a la historia del español y la dialectología",
+   "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-una-directora-para-renovar-la-tradicion-de-la-rae.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Carmen Iglesias abandona la dirección de la Academia de Historia tras 12 años en el puesto",
-   "x": "A sus 84 años, la primera historiadora que ha ocupado ese cargo ha aducido “proyectos personales” para su dimisión",
-   "link": "https://elpais.com/cultura/2026-12-11/carmen-iglesias-abandona-la-direccion-de-la-academia-de-historia-tras-12-anos-en-el-puesto.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
-   "x": "La Academia escogía entre la filóloga, que ocupa la silla P desde febrero de 2011, y el periodista y escritor Juan Luis Cebrián",
-   "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+   "t": "Marta Robles: “Dicen que soy estirada, pero lo mío es puro miedo”",
+   "x": "La periodista y escritora cumple 40 años de presencia constante en televisión, radio y prensa, y publica ‘El anillo de Eloísa’, premio Ateneo de Sevilla, su vigésima novela",
+   "link": "https://elpais.com/cultura/2026-12-13/marta-robles-dicen-que-soy-estirada-pero-lo-mio-es-puro-miedo.html",
    "fuente": "El País Cultura"
   }
  ]
