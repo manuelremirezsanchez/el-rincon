@@ -242,7 +242,7 @@ R.EXTRAS.push(function(){
 var ics=function(a){
   var dt=(a.tipo==='cita'?a.fecha:hoyISO()).replace(/-/g,'')+'T'+(a.hora||'09:00').replace(':','')+'00';
   var lineas=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//El Rincon//ES','BEGIN:VEVENT','UID:'+a.id+'@el-rincon','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',
-    'DTSTART:'+dt,'DURATION:PT15M','SUMMARY:'+(a.tipo==='cita'?'🩺 ':'💊 ')+a.t.replace(/[,;\\]/g,' ')];
+    'DTSTART:'+dt,'DURATION:PT15M','SUMMARY:'+(a.tipo==='cita'?'Cita: ':'Pastilla: ')+a.t.replace(/[,;\\\n]/g,' ')];
   if(a.tipo==='pastilla')lineas.push('RRULE:FREQ=DAILY');
   lineas.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+a.t.replace(/[,;\\]/g,' '),'TRIGGER:'+(a.tipo==='cita'?'-PT60M':'PT0M'),'END:VALARM','END:VEVENT','END:VCALENDAR');
   return 'data:text/calendar;charset=utf-8,'+encodeURIComponent(lineas.join('\r\n'));
@@ -262,8 +262,8 @@ P['avisos-editar']=function(){
   var l=avisos();
   return {volver:'#avisos',html:'<h1>Apuntar avisos</h1><p>Pastillas de cada día y citas con el médico.</p>'+
     (l.length?'<ul class="lista-grande">'+l.map(function(a){return '<li class="aviso-fila"><span>'+(a.tipo==='cita'?'🩺 '+fechaBonita(a.fecha)+' ':'💊 ')+esc(a.hora||'')+' · '+esc(a.t)+'</span>'+
-      '<span class="aviso-botones"><a class="btn mini" href="'+ics(a)+'" download="aviso.ics">⏰ Alarma</a><button type="button" class="btn mini" data-quitar="'+a.id+'">✕</button></span></li>'}).join('')+'</ul>'+
-      '<p class="suave">«⏰ Alarma» lo apunta en el calendario del móvil para que suene aunque El Rincón esté cerrado.</p>':'')+
+      '<span class="aviso-botones"><a class="btn mini" href="#alarma" data-alarma="'+a.id+'">⏰ Que suene</a><button type="button" class="btn mini" data-quitar="'+a.id+'">✕</button></span></li>'}).join('')+'</ul>'+
+      '<p class="suave">«⏰ Que suene» le ayuda a poner la alarma en el reloj del móvil, para que suene aunque El Rincón esté cerrado.</p>':'')+
     '<h2>Apuntar uno nuevo</h2>'+
     '<div class="dos"><button type="button" class="btn" data-tipo="pastilla" aria-pressed="true">💊 Pastilla</button><button type="button" class="btn" data-tipo="cita" aria-pressed="false">🩺 Cita</button></div>'+
     '<label for="av-t">¿Qué es?</label><input id="av-t" placeholder="Por ejemplo: Pastilla de la tensión" autocomplete="off">'+
@@ -276,6 +276,7 @@ P['avisos-editar']=function(){
       app.onclick=function(e){
         var tb=e.target.closest('[data-tipo]');
         if(tb){tipo=tb.dataset.tipo;app.querySelectorAll('[data-tipo]').forEach(function(x){x.setAttribute('aria-pressed',x===tb)});$('av-fecha-c').hidden=tipo!=='cita';$('av-t').placeholder=tipo==='cita'?'Por ejemplo: Médico de cabecera':'Por ejemplo: Pastilla de la tensión';return}
+        var al=e.target.closest('[data-alarma]');if(al){alarmaDe=al.dataset.alarma;return}
         var q=e.target.closest('[data-quitar]');
         if(q){st.set('avisos',avisos().filter(function(a){return a.id!==q.dataset.quitar}));R.mostrar()}
       };
@@ -283,10 +284,78 @@ P['avisos-editar']=function(){
         var t=$('av-t').value.trim(),h=$('av-h').value,f=$('av-f').value;
         if(!t){$('av-msg').innerHTML='<p class="aviso">Escriba qué es.</p>';return}
         if(tipo==='cita'&&!f){$('av-msg').innerHTML='<p class="aviso">Elija el día de la cita.</p>';return}
-        var l=avisos();l.push({id:'a'+Date.now(),tipo:tipo,t:t.slice(0,60),hora:h,fecha:tipo==='cita'?f:''});st.set('avisos',l);R.mostrar();
+        var l=avisos(),id='a'+Date.now();l.push({id:id,tipo:tipo,t:t.slice(0,60),hora:h,fecha:tipo==='cita'?f:''});st.set('avisos',l);alarmaDe=id;alarmaNueva=true;location.hash='#alarma';
       };
     }};
 };
+
+/* Pantalla «Que suene»: una web no puede poner alarmas por su cuenta, así que le guiamos
+   para ponerla en el reloj del móvil (lo más fiable y lo que más suena) y, si quiere, en el calendario. */
+var alarmaDe=null,alarmaNueva=false;
+var esIOS=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var horaDe=function(a){return a.tipo==='cita'?restaHora(a.hora||'09:00',60):(a.hora||'09:00')};
+var restaHora=function(h,min){var p=h.split(':'),m=(+p[0])*60+(+p[1])-min;if(m<0)m+=1440;return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)};
+var googleCal=function(a){
+  var d=(a.tipo==='cita'?a.fecha:hoyISO()).replace(/-/g,''),h=(a.hora||'09:00').replace(':','')+'00',h2=restaHora(a.hora||'09:00',-15).replace(':','')+'00';
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent((a.tipo==='cita'?'🩺 ':'💊 ')+a.t)+
+    '&dates='+d+'T'+h+'/'+d+'T'+h2+'&ctz=Europe/Madrid'+(a.tipo==='pastilla'?'&recur='+encodeURIComponent('RRULE:FREQ=DAILY'):'');
+};
+P.alarma=function(){
+  var a=avisos().filter(function(x){return x.id===alarmaDe})[0];
+  if(!a){location.replace('#avisos-editar');return null}
+  var h=horaDe(a),nueva=alarmaNueva;alarmaNueva=false;
+  return {volver:'#avisos-editar',html:(nueva?'<p class="nota-ayuda">✅ Apuntado. Ahora, para que suene:</p>':'')+
+    '<h1>Que suene a las '+esc(h)+'</h1>'+
+    '<div class="alarma-hora"><b>'+esc(h)+'</b><span>'+(a.tipo==='cita'?'🩺 '+esc(fechaBonita(a.fecha))+' · una hora antes de la cita':'💊 Todos los días')+'</span><span>'+esc(a.t)+'</span></div>'+
+    '<p>Póngala en el <b>reloj</b> de su móvil. Así suena aunque El Rincón esté cerrado.</p>'+
+    '<ol class="pasos-alarma"><li>Abra el «Reloj» ⏰ de su móvil.</li><li>Toque «Alarma» y luego el «+».</li><li>Ponga las <b>'+esc(h)+'</b>.</li><li>Toque «Guardar».</li></ol>'+
+    (a.tipo==='cita'?'<p class="suave">Quítela después de la cita, para que no suene todos los días.</p>':'')+
+    '<div class="pila"><button type="button" class="btn ancho" id="al-practicar">👆 Practicar antes en un móvil de juguete</button>'+
+    '<button type="button" class="btn ancho" id="al-cal">📅 O apuntarlo en el calendario del móvil</button></div>'+
+    '<div id="al-msg" aria-live="polite"></div>'+
+    '<div class="pila"><a class="pri ancho" href="#avisos">✓ Ya está</a></div>',
+    luego:function(){
+      $('al-practicar').onclick=function(){R.abrirLeccion('alarma')};
+      $('al-cal').onclick=function(){
+        if(esIOS){location.href=ics(a);$('al-msg').innerHTML='<p class="nota-ayuda">Si sale un aviso, toque «Añadir» o «Añadir todo».</p>';return}
+        window.open(googleCal(a),'_blank');$('al-msg').innerHTML='<p class="nota-ayuda">Se abre el calendario de Google. Toque «Guardar». Le avisará en la pantalla del móvil.</p>';
+      };
+    }};
+};
+
+/* Mientras El Rincón está abierto: a la hora de la pastilla (o 1 hora antes de la cita) suena y lo dice en grande */
+var sonarAviso=function(){
+  try{var C=window.AudioContext||window.webkitAudioContext;if(!C)return;var c=sonarAviso.c||(sonarAviso.c=new C());if(c.state==='suspended')c.resume();
+    for(var r=0;r<3;r++)[880,660].forEach(function(f,i){var o=c.createOscillator(),g=c.createGain(),t=c.currentTime+r*0.9+i*0.25;
+      o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.18,t+0.02);g.gain.exponentialRampToValueAtTime(0.001,t+0.22);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+0.25)});
+  }catch(e){}
+  if(navigator.vibrate)try{navigator.vibrate([400,200,400,200,400])}catch(e){}
+};
+var mirarAvisos=function(){
+  if(document.querySelector('.alarma-ya'))return;
+  var ahora=new Date(),hm=('0'+ahora.getHours()).slice(-2)+':'+('0'+ahora.getMinutes()).slice(-2),hoy=hoyISO();
+  var sonado=st.get('sonado',{});if(sonado.dia!==R.hoyK())sonado={dia:R.hoyK(),ids:[]};
+  var t=tomadas();
+  var toca=avisos().filter(function(a){
+    if(sonado.ids.indexOf(a.id)>=0)return false;
+    if(a.tipo==='pastilla')return t.ids.indexOf(a.id)<0&&hm>=(a.hora||'09:00')&&hm<=restaHora(a.hora||'09:00',-30);
+    return a.fecha===hoy&&hm>=horaDe(a)&&hm<=(a.hora||'09:00');
+  })[0];
+  if(!toca)return;
+  sonado.ids.push(toca.id);st.set('sonado',sonado);
+  var d=document.createElement('div');d.className='alarma-ya';d.setAttribute('role','alertdialog');d.setAttribute('aria-live','assertive');
+  d.innerHTML='<div class="alarma-caja"><div class="alarma-ico" aria-hidden="true">'+(toca.tipo==='cita'?'🩺':'💊')+'</div>'+
+    '<h2>'+(toca.tipo==='cita'?'Dentro de un rato tiene cita':'Es la hora de su pastilla')+'</h2><p><b>'+esc(toca.t)+'</b>'+(toca.tipo==='cita'?'<br>a las '+esc(toca.hora||''):'')+'</p>'+
+    (toca.tipo==='pastilla'?'<button type="button" class="pri ancho" data-r="tomada">✅ Ya me la he tomado</button>':'')+
+    '<button type="button" class="btn ancho" data-r="cerrar">'+(toca.tipo==='pastilla'?'Luego':'Entendido')+'</button></div>';
+  d.onclick=function(e){var b=e.target.closest('[data-r]');if(!b)return;
+    if(b.dataset.r==='tomada'){var tt=tomadas();if(tt.ids.indexOf(toca.id)<0)tt.ids.push(toca.id);st.set('tomadas',tt)}
+    d.remove();if(location.hash==='#avisos'||location.hash==='#inicio'||location.hash==='')R.mostrar()};
+  document.body.appendChild(d);sonarAviso();
+  if(R.decir)try{R.decir((toca.tipo==='cita'?'Dentro de un rato tiene cita: ':'Es la hora de su pastilla: ')+toca.t)}catch(e){}
+};
+setInterval(mirarAvisos,20000);setTimeout(mirarAvisos,1500);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)mirarAvisos()});
 
 /* ======================= LA LUPA ======================= */
 var flujo=null;

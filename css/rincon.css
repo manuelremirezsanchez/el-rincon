@@ -587,3 +587,15 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 .sorpresa .s-txt{display:flex;flex-direction:column;gap:4px}
 .sorpresa small{font-size:.8em;color:#5a4a2a}
 .sorpresa .s-sol{font:900 1.15em var(--titulo);color:#c2410c}
+
+/* ======== «Que suene» (alarma de los avisos) ======== */
+.alarma-hora{display:grid;justify-items:center;gap:2px;margin:10px 0 14px;padding:14px;border-radius:20px;background:#1e293b;color:#fff;text-align:center}
+.alarma-hora b{font:900 2.6em/1.05 var(--titulo);letter-spacing:.02em}
+.alarma-hora span{font-size:.85em;opacity:.95}
+.pasos-alarma{margin:10px 0 16px;padding-left:1.4em;display:grid;gap:8px;font-size:1.02em}
+.pasos-alarma li{padding-left:4px}
+.alarma-ya{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:rgba(20,24,32,.6)}
+.alarma-caja{width:min(100%,460px);max-height:100%;overflow:auto;background:#fff;color:#1f2937;border-radius:22px;padding:20px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.35);display:grid;gap:12px}
+.alarma-caja h2{margin:0}
+.alarma-caja p{margin:0;font-size:1.05em}
+.alarma-ico{font-size:3em;animation:mecer 1s ease-in-out infinite}
