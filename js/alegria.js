@@ -5,6 +5,8 @@
    4. La sorpresa del día en el inicio: una adivinanza o un chiste (1 ⭐ la primera vez al día).
    Se carga después de las demás piezas y solo añade cosas por encima. */
 (function(){'use strict';
+/* Regalo dibujado a mano para la sorpresa del día */
+var REGALO='<svg viewBox="0 0 48 48"><rect x="8" y="21" width="32" height="21" rx="3" fill="#e4572e"/><rect x="5" y="14" width="38" height="9" rx="2.5" fill="#f0734f"/><rect x="21" y="14" width="6" height="28" fill="#ffc83d"/><path d="M24 14c-3-7-11-9-12-4s7 4 12 4zM24 14c3-7 11-9 12-4s-7 4-12 4z" fill="none" stroke="#ffc83d" stroke-width="3" stroke-linejoin="round"/></svg>';
 var R=window.R,P=R.P,st=R.st,esc=R.esc,$=R.$,D=window.RINCON||{};
 /* La fecha se mira cada vez que se abre el inicio (por si el móvil se queda con la web abierta de un día para otro) */
 var hoy,dm,diaDelAno;
@@ -157,7 +159,7 @@ var sorpresaDeHoy=function(){
 R.EXTRAS.push(function(){
   var s=sorpresaDeHoy();if(!s)return '';
   var vista=st.get('sorpresaDia','')===R.hoyK();
-  return '<button type="button" class="sorpresa'+(vista?' vista':'')+'" id="sorpresa" data-paso="0"><span class="s-ico" aria-hidden="true">🎁</span><span class="s-txt"><b>'+(vista?'Su sorpresa de hoy':'¡Tiene una sorpresa!')+'</b><small>Toque para verla</small></span></button>';
+  return '<button type="button" class="sorpresa'+(vista?' vista':'')+'" id="sorpresa" data-paso="0"><span class="s-ico" aria-hidden="true">'+REGALO+'</span><span class="s-txt"><b>'+(vista?'Su sorpresa de hoy':'¡Tiene una sorpresa!')+'</b><small>Toque para verla</small></span></button>';
 });
 document.addEventListener('click',function(e){
   var b=e.target.closest&&e.target.closest('#sorpresa');if(!b)return;
