@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comprobar el portero de la IA · El Rincón</title>
+<meta name="robots" content="noindex">
+<style>
+body{font:20px/1.5 system-ui,sans-serif;max-width:680px;margin:24px auto;padding:0 16px;color:#152536}
+h1{font-size:1.5em;margin:.2em 0}input{width:100%;font:inherit;padding:10px;border:2px solid #345;border-radius:10px;box-sizing:border-box}
+button{font:700 1em system-ui;padding:12px 18px;border:0;border-radius:12px;background:#2a6bc0;color:#fff;margin-top:12px;cursor:pointer}
+.paso{padding:10px 14px;border-radius:10px;margin:10px 0;background:#f2f3f5}.ok{background:#e3f5e8}.mal{background:#fde8eb}.info{background:#fff4cc}
+small{color:#555}
+</style></head><body>
+<h1>🤖 Comprobar el portero de la IA</h1>
+<p>Esta página es para Manuel. Dice paso a paso si la inteligencia artificial de «¿Este mensaje es un timo?» está lista.</p>
+<label for="u"><b>Dirección del portero</b></label>
+<input id="u" placeholder="https://rincon-ia.….workers.dev/">
+<button id="b">Comprobar</button>
+<div id="r" aria-live="polite"></div>
+<script src="../datos/ia.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)};
+$('u').value=window.RINCON_IA||localStorage.getItem('rincon.porteroPrueba')||'https://rincon-ia.rzsz09.workers.dev/';
+var pon=function(c,t){$('r').insertAdjacentHTML('beforeend','<div class="paso '+c+'">'+t+'</div>')};
+$('b').onclick=async function(){
+  var u=$('u').value.trim();if(!/^https:\/\//.test(u)){alert('La dirección tiene que empezar por https://');return}
+  if(!u.endsWith('/'))u+='/';localStorage.setItem('rincon.porteroPrueba',u);$('r').innerHTML='';
+  // 1. ¿Existe la dirección?
+  try{await fetch(u,{mode:'no-cors',cache:'no-store'})}
+  catch(e){pon('mal','❌ <b>1. No se llega a esa dirección.</b> Puede que esté mal escrita, o que sea nueva y aún no funcione (espere 10 minutos y pruebe otra vez).');return}
+  pon('ok','✅ 1. La dirección existe.');
+  // 2. ¿Tiene nuestro código?
+  var t='';
+  try{t=await (await fetch(u,{cache:'no-store'})).text()}catch(e){}
+  if(t.indexOf('Portero de El Rincón')<0){pon('mal','❌ <b>2. El portero no tiene el código de El Rincón</b> (seguramente tiene el de ejemplo, «Hello World»).<br>En Cloudflare: rincon-ia → <b>Edit code</b> → borre todo → pegue <a href="https://github.com/manuelremirezsanchez/el-rincon/blob/main/portero/portero.js" target="_blank">portero/portero.js</a> → <b>Deploy</b>.');return}
+  pon('ok','✅ 2. El portero tiene el código de El Rincón.');
+  if(t.indexOf('Falta la llave')>=0){pon('mal','❌ <b>3. Falta la llave de Google.</b> En Cloudflare: rincon-ia → Settings → Variables and Secrets → Add → tipo <b>Secret</b>, nombre <b>GEMINI_KEY</b>, valor: la llave de aistudio.google.com → Deploy.');return}
+  pon('ok','✅ 3. La llave de Google está guardada.');
+  // 4. Pregunta de verdad, como lo haría la web
+  var r,d;
+  try{r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({texto:'Hola mamá, se me ha roto el móvil. Hazme un Bizum de 300 euros, es urgente.'})});d=await r.json()}
+  catch(e){pon('mal','❌ <b>4. La web no puede hablar con el portero.</b> Puede que el código pegado sea antiguo: vuelva a pegar portero/portero.js y Deploy.');return}
+  if(r.ok&&d.veredicto){pon('ok','✅ <b>4. ¡Google contesta!</b> Opinión: «'+(d.explicacion||'')+'» '+(d.consejo||''));
+    pon('info','🎉 Todo listo. Para encender el botón en la web, dígale a Claude: <b>«enciende la IA con '+u+'»</b>.');return}
+  var X={llave:'Google no acepta la llave. Vuelva a copiarla de aistudio.google.com y péguela otra vez en GEMINI_KEY.',pais:'Google no ofrece este servicio gratis desde aquí. Avise a Claude.',limite:'Por hoy se ha gastado lo gratis (o se ha probado muchas veces). Mañana vuelve a funcionar.',modelo:'Google ha cambiado el nombre de su IA. Avise a Claude.',origen:'El portero no reconoce esta web. Avise a Claude.','sin-llave':'Falta la llave GEMINI_KEY.',respuesta:'Google ha contestado algo raro. Pruebe en un rato.',google:'No se ha podido hablar con Google. Pruebe en un rato.'};
+  pon('mal','❌ <b>4. '+(X[d.error]||'Algo ha fallado ('+(d.error||r.status)+').')+'</b>'+(d.estado?' <small>(código '+d.estado+')</small>':''));
+};
+</script></body></html>

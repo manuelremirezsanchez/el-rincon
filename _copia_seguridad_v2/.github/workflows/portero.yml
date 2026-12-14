@@ -1,0 +1,32 @@
+# Sube el «portero» de la IA (portero/portero.js) a Cloudflare.
+# Se lanza a mano (Actions → «Subir el portero de la IA» → Run workflow) o al cambiar portero/.
+# Necesita dos secretos en GitHub (Settings → Secrets and variables → Actions):
+#   CLOUDFLARE_API_TOKEN  y  CLOUDFLARE_ACCOUNT_ID   (ver docs/ia-paso-a-paso.md)
+# Si no están, no hace nada (no falla).
+name: Subir el portero de la IA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['portero/portero.js', 'portero/wrangler.toml']
+permissions:
+  contents: read
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: ¿Están los secretos?
+        if: env.CF_TOKEN == ''
+        run: echo "Faltan los secretos de Cloudflare en GitHub. No se sube nada (ver docs/ia-paso-a-paso.md)."
+      - uses: actions/checkout@v4
+        if: env.CF_TOKEN != ''
+      - name: Subir a Cloudflare
+        if: env.CF_TOKEN != ''
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: portero
+          command: deploy

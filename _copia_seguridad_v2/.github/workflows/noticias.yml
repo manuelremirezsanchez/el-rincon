@@ -1,0 +1,23 @@
+# El robot de las noticias: cada mañana a las 6:20 (hora de España en invierno) recoge las noticias y las radios.
+name: Noticias de cada mañana
+on:
+  schedule:
+    - cron: '20 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python robot/noticias.py
+      - name: Guardar si hay cambios
+        run: |
+          git config user.name "Robot de El Rincón"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/noticias.json datos/radios.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Noticias del $(date +%d/%m/%Y)" && git push)
