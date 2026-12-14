@@ -9,3 +9,7 @@ Copiadas tal cual de sus repositorios públicos, después de leerlas (no se cone
 | unslop-anything | github.com/erkamyaman/unslop-anything | 4b92c16f9dc1684e6bb8b903aac52324cbf6ae62 | MIT (LICENSE) |
 
 Importante: las reglas de CLAUDE.md (sencillez para mayores, nada que se mueva, botones grandes) mandan sobre lo que digan estas skills.
+
+## Añadidas el 14/12/2026 (las pidió Manuel)
+- **impeccable**: github.com/pbakaus/impeccable, commit 5b481ccf91eb73792ba2ed14db8706139c2d8def, licencia Apache 2.0 (LICENSE.txt). Copiados solo SKILL.md y reference/ de plugin/skills/impeccable. **No se copian** scripts/ (lanzador de un programa compilado), agents/ ni hooks (se ejecutarían solos al abrir cada sesión). La skill sabe trabajar sin ellos («Launcher unavailable»).
+- **accessibility-general**: github.com/mgifford/accessibility-skills, commit 52a0f4d29db9aed87766e7e4daa0ecdf9cce2310, carpeta skills/ACCESSIBILITY-general (SKILL.md y SYNC.md), licencia AGPL-3.0 (LICENSE.txt). Las skills de temas a las que remite (contraste, lenguaje sencillo…) no están copiadas.

@@ -1,0 +1,181 @@
+{
+ "fecha": "2026-12-12",
+ "fechaTexto": "Noticias del sábado 12 de diciembre",
+ "noticias": [
+  {
+   "sec": "espana",
+   "t": "España ya conoce a sus rivales para la defensa del trono en el Mundial 2027",
+   "x": "Las vigentes campeonas del mundo se medirán a Argentina, Australia y Malawi.",
+   "link": "https://www.20minutos.es/deportes/futbol/sorteo-mundial-femenino-futbol-brasil-2027-directo-ultima-hora-los-rivales-espana_7072334_6.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Un acertante de Euromillones se lleva el bote de 157 millones de euros",
+   "x": "En España ha habido un nuevo millonario gracias al sorteo de El Millón.",
+   "link": "https://www.20minutos.es/nacional/un-acertante-euromillones-se-lleva-bote-157-millones-euros_7072530_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "La verdad sobre el 'virus misterioso' que no es ni gripe ni covid y causa miles de pacientes este invierno: \"Va a ser una estación dura\"",
+   "x": "Uno de los candidatos es el virus sincitial respiratorio (VSR), pero son varios los que están circulando en niveles altos.",
+   "link": "https://www.20minutos.es/salud/verdad-virus-misterioso-no-gripe-covid-causa-miles-pacientes-invierno_7072432_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Hacienda confirma el inicio de la campaña de la Renta 2027: esta es la fecha para presentar la declaración",
+   "x": "Los primeros en poder presentar sus declaraciones serán aquellos que opten por la vía telemática.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hacienda-confirma-inicio-campana-renta-fecha-presentar-declaracion_7072352_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Dani Alves cancela su rueda de prensa tras el 'no' del Barça y emite un comunicado: \"Se ha hecho justicia\"",
+   "x": "El exfutbolista, que finalmente no dará la rueda de prensa que tenía previsto ofrecer este viernes tras la negativa del Barça a cederle un espacio en el Camp Nou, ha emitido un comunicado tras la decisión del Alto…",
+   "link": "https://www.20minutos.es/deportes/dani-alves-tras-sentencia-definitiva-supremo-se-ha-hecho-justicia_7071814_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "España abona el penúltimo pago del rescate de 41.000 millones a la banca de 2012",
+   "x": "El Mecanismo Europeo de Estabilidad concedió a España un préstamo de más de 41.000 millones de euros.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-abona-penultimo-pago-rescate-41-000-millones-banca-2012_7072451_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Picardo se despide del Gobierno de Gibraltar recreando el mítico baile del actor Hugh Grant en la película 'Love Actually'",
+   "x": "En la grabación, realizada en la sede del Gobierno gibraltareño, Picardo aparece bailando al ritmo del tema 'Jump (For My Love)', de The Pointer Sisters.",
+   "link": "https://www.20minutos.es/internacional/fabian-picardo-se-despide-gobierno-gibraltar-recreando-mitico-baile-actor-hugh-grant-pelicula-love-actually_7072457_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "El reparto original de 'Los vigilantes de la playa', irreconocible en el estreno del 'remake' de la serie",
+   "x": "No estuvieron en el evento, los dos protagonistas más famosos de la serie: David Hasselhoff y Pamela Anderson.",
+   "link": "https://www.20minutos.es/television/reparto-original-vigilantes-playa-irreconocible-estreno-remaje-mitica-serie_7072486_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Georgina se saca el carnet en la misma autoescuela que Belén Esteban y lo celebra con un lujoso vehículo",
+   "x": "La 'influencer' acudió en la autoescuela de San Cristóbal de Cuena, donde también aprobaron famosos como Manuel Carrasco, Quevedo y Laura Escanes.",
+   "link": "https://www.20minutos.es/gente/georgina-se-saca-carnet-misma-autoescuela-cuenca-que-belen-esteban-celebra-comprandose-un-lujoso-coche-dorado_7071597_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Este es el perfil de los mejores dueños de perros, según la ciencia: jóvenes, sin hijos o con niños pequeños",
+   "x": "En general, el 12% de los dueños de mascotas coincidieron en que su mascota era más importante para ellos que cualquier ser humano.",
+   "link": "https://www.20minutos.es/animaleros/perros/perfil-mejores-duenos-perros-segun-ciencia-jovenes-sin-hijos-ninos-pequenos_7072499_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "buenas",
+   "t": "El 'sol artificial' creado por China bate un nuevo récord mundial: genera un ciclo continuo de plasma durante tres horas",
+   "x": "Se trata de un avance fundamental en la búsqueda de energía limpia ilimitada mediante la fusión nuclear.",
+   "link": "https://www.20minutos.es/ciencia/sol-artificial-creado-china-bat-nuevo-record-mundial-genera-ciclo-continuo-plasma-durante-tres-horas_7072475_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "deportes",
+   "t": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
+   "x": "",
+   "link": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "El Dépor quiere asegurarse a Aubameyang",
+   "x": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
+   "link": "https://www.marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "Gerard Farrés se pierde el Dakar de su vuelta a las motos",
+   "x": "El catalán no podrá defender los colores de Macbor por una lesión en su brazo izquierdo",
+   "link": "https://www.marca.com/motor/dakar/2026/12/10/gerard-farres-pierde-dakar-vuelta-motos-lesion.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "Las desoladoras gradas de la Next Gen ATP Finals: \"Es lo que se llama un estadio vacío\"",
+   "x": "Boris Becker comenta la escasa afluencia de público en la primera jornada del torneo que se celebra en Reggio Calabria",
+   "link": "https://www.marca.com/tenis/2026/12/10/desoladoras-gradas-next-gen-atp-finals-llama-estadio-vacio.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "Pitchwise cierra el círculo en Valencia y ya planifica junto a Braulio",
+   "x": "Los emisarios del nuevo accionista acuden a la Ciudad Deportiva a ver el entrenamiento del primer equipo y del femenino y se reúnen con el director deportivo en las oficinas",
+   "link": "https://www.marca.com/futbol/valencia/2026/12/10/pitchwise-cierra-circulo-valencia-planifica-braulio.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "Aleix García es el amo del balón",
+   "x": "El 'faro' del Bayer Leverkusen es el 'rey del pase', en cantidad y en calidad, de la Bundesliga",
+   "link": "https://www.marca.com/futbol/bundesliga/2026/12/10/aleix-garcia-amo-balon.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "El ofrecimiento de Jude que dice mucho",
+   "x": "Partidazo del inglés, que se ofreció y se puso de lateral izquierdo mientras atendían a Cucurella",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/12/10/bellingham-primero-ofrecerse-mou-ultimo-dejar-correr-mi-trabajo-amigo.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "El número uno más difícil de Gemma Triay: “Es para quitarse el sombrero”",
+   "x": "La menorquina reconoció en las Finals las complicaciones de una temporada en la que ha vuelto a acabar en lo más alto junto a Delfi Brea",
+   "link": "https://www.marca.com/padel/2026/12/10/numero-dificil-gemma-triay-quitarse-sombrero.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "cultura",
+   "t": "Hallado en Madrid un asentamiento alano del siglo V, el primero de la península Ibérica",
+   "x": "Los arqueólogos han encontrado en El Salmoral una necrópolis, 400 estructuras y porcelana china de la Ruta de la Seda",
+   "link": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "¿Montsegur? ¿Krak des Chévaliers? ¿Schloss Adler? Vote por su castillo favorito",
+   "x": "Un libro indispensable del historiador Dan Jones repasa la historia de las más célebres fortalezas del mundo e invita a escoger las que más nos gustan",
+   "link": "https://elpais.com/cultura/2026-12-12/montsegur-krak-des-chevaliers-schloss-adler-vote-por-su-castillo-favorito.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "RAE, ni antigua ni barbuda",
+   "x": "La imagen vetusta que a veces se tiene de la Real Academia Española contrasta con el rigor y la modernidad de sus trabajos sobre la lengua",
+   "link": "https://elpais.com/cultura/2026-12-11/rae-ni-antigua-ni-barbuda.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "‘GTA VI’ arrasa en los Game Awards, los Oscar de los videojuegos, y se alza como Juego del Año 2026",
+   "x": "La entrega del estudio Rockstar se lleva ocho de las nueve nominaciones a las que aspiraba. El remake de ‘Zelda: Ocarina of Time’ le arrebata mejor dirección artística",
+   "link": "https://elpais.com/cultura/2026-12-11/gta-vi-arrasa-en-los-game-awards-los-oscar-de-los-videojuegos-y-se-alza-como-juego-del-ano-2026.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Carmen Iglesias abandona la dirección de la Academia de Historia tras 12 años en el puesto",
+   "x": "A sus 84 años, la primera historiadora que ha ocupado ese cargo ha aducido “proyectos personales” para su dimisión",
+   "link": "https://elpais.com/cultura/2026-12-11/carmen-iglesias-abandona-la-direccion-de-la-academia-de-historia-tras-12-anos-en-el-puesto.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
+   "x": "La Academia escogía entre la filóloga, que ocupa la silla P desde febrero de 2011, y el periodista y escritor Juan Luis Cebrián",
+   "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+   "fuente": "El País Cultura"
+  }
+ ]
+}

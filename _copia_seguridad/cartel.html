@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Rincón · Cartel para imprimir</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Nunito:wght@900&display=swap" rel="stylesheet">
+<style>
+ @page{size:A4;margin:12mm}
+ body{margin:0;font:20px/1.4 "Atkinson Hyperlegible",Arial,sans-serif;color:#151515;background:#eee}
+ .hoja{background:#fff;max-width:186mm;margin:20px auto;padding:14mm;box-sizing:border-box;page-break-after:always;border-radius:8px}
+ h1,h2{font-family:Nunito,Arial,sans-serif;font-weight:900;margin:0;line-height:1.1}
+ h1{font-size:64px;color:#2a6bc0}
+ .sub{font-size:30px;margin:8px 0 22px}
+ .fila{display:flex;gap:24px;align-items:center}
+ .qr{width:260px;height:260px;flex:none;border:6px solid #2a6bc0;border-radius:18px}
+ ul{font-size:26px;padding-left:0;list-style:none}
+ li{margin:10px 0}
+ .pie{margin-top:22px;font-size:22px;background:#fff6d1;border-radius:14px;padding:14px 18px}
+ .url{font-weight:700;color:#2a6bc0;word-break:break-all}
+ ol li{margin:12px 0;font-size:22px}
+ .boton{display:block;text-align:center;margin:20px auto;max-width:186mm;font:700 22px Arial;padding:14px;border-radius:14px;background:#2a6bc0;color:#fff;border:0;cursor:pointer}
+ @media print{body{background:#fff}.hoja{margin:0;border-radius:0;padding:0;max-width:none}.boton{display:none}}
+ @media (max-width:600px){h1{font-size:40px}.fila{flex-direction:column}.sub{font-size:22px}ul{font-size:20px}}
+</style>
+</head>
+<body>
+<button class="boton" onclick="print()">🖨️ Imprimir el cartel y la hoja para nietos</button>
+<section class="hoja">
+ <div class="fila"><img src="img/icono/512.png" alt="" width="110" height="110"><div><h1>El Rincón</h1><p class="sub">La web fácil para las personas mayores</p></div></div>
+ <div class="fila">
+  <img class="qr" src="img/qr.png" alt="Código QR de El Rincón">
+  <ul>
+   <li>🎲 Juegos: refranes, parejas, sopa de letras</li>
+   <li>📞 Llamar a la familia con un botón</li>
+   <li>📱 Aprender a usar el móvil, poco a poco</li>
+   <li>🔍 Comprobar si un mensaje es un engaño</li>
+   <li>📻 Radio, noticias y el tiempo</li>
+  </ul>
+ </div>
+ <p class="pie"><b>Gratis y sin anuncios.</b> Abra la cámara del móvil y apunte al cuadrado.<br>O escriba: <span class="url">manuelremirezsanchez.github.io/el-rincon</span></p>
+</section>
+<section class="hoja">
+ <h2 style="font-size:40px;color:#2a6bc0">Para los nietos: instale El Rincón a su abuelo en 2 minutos</h2>
+ <ol>
+  <li>Abra en el móvil de su abuelo: <span class="url">manuelremirezsanchez.github.io/el-rincon</span> (o apunte con la cámara al QR del otro lado).</li>
+  <li>Toque <b>«Sí, estoy acompañado»</b> y conteste las 5 preguntas: su nombre, lo que le gusta, su gente de confianza, el tamaño de letra y el estilo.</li>
+  <li>Abajo del inicio, toque <b>«¿Le está ayudando un familiar?»</b>. Ahí puede dejarle un mensaje cariñoso, poner fotos de la familia, apuntar cumpleaños, pastillas y citas, y su pueblo para el tiempo.</li>
+  <li>En el mismo panel, toque <b>«Ponerlo como una app»</b> para que tenga el dibujo de El Rincón en la pantalla.</li>
+  <li>¿Lo prefiere preparar desde su móvil? En el panel, <b>«Pasar a otro móvil»</b> le da un enlace para mandárselo por WhatsApp.</li>
+ </ol>
+ <p class="pie">Todo se guarda solo en el móvil de su abuelo. No hay que registrarse ni dar datos. El Rincón nunca pide datos del banco.</p>
+</section>
+</body>
+</html>
