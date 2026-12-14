@@ -34,7 +34,8 @@ var TEMAS=[
   {id:'d',t:'Postales',x:'Azulejos y postales'},
   {id:'e',t:'Conversación',x:'Como un WhatsApp con Rosa'}
 ];
-var ponerTema=function(t){document.documentElement.setAttribute('data-tema',t||'b')};
+var COLOR_BARRA={a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'#1f6f5c'};
+var ponerTema=function(t){t=t||'b';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
 var icono=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
 var ORDEN=['jugar','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','lupa'];
 var MAX_INICIO=4, MAX_PERSONAS=6;
@@ -74,12 +75,22 @@ var guardarBorrador=function(b){st.set('borrador',b)};
 
 /* ---------- Voz ---------- */
 var hayVoz='speechSynthesis' in window;
-var callar=function(){try{speechSynthesis.cancel()}catch(e){}};
+/* Mientras habla, el botón Escuchar se convierte en «Parar» (hay móviles que no avisan al terminar: se mira cada medio segundo) */
+var vigilaVoz=null;
+var botonHablando=function(si){
+  var b=$('escuchar');if(!b)return;
+  b.classList.toggle('hablando',si);b.querySelector('span').textContent=si?'Parar':'Escuchar';
+  clearInterval(vigilaVoz);
+  if(si)vigilaVoz=setInterval(function(){try{if(!speechSynthesis.speaking&&!speechSynthesis.pending)botonHablando(false)}catch(e){botonHablando(false)}},500);
+};
+var callar=function(){try{speechSynthesis.cancel()}catch(e){}botonHablando(false)};
 var decir=function(texto){
   try{
     callar();
     var limpio=texto.replace(/[←-⇿☀-➿️]|[\uD83C-\uDBFF][\uDC00-\uDFFF]/g,' ').replace(/\s+/g,' ').trim();
-    var u=new SpeechSynthesisUtterance(limpio);u.lang='es-ES';u.rate=(cfg&&cfg.vozVel)||.9;speechSynthesis.speak(u);
+    var u=new SpeechSynthesisUtterance(limpio);u.lang='es-ES';u.rate=(cfg&&cfg.vozVel)||.9;
+    u.onend=u.onerror=function(){botonHablando(false)};
+    speechSynthesis.speak(u);setTimeout(function(){botonHablando(true)},50);
   }catch(e){}
 };
 if(!hayVoz)$('escuchar').hidden=true;
@@ -93,9 +104,9 @@ var leerPantalla=function(){
   });
   decir(partes.join('. '));
 };
-/* Hasta que lo usen la primera vez, el botón de Escuchar «late» un poco para que se vea */
+/* Hasta que lo usen la primera vez, el botón de Escuchar va resaltado (quieto, sin latir) */
 if(hayVoz&&!st.get('escuchado',false))$('escuchar').classList.add('invita');
-$('escuchar').onclick=function(){$('escuchar').classList.remove('invita');st.set('escuchado',true);leerPantalla()};
+$('escuchar').onclick=function(){$('escuchar').classList.remove('invita');st.set('escuchado',true);if($('escuchar').classList.contains('hablando'))callar();else leerPantalla()};
 
 /* ---------- Ayudas ---------- */
 var saludoHora=function(){var h=new Date().getHours();return h<13?'Buenos días':h<21?'Buenas tardes':'Buenas noches'};
@@ -728,6 +739,7 @@ var mostrar=function(){
   if(!v)return; /* la pantalla ha mandado a otra */
   app.onclick=null;$('volver').onclick=null;
   app.innerHTML=v.html;
+  app.classList.remove('entra');void app.offsetWidth;app.classList.add('entra'); /* fundido corto al cambiar de pantalla */
   var volver=$('volver');
   volver.classList.toggle('si',!v.sinVolver);
   volver.href=v.volver||'#inicio';
