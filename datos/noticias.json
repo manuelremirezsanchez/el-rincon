@@ -1,166 +1,152 @@
 {
- "fecha": "2026-12-13",
- "fechaTexto": "Noticias del domingo 13 de diciembre",
+ "fecha": "2026-12-14",
+ "fechaTexto": "Noticias del lunes 14 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Hipotecas y créditos más caros aguardan una nueva subida de tipos del BCE antes de acabar el año",
-   "x": "xxxx",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bce-prepara-subida-tipos-afecta-hipotecas-euribor_7072312_0.html",
+   "t": "El último día en tu puesto de trabajo",
+   "x": "Todos saben que se va a cumplir una regla inmutable de la democracia española: igual que llegaron con el nombramiento de un presidente, saldrán con él.",
+   "link": "https://www.20minutos.es/nacional/ultimo-dia-tu-puesto-trabajo_7072922_3.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Marouane y Toni, de los mercadillos a vender duchas por toda España gracias a un vídeo viral: \"Le hemos salido a la gente hasta en la sopa\"",
-   "x": "Dos jóvenes murcianos han convertido su experiencia en los mercadillos en un negocio que vende por toda España. Un vídeo en el que ponían a prueba sus platos de ducha disparó su popularidad.",
-   "link": "https://www.20minutos.es/nacional/marouane-toni-los-mercadillos-vender-duchas-por-toda-espana-gracias-un-video-viral-le-hemos-salido-gente-hasta-sopa_7069880_0.html",
+   "t": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta",
+   "x": "El salario medio de las personas de entre 25 y 34 años ha crecido un 18,2% en tres años, mientras que los pisos se han encarecido en ese tiempo un 27%",
+   "link": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los alimentos navideños que más se han encarecido en el último año",
-   "x": "Los precios de los alimentos frescos navideños han experimentado un notable ascenso durante el último año. Su coste ha experimentado una subida media del 8,6% desde diciembre de 2025, según la OCU.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-alimentos-navidenos-que-mas-se-han-encarecido-ultimo-ano_7071151_1.html",
+   "t": "La vivienda resiste el encarecimiento de las hipotecas, aunque las compraventas empiezan a moderarse",
+   "x": "Aunque el encarecimiento de las hipotecas y la incertidumbre internacional empiezan a introducir cautela entre los compradores, los precios de la vivienda mantienen su subida y las compraventas apenas muestran, por…",
+   "link": "https://www.20minutos.es/lainformacion/opinion/vivienda-resiste-encarecimiento-las-hipotecas-aunque-las-compraventas-empiezan-moderarse_7072327_3.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Un trabajador de un estanco revela cuál es el sueldo neto que gana al año en España",
-   "x": "Aunque un estanco puede llegar a facturar \"uno o dos millones\" al año, el sueldo neto de un estanquero es muy inferior a esa cantidad.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/un-trabajador-un-estanco-revela-cual-es-sueldo-neto-que-gana-ano-espana_7072683_0.html",
+   "t": "La huelga de profesores en Madrid se encalla tras dos meses sin diálogo y deja en el aire las notas de Navidad",
+   "x": "La comunidad educativa pide con urgencia abrir la negociación ante el cúmulo de horas de clases perdidas y las consecuencias para el desarrollo del año escolar.",
+   "link": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-encalla-tras-dos-meses-sin-dialogo-con-las-notas-navidad-aire-riesgo-perder-curso_7072139_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La apertura de la Casa de Vargas, el Arco de la Victoria y un museo en el Templo de Debod: los proyectos en Moncloa-Aravaca",
-   "x": "El Ayuntamiento de Madrid destina 11,9 millones de euros en inversiones territorializadas en el distrito de Moncloa-Aravaca durante 2027.",
-   "link": "https://www.20minutos.es/madrid/apertura-casa-vargas-arco-victoria-un-museo-templo-debod-los-proyectos-moncloa-aravaca-para-2027_7071947_0.html",
+   "t": "La paradoja del motor español: las ventas rozan niveles precovid y los ERTE crecen por el desplome de la producción",
+   "x": "Las matriculaciones han aumentado gracias a la gran cantidad de marcas chinas que han aterrizado en España, copando una cuota de casi el 17%.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/paradoja-motor-espanol-ventas-previas-covid-erte-hundimiento-produccion_7072278_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los dos síntomas específicos de Perijove, la nueva variante de covid que vigila la OMS y que ya ha llegado a España",
-   "x": "Los médicos sostienen que esta cepa es más activa y se une con mayor eficacia a nuestras células para causar la covid-19.",
-   "link": "https://www.20minutos.es/salud/sintomas-especificos-perijove-nueva-variante-covid-vigila-oms-llegado-espana_7072572_0.html",
+   "t": "Los matemáticos se replantean su profesión ante la IA: \"Creíamos que no nos iba a ganar, estamos perdidos\"",
+   "x": "Tres catedráticos analizan en conversación con 20minutos cómo la inteligencia artificial está transformando su oficio, qué habilidades deberán desarrollar y qué riesgos trae delegar el razonamiento en las máquinas.",
+   "link": "https://www.20minutos.es/ciencia/los-matematicos-se-replantean-su-profesion-ante-ia-creiamos-que-no-nos-iba-ganar-mayoria-nosotros-estamos-perdidos_7070977_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Dani Alves cancela su rueda de prensa tras el 'no' del Barça y emite un comunicado: \"Se ha hecho justicia\"",
-   "x": "El exfutbolista, que finalmente no dará la rueda de prensa que tenía previsto ofrecer este viernes tras la negativa del Barça a cederle un espacio en el Camp Nou, ha emitido un comunicado tras la decisión del Alto…",
-   "link": "https://www.20minutos.es/deportes/dani-alves-tras-sentencia-definitiva-supremo-se-ha-hecho-justicia_7071814_0.html",
+   "t": "Caída de WhatsApp, Instagram y Facebook: no funcionan en España",
+   "x": "La compañía de Mark Zuckerberg no ha ofrecido una explicación sobre el origen de la caída de sus aplicaciones.",
+   "link": "https://www.20minutos.es/tecnologia/aplicaciones/caida-whatsapp-instagram-facebook-las-aplicaciones-meta-no-funcionan-espana_7072934_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Dos acertantes de la Primitiva ganan más de 600.000 euros y el bote sube a 16,3 millones",
-   "x": "En la segunda categoría, otro acertante de la Primitiva ha ganado un premio de más de 200.000 euros.",
-   "link": "https://www.20minutos.es/nacional/dos-acertantes-primitiva-ganan-mas-600-000-euros-bote-sube-16-3-millones_7072701_0.html",
+   "t": "La fractura cerebral de diciembre: por qué llegamos agotados al final del año",
+   "x": "Con cinco pequeños hábitos puedes lograr una pequeña relajación mental en estos días de intensa actividad de todo tipo.",
+   "link": "https://www.20minutos.es/salud/psicologia/fractura-cerebral-diciembre-por-que-llegamos-agotados-diciembre_7072137_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Una carta, disputas Sánchez-Feijóo y una rabieta en Bruselas: la intrahistoria del 'eurodrama' por el Consejo Europeo aplazado",
-   "x": "Costa decidió posponer la cumbre al asumir que no podía firmarse el acuerdo sin el voto de España y los líderes europeos quedaron en shock porque el presupuesto mete mucha prisa a los 27.",
-   "link": "https://www.20minutos.es/internacional/una-carta-disputas-sanchez-feijoo-una-rabieta-bruselas-intrahistoria-eurodrama-por-consejo-europeo-aplazado_7072135_0.html",
+   "t": "Las mejores películas de 2026: el ranking del mejor cine del año",
+   "x": "Los mejores títulos estrenados este año en España según los críticos de CINEMANÍA.",
+   "link": "https://www.20minutos.es/cinemania/noticias/mejores-peliculas-2026-ranking-definitivo-mejor-cine_7072164_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La misteriosa emisora de radio rusa secreta que solo emite zumbidos aumenta la actividad y lanza 23 nuevos mensajes",
-   "x": "Se cree que la emisora forma parte de una red de radio militar rusa de alta frecuencia utilizada para mantener en secreto el mando y control sobre las tropas del país.",
-   "link": "https://www.20minutos.es/internacional/misteriosa-emisora-radio-rusa-secreta-solo-emite-zumbidos-aumenta-actividad-lanza-nuevos-mensajes_7072614_0.html",
+   "t": "La curiosa celebración de Kylian Mbappé tras su gol a Osasuna: ¿dedicatoria a ElXokas?",
+   "x": "El delantero francés del Real Madrid realizó un gesto que muchos han interpretado como escribir en un teclado, lo que podría ser una referencia al controvertido streamer.",
+   "link": "https://www.20minutos.es/deportes/futbol/curiosa-celebracion-kylian-mbappe-tras-su-gol-osasuna-dedicatoria-elxokas_7072917_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "buenas",
-   "t": "Croquetas e investigación: las segundas vidas de ideas que cambiaron el tratamiento del cáncer",
-   "x": "De la inmunoterapia a las CAR-T y los anticuerpos conjugados, la investigación ha convertido ideas arrinconadas en tratamientos que hoy mejoran la vida de muchas personas con cáncer.",
-   "link": "https://www.20minutos.es/salud/croquetas-investigacion-segundas-vidas-ideas-cambiaron-tratamiento-cancer_7069663_0.html",
+   "t": "Paul Giamatti: “Los hombres mayores son más interesantes que los jóvenes”",
+   "x": "El actor interpreta a un duro director de teatro en ‘El debut’, reflexiona sobre cómo los personajes mejoran con la edad, no haber interpretado nunca a un héroe y el futuro de su profesión ante la inteligencia artificial",
+   "link": "https://elpais.com/us/entretenimiento/2026-12-14/paul-giamatti-los-hombres-mayores-son-mas-interesantes-que-los-jovenes.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "deportes",
+   "t": "España pierde su quinta final del Mundial sub-17: Italia conquista el título",
+   "x": "La selección española de fútbol volvió a quedarse a las puertas del único trofeo que falta en sus vitrinas tras los goles de Jacopo Landi, Diego Perillo y Tomasso Casagrande.",
+   "link": "https://www.20minutos.es/deportes/futbol/espana-italia-directo-ultima-hora-goles-resultado-final-mundial-sub-17_7072766_6.html",
    "fuente": "20minutos"
   },
   {
-   "sec": "buenas",
-   "t": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
-   "x": "La población extranjera muestra temor de que el nuevo gobierno cumpla sus promesas xenófobas pero cree que el día a día en el poder se lo impedirá",
-   "link": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
-   "fuente": "El País"
-  },
-  {
-   "sec": "buenas",
-   "t": "La abuela no cocinaba con carragenina: cómo abandonamos los fogones para tirar de ultraprocesados",
-   "x": "La falta de tiempo ha vaciado las cocinas españolas, algo que está impactando en nuestra salud",
-   "link": "https://elpais.com/salud-y-bienestar/2026-12-13/la-abuela-no-cocinaba-con-carragenina-como-abandonamos-los-fogones-para-tirar-de-ultraprocesados.html",
-   "fuente": "El País"
+   "sec": "deportes",
+   "t": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
+   "x": "Los de José Mourinho borraron a los rojillos (5-0), sobre todo en una segunda parte de muchísima efectividad de cara a puerta, para volver a sumar tres puntos en el campeonato doméstico.",
+   "link": "https://www.20minutos.es/deportes/futbol/real-madrid-osasuna-laliga-directo-goles-marcador-ultima-hora-jornada-16_7072869_6.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
-   "x": "",
-   "link": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html",
-   "fuente": "Marca"
+   "t": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
+   "x": "El conjunto rojiblanco empató por 2-2 ante el conjunto che este domingo en el Metropolitano.",
+   "link": "https://www.20minutos.es/deportes/futbol/atletico-madrid-valencia-laliga-directo-ultima-hora-goles-resultado-jornada-16_7072626_6.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El Dépor quiere asegurarse a Aubameyang",
-   "x": "El Dépor tiene muy avanzada la renovación del delantero gabonés",
-   "link": "https://www.marca.com/futbol/deportivo/2026/12/10/aubameyang-punto-firmar-ampliacion-contrato-depor.html",
-   "fuente": "Marca"
+   "t": "El futuro del tenis español promete: Landaluce gana las Finales Next Gen tras doblegar a Blanch",
+   "x": "El tenista madrileño, de 20 años, se impuso en cuatro sets (4-0, 4-2, 3-4(4), 4-2) a su rival y se convierte en el segundo español en ganar el torneo, tras Carlos Alcaraz.",
+   "link": "https://www.20minutos.es/deportes/tenis/futuro-tenis-espanol-promete-martin-landaluce-gana-las-finales-next-gen-tras-doblegar-darwin-blanch_7072887_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Gerard Farrés se pierde el Dakar de su vuelta a las motos",
-   "x": "El catalán no podrá defender los colores de Macbor por una lesión en su brazo izquierdo",
-   "link": "https://www.marca.com/motor/dakar/2026/12/10/gerard-farres-pierde-dakar-vuelta-motos-lesion.html",
-   "fuente": "Marca"
+   "t": "España conquista la plata europea por equipos en el cross femenino",
+   "x": "Brillante carrera de María Forero, Carolina Robles e Idaira Prieto que tuvieron muy cerca el oro, decidido en los 'sprints' de la última vuelta.",
+   "link": "https://www.20minutos.es/deportes/espana-conquista-plata-europea-por-equipos-cross-femenino_7072803_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Las desoladoras gradas de la Next Gen ATP Finals: \"Es lo que se llama un estadio vacío\"",
-   "x": "Boris Becker comenta la escasa afluencia de público en la primera jornada del torneo que se celebra en Reggio Calabria",
-   "link": "https://www.marca.com/tenis/2026/12/10/desoladoras-gradas-next-gen-atp-finals-llama-estadio-vacio.html",
-   "fuente": "Marca"
+   "t": "Arman Tsarukyan, indignado con Justin Gaethje: \"Si quiere pelear contra Volkanovski, tiene que dejar el cinturón\"",
+   "x": "El actual campeón del peso ligero ha asegurado que el mejor oponente para él sería Volkanovski.",
+   "link": "https://www.20minutos.es/deportes/arman-tsarukyan-indignado-con-justin-gaethje-si-quiere-pelear-contra-volkanovski-tiene-que-dejar-cinturon_7071191_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Pitchwise cierra el círculo en Valencia y ya planifica junto a Braulio",
-   "x": "Los emisarios del nuevo accionista acuden a la Ciudad Deportiva a ver el entrenamiento del primer equipo y del femenino y se reúnen con el director deportivo en las oficinas",
-   "link": "https://www.marca.com/futbol/valencia/2026/12/10/pitchwise-cierra-circulo-valencia-planifica-braulio.html",
-   "fuente": "Marca"
+   "t": "El grave error de Ebrima Tunkara que le costó a España el Mundial sub-17: acabó desolado",
+   "x": "La selección italiana aprovechó un mal pase del jugador del Barça para hacer el 1-2 justo antes del descanso.",
+   "link": "https://www.20minutos.es/deportes/futbol/grave-error-ebrima-tunkara-que-le-costo-espana-mundial-sub-17-acabo-desolado-con-consuelo-todos-sus-companeros_7072885_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Aleix García es el amo del balón",
-   "x": "El 'faro' del Bayer Leverkusen es el 'rey del pase', en cantidad y en calidad, de la Bundesliga",
-   "link": "https://www.marca.com/futbol/bundesliga/2026/12/10/aleix-garcia-amo-balon.html",
-   "fuente": "Marca"
-  },
-  {
-   "sec": "deportes",
-   "t": "El ofrecimiento de Jude que dice mucho",
-   "x": "Partidazo del inglés, que se ofreció y se puso de lateral izquierdo mientras atendían a Cucurella",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/12/10/bellingham-primero-ofrecerse-mou-ultimo-dejar-correr-mi-trabajo-amigo.html",
-   "fuente": "Marca"
-  },
-  {
-   "sec": "deportes",
-   "t": "El número uno más difícil de Gemma Triay: “Es para quitarse el sombrero”",
-   "x": "La menorquina reconoció en las Finals las complicaciones de una temporada en la que ha vuelto a acabar en lo más alto junto a Delfi Brea",
-   "link": "https://www.marca.com/padel/2026/12/10/numero-dificil-gemma-triay-quitarse-sombrero.html",
-   "fuente": "Marca"
+   "t": "Imane Khelif, campeona olímpica en París 2024, en contra de la prueba genética del COI: \"Debería defender los derechos humanos\"",
+   "x": "La boxeadora argelina se vio envuelta en una gran polémica sobre su feminidad biológica durante la última cita olímpica.",
+   "link": "https://www.20minutos.es/deportes/imane-khelif-campeona-olimpica-paris-2024-contra-prueba-genetica-coi-deberia-defender-los-derechos-humanos_7072852_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "cultura",
-   "t": "Álex Grijelmo, ante su ingreso en la RAE: “El lenguaje es un termómetro de la sociedad: nos dice si está más o menos enferma”",
-   "x": "El periodista y escritor pronunciará su discurso esta tarde en la Real Academia Española, donde pasará a ocupar el sillón o",
-   "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
+   "t": "La música de Navidad con la que Pau Casals pidió paz y libertad desde el exilio",
+   "x": "Los homenajes al violonchelista y compositor en el 150º aniversario de su nacimiento, el 29 de diciembre, culminan con ‘El cant dels ocells’ y ‘El pessebre’ en el Palau de la Música Catalana y El Vendrell",
+   "link": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Las cartas de amor de Chopin a otros hombres desmienten al mujeriego de su nuevo ‘biopic’",
-   "x": "El investigador Moritz Weber impugna dos siglos de manipulaciones sobre la vida sentimental del compositor polaco y documenta la huella de sus amores masculinos en algunas de sus obras",
-   "link": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
+   "t": "Tus libros, videojuegos o discos digitales no te pertenecen: la trampa mundial de comprar cultura ‘online’",
+   "x": "El lanzamiento de ‘GTA VI’ sin el formato físico pone en evidencia cómo las compañías han ido privando a los usuarios de derechos sobre sus obras favoritas sustituyendo la propiedad por una licencia de uso",
+   "link": "https://elpais.com/cultura/2026-12-13/tus-libros-videojuegos-o-discos-digitales-no-te-pertenecen-la-trampa-mundial-de-comprar-cultura-online.html",
    "fuente": "El País Cultura"
   },
   {
@@ -179,16 +165,16 @@
   },
   {
    "sec": "cultura",
-   "t": "Inés Fernández-Ordóñez, una directora para renovar la tradición de la RAE",
-   "x": "La primera mujer al frente de la institución llega respaldada por una trayectoria filológica dedicada a la historia del español y la dialectología",
-   "link": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-una-directora-para-renovar-la-tradicion-de-la-rae.html",
+   "t": "Álex Grijelmo, ante su ingreso en la RAE: “El lenguaje es un termómetro de la sociedad: nos dice si está más o menos enferma”",
+   "x": "El periodista y escritor pronunciará su discurso esta tarde en la Real Academia Española, donde pasará a ocupar el sillón o",
+   "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Marta Robles: “Dicen que soy estirada, pero lo mío es puro miedo”",
-   "x": "La periodista y escritora cumple 40 años de presencia constante en televisión, radio y prensa, y publica ‘El anillo de Eloísa’, premio Ateneo de Sevilla, su vigésima novela",
-   "link": "https://elpais.com/cultura/2026-12-13/marta-robles-dicen-que-soy-estirada-pero-lo-mio-es-puro-miedo.html",
+   "t": "Las cartas de amor de Chopin a otros hombres desmienten al mujeriego de su nuevo ‘biopic’",
+   "x": "El investigador Moritz Weber impugna dos siglos de manipulaciones sobre la vida sentimental del compositor polaco y documenta la huella de sus amores masculinos en algunas de sus obras",
+   "link": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
    "fuente": "El País Cultura"
   }
  ]
