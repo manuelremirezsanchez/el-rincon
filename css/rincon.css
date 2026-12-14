@@ -612,12 +612,6 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 h1,h2,.tj b{text-wrap:balance}
 p,li{text-wrap:pretty}
 .alarma-hora,.aviso-inicio,.reloj,time{font-variant-numeric:tabular-nums}
-/* Dibujos de los botones (js/iconos.js): trazo redondo, del color del texto */
-.ico-btn{width:1.2em;height:1.2em;flex:none;vertical-align:-.22em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.ico-btn .lleno{fill:currentColor;stroke-width:1.4}
-h2 .ico-btn,summary .ico-btn,.aviso-inicio .ico-btn,.alarma-hora .ico-btn,.tira .ico-btn{margin-right:.3em}
-.sorpresa .s-ico svg{display:block;width:2.4em;height:2.4em}
-
 /* Bloque 2 (14/12/2026): los 4 botones del inicio se ven sin bajar en todos los estilos (móviles) */
 @media (max-width:699px){
   [data-tema=a] .cab .planta{display:none}
@@ -643,3 +637,5 @@ h2 .ico-btn,summary .ico-btn,.aviso-inicio .ico-btn,.alarma-hora .ico-btn,.tira 
 /* Bloque 3: pregunta grande en la bienvenida; Pegar pegado al cuadro en «¿Es un timo?» */
 .pregunta-grande{font-size:1.2em;margin:8px 0 18px}
 #pegar{margin-top:10px}
+/* Bloque 4: el texto de los botones, siempre centrado (salvo los de elegir con dibujo grande, que van a la izquierda) */
+:where(.btn,button){text-align:center}
