@@ -73,12 +73,15 @@ var vestirInicio=function(){
   if(fotos.length){
     var f=fotos[diaDelAno%fotos.length],osc=mom==='noche'?'.45,.75':'.15,.62';
     cab.classList.add('con-foto');
+    document.documentElement.classList.add('foto-arriba');
     cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
     if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">📍 '+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):(f.web?' · Foto: '+esc(f.web):''))+'</small>');
     return;
   }
   cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
 };
+/* La barra de arriba (Volver / Escuchar) va encima de la foto solo en el inicio */
+window.addEventListener('hashchange',function(){if(location.hash!=='#inicio'&&location.hash!=='')document.documentElement.classList.remove('foto-arriba')});
 var inicioBase=P.inicio;
 P.inicio=function(){
   ponerFecha();
