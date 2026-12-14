@@ -74,7 +74,7 @@ var avanzar=function(b,siguientePaso){
   if(b.volverA){var a=b.volverA;delete b.volverA;guardar(b);st.set('borrador',null);location.hash=a}
   else{guardarBorrador(b);location.hash=siguientePaso}
 };
-var etiquetaPaso=function(b,n){return b.volverA?'':'<p class="paso">Paso '+n+' de 5</p>'};
+var etiquetaPaso=function(b,n){return b.volverA?'':'<p class="paso">Paso '+n+' de 4</p>'};
 /* Borrador mientras se hace la configuración (por si se recarga la página a mitad) */
 var borrador=function(){return st.get('borrador',null)||migrar(cfg?copia(cfg):porDefecto())};
 var guardarBorrador=function(b){st.set('borrador',b)};
@@ -161,7 +161,9 @@ var botonSeccion=function(id,i){
   if(id==='llamar'&&cfg&&cfg.personas.length===1){titulo='Llamar a '+cfg.personas[0].n;charla=titulo}
   if(id==='llamar'&&cfg&&cfg.personas.length>1)sub=cfg.personas.slice(0,2).map(function(p){return p.n}).join(', ')+(cfg.personas.length>2?'…':'');
   var col='style="--c:'+s.c+';--cl:'+s.cl+'"',a='<a class="tj" '+col+' href="'+s.href+'">';
-  if(tema==='f'||true){ /* estilo único «papel y tinta»: ficha de color con el dibujo dentro de un círculo */
+  /* Estilo único «papel y tinta»: ficha de color con el dibujo dentro de un círculo.
+     (Lo que sigue a este return es de los estilos antiguos a…e, que ya no se usan.) */
+  {
     if(s.corto&&titulo===s.t)titulo=s.corto;
     return '<a class="tj" style="--o:var(--'+s.col+');--oc:var(--'+s.col+'-c)" href="'+s.href+'"><span class="bola" aria-hidden="true">'+glifo(id)+'</span><b>'+esc(titulo)+'</b></a>';
   }
@@ -178,7 +180,8 @@ var PAISAJE='<div class="paisaje" aria-hidden="true"><svg class="colina" viewBox
 var cabecera=function(){
   var tema=cfg.tema||'b',nom=cfg.nombre;
   var saludo=saludoHora()+(nom?', '+esc(nom):'');
-  if(true)return '<div class="cab"><p class="marca">'+esc(hoy())+'</p><h1>'+saludo+'</h1></div>';
+  /* Estilo único: fecha y saludo (la foto la pone js/alegria.js). Lo de debajo es de los estilos antiguos. */
+  return '<div class="cab"><p class="marca">'+esc(hoy())+'</p><h1>'+saludo+'</h1></div>';
   if(tema==='b')return '<div class="cab">'+'<h1>'+saludo+'</h1><p>'+esc(hoy())+'</p>'+PAISAJE+'</div>';
   if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1></div>';
   if(tema==='d')return '<div class="cab"><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div>';
@@ -204,7 +207,7 @@ P.acompanado=function(){st.set('borrador',null);guardarBorrador(borrador());loca
 P.solo=function(){st.set('borrador',null);var b=borrador();b.solo=true;guardarBorrador(b);location.replace('#letra');return null};
 P.apuntar=function(){st.set('borrador',null);var b=borrador();b.volverA='#llamar';guardarBorrador(b);location.replace('#personas');return null};
 P.todo=function(){st.set('borrador',null);guardarBorrador(borrador());location.replace('#nombre');return null};
-['nombre','gustos','personas','letra','estilo'].forEach(function(paso){
+['nombre','gustos','personas','letra'].forEach(function(paso){
   P['cambiar-'+paso]=function(){st.set('borrador',null);var b=borrador();b.volverA='#familia';guardarBorrador(b);location.replace('#'+paso);return null};
 });
 
@@ -229,8 +232,7 @@ P.familia=function(){
       o('#cambiar-gustos','⭐','Los botones del inicio',cfg.gustos.map(function(g){return esc(SECCIONES[g].t)}).join(', '))+
       o('#cambiar-personas','📞','Su gente de confianza',cfg.personas.length?cfg.personas.map(function(p){return esc(p.n)}).join(', '):'Nadie todavía')+
       o('#cambiar-letra','🔠','Tamaño de la letra',(LETRAS.filter(function(l){return l.px===cfg.fs})[0]||LETRAS[1]).t)+
-      o('#cambiar-estilo','🎨','Estilo',esc(tema?tema.t.replace(' ⭐ Recomendado',''):'Ilustrado'))+
-      o('#todo','🧭','Hacerlo todo paso a paso','Las 5 preguntas del principio')+
+      o('#todo','🧭','Hacerlo todo paso a paso','Las 4 preguntas del principio')+
     '</div>'+
     '<div class="pila"><a class="btn pri ancho" href="#inicio">✓ Terminar y volver al inicio</a></div>'};
 };
@@ -338,13 +340,15 @@ P.letra=function(){
     '<h1>¿Lee bien esta letra?</h1>'+
     '<p>Toque el tamaño que vea mejor.</p>'+
     '<div class="letras" id="lista"></div>'+
-    '<div class="pila fija"><button class="pri ancho" id="listo" type="button">Así está bien ✓</button></div>',
+    '<div class="pila fija"><button class="pri ancho" id="listo" type="button">'+(b.solo||b.volverA?'Así está bien ✓':'Terminar ✓')+'</button></div>',
     luego:function(){
       pinta();
       $('lista').onclick=function(e){var el=e.target.closest('[data-px]');if(!el)return;b.fs=+el.dataset.px;ponerLetra(b.fs);guardarBorrador(b);pinta()};
       $('listo').onclick=function(){
         if(b.solo){delete b.solo;b.tema='b';guardar(b);st.set('borrador',null);location.hash='#inicio'}
-        else avanzar(b,'#estilo');
+        /* Ya no hay paso de estilo (un solo estilo para todos): la letra es el último paso */
+        else if(b.volverA)avanzar(b);
+        else{guardar(b);st.set('borrador',null);location.hash='#inicio'}
       };
     }};
 };
