@@ -126,3 +126,21 @@ html[data-tema=f]{
 [data-tema=f] .emergencia{--o:#b3261e;background:var(--ficha);border:2px solid #b3261e;color:#8f1d17;border-radius:16px}
 [data-tema=f] .emergencia .bola{width:48px;height:48px;background:#b3261e}
 [data-tema=f] .emergencia .bola .glifo{width:28px;height:28px}
+
+/* Dibujos que sustituyen a los emojis (js/iconos.js): trazo redondo del color del texto */
+.ico-btn{display:inline-block;width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;margin-right:.3em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ico-btn .lleno{fill:currentColor;stroke-width:1.2}
+.ico-btn .estrella{fill:#e0a10b;stroke:#a87400}
+.btn .ico-btn,button .ico-btn{margin-right:0}
+.opcion .ico .ico-btn,.eleccion .ico .ico-btn{width:1em;height:1em;margin:0}
+/* Botones anchos con dibujo: dibujo a la izquierda y texto al lado, como una ficha de lista */
+[data-tema=f] .btn.ancho:has(> .ico-btn),[data-tema=f] .ancho:has(> .ico-btn){justify-content:flex-start;text-align:left;gap:14px;padding-left:20px}
+[data-tema=f] .pri.ancho:has(> .ico-btn){justify-content:center;text-align:center}
+[data-tema=f] .btn.ancho > .ico-btn{width:1.3em;height:1.3em}
+/* «Prefiero escribirlo» y otros desplegables: ficha de papel */
+[data-tema=f] details.porque summary{background:var(--ficha);border:2px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink)}
+[data-tema=f] .bola .glifo{width:60%;height:60%}
+[data-tema=f] .pregunta-vida{color:var(--lavanda)}
+[data-tema=f] details.porque{background:transparent;border:0;padding:0}
+[data-tema=f] .barra-progreso{background:var(--line)}
+[data-tema=f] .barra-progreso span{background:var(--verde)}

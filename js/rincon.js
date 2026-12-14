@@ -38,7 +38,9 @@ var COLOR_BARRA={f:'#f5eee1',a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'
 /* Desde el rediseño de diciembre de 2026 hay un solo estilo para todos: «papel y tinta» (f). Lo guardado en cfg.tema no se borra. */
 var ponerTema=function(t){t='f';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
 var glifo=function(id){return '<svg class="glifo" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-'+id+'" xlink:href="#g-'+id+'"/></svg>'};
-var icono=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
+/* En el estilo papel, las secciones se dibujan con su círculo de color; el resto (planta, Rosa) con su dibujo de siempre */
+var icono=function(id,tam){if(SECCIONES[id])return '<span class="bola" style="--o:var(--'+SECCIONES[id].col+');width:'+tam+'px;height:'+tam+'px" aria-hidden="true">'+glifo(id)+'</span>';return iconoDibujo(id,tam)};
+var iconoDibujo=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
 var ORDEN=['jugar','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','lupa'];
 var MAX_INICIO=4, MAX_PERSONAS=6;
 var LETRAS=[{px:22,t:'Normal'},{px:26,t:'Grande'},{px:30,t:'Muy grande'}];
