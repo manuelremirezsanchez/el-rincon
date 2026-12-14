@@ -70,6 +70,9 @@ Conclusión: hay demasiadas cosas a la vez y le pide aprender algo nuevo. La ayu
 ## Pruebas con mayores
 Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU móvil, sin explicarle nada, observando qué pulsa. Preguntarle también si alguna vez le han intentado engañar.
 
+## Skills instaladas (14/12/2026)
+En .claude/skills/ (origen y versiones en .claude/skills/ORIGEN.md): **frontend-design** (Anthropic: diseño propio, evitar el «aspecto de IA»), **web-design-guidelines** (Vercel: repaso de accesibilidad, toques, formularios, textos) y **unslop-anything** (detector `node .claude/skills/unslop-anything/scripts/detect.js index.html css js --platform web --json`; primera pasada: 147 avisos, 124 por emojis usados como iconos). Las reglas de este CLAUDE.md mandan sobre las de las skills.
+
 ## Más adelante (no ahora)
 Red social real (mejor con grupos reales: hogar del jubilado, barrio), servidor (Supabase), IA en el comprobador (necesita función de servidor para guardar la clave), app instalable (PWA), privacidad y aviso legal.
 - **12/12/2026: IA (segunda opinión), APAGADA por ahora:** botón «🤖 Pedir otra opinión…» en el resultado del timo (avisa de que va a Google, 5 al día por móvil). La web llama a un «portero» (portero/portero.js, Cloudflare Worker gratis `rincon-ia`, https://rincon-ia.rzsz09.workers.dev/, llave GEMINI_KEY en secreto; prueba varios modelos; al abrirlo en el navegador enseña una página de comprobación, con ?probar=1 pregunta a Google). Encender = poner la dirección en datos/ia.js. Comprobar: portero/comprobar.html. Subida automática opcional: .github/workflows/portero.yml (secretos CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID). Guía: docs/ia-paso-a-paso.md.
