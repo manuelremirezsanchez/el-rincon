@@ -34,8 +34,9 @@ var TEMAS=[
   {id:'d',t:'Postales',x:'Azulejos y postales'},
   {id:'e',t:'Conversación',x:'Como un WhatsApp con Rosa'}
 ];
-var COLOR_BARRA={a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'#1f6f5c'};
-var ponerTema=function(t){t=t||'b';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
+var COLOR_BARRA={f:'#f5eee1',a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'#1f6f5c'};
+/* Desde el rediseño de diciembre de 2026 hay un solo estilo para todos: «papel y tinta» (f). Lo guardado en cfg.tema no se borra. */
+var ponerTema=function(t){t='f';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
 var icono=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
 var ORDEN=['jugar','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','lupa'];
 var MAX_INICIO=4, MAX_PERSONAS=6;

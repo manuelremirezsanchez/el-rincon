@@ -1,0 +1,51 @@
+/* El Rincón — diseño «papel y tinta» (rediseño de diciembre de 2026).
+   Un solo estilo para todos: fondo de papel crema, letra de tinta, títulos de periódico (Fraunces)
+   y texto muy legible (Atkinson Hyperlegible). Los botones son fichas con borde de tinta y una
+   sombra plana debajo, que se hunden al tocarlas. Cada sección tiene un color vivo fijo.
+   Todo va dentro de html[data-tema=f]; los estilos antiguos (a…e) siguen en rincon.css sin usarse. */
+
+html[data-tema=f]{
+  --bg:#f5eee1;          /* papel */
+  --ficha:#fcf8f0;       /* ficha, un poco más clara que el papel */
+  --ink:#1f1b16;         /* tinta */
+  --mute:#4f463d;        /* tinta suave (contraste 8:1 sobre el papel) */
+  --card:#efe5d3;
+  --line:#d6c7ae;
+  --pri:#1f1b16;
+  --titulo:"Fraunces",Georgia,serif;
+  /* Colores de las secciones: claro (fondo de la ficha) y fuerte (círculo del dibujo) */
+  --verde:#2e8b45;--verde-c:#bfe5b5;
+  --terra:#c4532a;--terra-c:#f8c7ab;
+  --azul:#1d74bf;--azul-c:#b7dcf6;
+  --miel:#b37a07;--miel-c:#f9d985;
+  --ciruela:#8e3b7a;--ciruela-c:#ecc6e2;
+  --turquesa:#13827c;--turquesa-c:#ace5e0;
+  --lavanda:#6a4fc0;--lavanda-c:#d8cff5;
+  --rosa:#c2306a;--rosa-c:#f8c4d6;
+  --naranja:#c45f0e;--naranja-c:#fbd2a3;
+  --pizarra:#4a6074;--pizarra-c:#d0dae5;
+}
+[data-tema=f] body{background:var(--bg)}
+[data-tema=f] h1,[data-tema=f] h2{font-family:var(--titulo);font-weight:800;letter-spacing:-.01em}
+[data-tema=f] h1{font-size:1.65em;line-height:1.05}
+[data-tema=f] .suave{color:var(--mute)}
+
+/* Barra de arriba: papel, con una línea fina como un periódico */
+[data-tema=f] .top{background:var(--bg);border-bottom:1px solid var(--line)}
+[data-tema=f] .top .btn{background:var(--ficha);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink)}
+[data-tema=f] .escuchar.invita{box-shadow:0 3px 0 var(--ink),0 0 0 5px #f9d985}
+[data-tema=f] .escuchar.hablando{background:var(--ink);color:var(--bg)}
+
+/* Fichas: todos los botones son como una ficha apoyada en la mesa */
+[data-tema=f] .btn,[data-tema=f] button{border:2px solid var(--ink);background:var(--ficha);color:var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);margin-bottom:4px}
+[data-tema=f] .btn:active,[data-tema=f] button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink);filter:none}
+[data-tema=f] .pri{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+[data-tema=f] .opcion{border-color:var(--ink);background:var(--ficha)}
+[data-tema=f] .pila{gap:16px}
+
+/* Cajas de texto y campos: papel claro con borde de tinta */
+[data-tema=f] input,[data-tema=f] textarea,[data-tema=f] select{background:var(--ficha);border:2px solid var(--ink);border-radius:12px;color:var(--ink)}
+
+/* Tarjetas y avisos de siempre, con el mismo papel */
+[data-tema=f] .hoy-tarjeta,[data-tema=f] .tarjeta{background:var(--ficha);border:2px solid var(--line);border-radius:16px}
+[data-tema=f] .familia{color:var(--mute)}
