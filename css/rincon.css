@@ -46,7 +46,7 @@ svg.dib{display:block;flex:none;max-width:100%}
 .tj small{display:block;font-size:.72em;color:var(--mute);margin-top:4px;line-height:1.25}
 .tj .img{display:grid;place-items:center;flex:none;background:var(--cl)}
 .mas{margin-top:16px;width:100%;background:var(--mas,#6b4fb3);border-color:var(--mas,#6b4fb3);color:#fff;font-family:var(--titulo);font-weight:800;box-shadow:0 4px 0 #0002}
-.familia{display:block;margin:30px auto 0;max-width:30em;padding:12px 16px;border:2px dashed var(--line);border-radius:16px;font-size:.68em;line-height:1.35;color:var(--mute);text-align:center;text-decoration:none}
+.familia{display:block;margin:22px 0 0;padding:12px 4px;min-height:48px;font-size:.75em;line-height:1.35;color:#374151;text-align:left;text-decoration:underline;text-underline-offset:3px}
 .familia:active{background:var(--card)}
 .opcion{justify-content:flex-start;text-align:left;border-width:2px;border-color:var(--line);background:var(--card)}
 .opcion .ico{font-size:1.4em;flex:0 0 1.6em;text-align:center}
@@ -537,7 +537,7 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 .btn:active,.tj:active,.juego:active,.llamada:active,button:active,.sorpresa:active{transform:scale(.97)}
 .tira-planta{display:inline-block}
 /* La frase del día */
-.frase-dia{margin:14px 0 0!important;padding:12px 16px;border-radius:16px;background:#fff;border:2px solid #e6dcc8;font-weight:700;line-height:1.35;color:#2b2b2b!important;text-align:center}
+.frase-dia{margin:24px 4px 0!important;padding:0;background:none;border:0;font-weight:600;font-style:italic;line-height:1.4;color:#4b5563!important;text-align:left}
 /* Cielo del estilo Ilustrado según la hora */
 [data-tema=b] .cab{overflow:hidden;transition:background .6s}
 [data-tema=b] .cab>h1,[data-tema=b] .cab>p{position:relative;z-index:2}
@@ -563,7 +563,7 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 .confeti i{position:absolute;top:-16px;width:10px;height:14px;border-radius:2px;animation:confeti ease-in forwards}
 @keyframes confeti{0%{transform:translate(0,0) rotate(0);opacity:1}85%{opacity:1}100%{transform:translate(var(--lado),105vh) rotate(var(--giro));opacity:0}}
 /* La sorpresa del día */
-.sorpresa{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:14px 16px;border:3px dashed #f2a93b;border-radius:18px;background:#fff7e6;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.sorpresa{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:14px 16px;border:2px solid #f2c27a;border-radius:18px;background:#fffaf0;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .sorpresa .s-ico{font-size:2em;flex:none}
 .sorpresa .s-txt{display:flex;flex-direction:column;gap:4px}
 .sorpresa small{font-size:.8em;color:#5a4a2a}
@@ -591,3 +591,7 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 [data-tema=b].foto-arriba .cab.con-foto{padding-top:calc(76px + clamp(8px,3vh,32px))}
 .foto-pie{position:absolute;right:10px;bottom:6px;z-index:2;max-width:calc(100% - 20px);font-size:max(12px,.48em);color:#fff;opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .foto-bienvenida{height:clamp(84px,19vh,190px);margin:0 0 14px;border-radius:20px;background:#d9cfc4 center 62%/cover no-repeat}
+
+/* Inicio ordenado (14/12/2026): lo urgente justo debajo de los botones */
+.aviso-inicio{font-size:.95em;border-width:3px}
+.mas+.extras{margin-top:22px}

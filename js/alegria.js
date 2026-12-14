@@ -60,7 +60,7 @@ var vestirInicio=function(){
   if(!document.querySelector('.frase-dia')){
     var f=fraseDelDia();
     /* Debajo de los botones grandes, para que los 4 sigan viéndose sin bajar */
-    var gr=document.querySelector('#app .grandes');if(gr)gr.insertAdjacentHTML('afterend','<p class="frase-dia">'+esc(f)+'</p>')
+    var fa=document.querySelector('#app .familia');if(fa)fa.insertAdjacentHTML('beforebegin','<p class="frase-dia">'+esc(f)+'</p>')
   }
   if(tema!=='b')return;
   var mom=momento(),cli=clima();

@@ -359,12 +359,15 @@ var extrasInicio=function(){return EXTRAS.map(function(f){try{return f()||''}cat
 P.inicio=function(){
   if(!cfg){location.replace('#bienvenida');return null}
   var quedan=ORDEN.filter(function(id){return cfg.gustos.indexOf(id)<0});
+  var ex={urgente:'',resto:''};EXTRAS.forEach(function(f){var h='';try{h=f()||''}catch(e){}if(h.indexOf('aviso-inicio')>=0)ex.urgente+=h;else ex.resto+=h});
   return {sinVolver:true,html:
     '<div class="inicio">'+cabecera()+
     '<nav class="grandes" aria-label="Lo que puede hacer">'+cfg.gustos.map(botonSeccion).join('')+'</nav></div>'+
-    '<div class="extras">'+extrasInicio()+'</div>'+
+    /* Primero lo urgente (pastillas y citas), luego «Más cosas», luego lo demás */
+    (ex.urgente?'<div class="extras">'+ex.urgente+'</div>':'')+
     (quedan.length?'<a class="btn mas" href="#mas">＋ Más cosas</a>':'')+
-    '<a class="familia" href="#familia"><span aria-hidden="true">🤝</span> ¿Le está ayudando un familiar? Que toque aquí para prepararlo a su medida.</a>'};
+    (ex.resto?'<div class="extras">'+ex.resto+'</div>':'')+
+    '<a class="familia" href="#familia">¿Le ayuda un familiar? Que toque aquí</a>'};
 };
 
 /* Más cosas: lo que no está en la pantalla de inicio */
