@@ -169,10 +169,10 @@ var cabecera=function(){
   var tema=cfg.tema||'b',nom=cfg.nombre;
   var saludo=saludoHora()+(nom?', '+esc(nom):'');
   if(tema==='b')return '<div class="cab">'+'<h1>'+saludo+'</h1><p>'+esc(hoy())+'</p>'+PAISAJE+'</div>';
-  if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1><p class="pastillas"><span>🌱 Su planta le espera</span></p></div>';
+  if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1></div>';
   if(tema==='d')return '<div class="cab"><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div>';
   if(tema==='e')return '<div class="cab"><span class="rosa">'+icono('rosa',56)+'</span><span><b>Rosa</b><small>Su vecina de El Rincón</small></span></div>'+
-    '<div class="globo">¡'+saludo+'! '+(new Date().getHours()>=21||new Date().getHours()<7?'🌙':'🌞')+'</div><div class="globo">¿Qué le apetece hacer?</div>';
+    '<div class="globo">¡'+saludo+'! '+(new Date().getHours()>=21||new Date().getHours()<7?'🌙':'🌞')+'<br>¿Qué le apetece hacer?</div>';
   return '<div class="cab"><div><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div><span class="planta">'+icono('planta',80)+'</span></div>';
 };
 

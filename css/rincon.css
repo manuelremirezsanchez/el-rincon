@@ -617,3 +617,26 @@ p,li{text-wrap:pretty}
 .ico-btn .lleno{fill:currentColor;stroke-width:1.4}
 h2 .ico-btn,summary .ico-btn,.aviso-inicio .ico-btn,.alarma-hora .ico-btn,.tira .ico-btn{margin-right:.3em}
 .sorpresa .s-ico svg{display:block;width:2.4em;height:2.4em}
+
+/* Bloque 2 (14/12/2026): los 4 botones del inicio se ven sin bajar en todos los estilos (móviles) */
+@media (max-width:699px){
+  [data-tema=a] .cab .planta{display:none}
+  [data-tema=a] .cab{margin-bottom:12px}
+  [data-tema=a] .cab h1{font-size:1.55em;line-height:1.05}
+  [data-tema=a] .grandes{gap:10px}
+  [data-tema=a] .tj{padding:8px 14px 8px 8px}
+  [data-tema=a] .tj .img{width:3.3em;height:3.3em;border-radius:18px}
+  [data-tema=a] .tj .img svg{width:2.7em;height:2.7em}
+  [data-tema=c] .cab .fecha{margin-top:10px}
+  [data-tema=c] .cab h1{font-size:1.6em}
+  [data-tema=c] .tj{padding:9px 0}
+  [data-tema=c] .tj .img{width:2.7em;height:2.7em}
+  [data-tema=c] .tj .img svg{width:2.1em;height:2.1em}
+  [data-tema=d] .cab{padding:10px 14px;margin-bottom:14px}
+  [data-tema=d] .cab h1{font-size:1.5em}
+  [data-tema=d] .grandes{gap:10px}
+  [data-tema=d] .tj{padding:8px 40px 8px 8px}
+  [data-tema=d] .tj .img{width:3.6em;height:3em}
+  [data-tema=d] .tj .img svg{width:2.6em;height:2.6em}
+  [data-tema=e] .grandes{gap:10px}
+}
