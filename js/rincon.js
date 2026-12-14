@@ -183,8 +183,7 @@ var P={};
 P.bienvenida=function(){
   return {sinVolver:true,html:
     '<h1>¡Hola! Esto es El Rincón</h1>'+
-    '<p class="lee">Aquí puede jugar, llamar a los suyos y saber si un mensaje es un engaño.</p>'+
-    '<p>Antes, una pregunta: <b>¿hay alguien a su lado ayudándole?</b></p>'+
+    '<p class="lee pregunta-grande"><b>¿Hay alguien a su lado ayudándole?</b></p>'+
     '<div class="eleccion">'+
       '<a class="btn" href="#acompanado"><span class="ico" aria-hidden="true">👥</span>Sí, alguien me ayuda</a>'+
       '<a class="btn" href="#solo"><span class="ico" aria-hidden="true">🙋</span>No, lo hago sin ayuda</a>'+
@@ -436,15 +435,17 @@ P.engano=function(){
   var puedePegar=!!(navigator.clipboard&&navigator.clipboard.readText);
   return {volver:'#inicio',html:
     '<h1>¿Este mensaje es un timo?</h1>'+
-    '<p>Pegue aquí el mensaje que le ha llegado y le diremos si parece un timo.</p>'+
-    (puedePegar?'<div class="pila"><button type="button" class="btn ancho" id="pegar">📋 Pegar el mensaje</button></div>':'')+
-    '<div class="pila"><label class="btn ancho" id="foto-l">📷 Tengo una foto o captura del mensaje<input type="file" accept="image/*" id="foto" hidden></label></div>'+
-    '<label for="m" class="oculto">El mensaje</label>'+
-    '<textarea id="m" placeholder="Mantenga el dedo aquí y toque «Pegar»">'+esc(ultimo.texto)+'</textarea>'+
+    /* Un solo camino claro: pegar el mensaje y tocar «Comprobar». La foto queda como otra opción, abajo. */
+    '<label for="m" class="lee"><b>Pegue aquí el mensaje</b></label>'+
+    '<p class="suave">Mantenga el dedo en el cuadro blanco y toque «Pegar».</p>'+
+    '<textarea id="m">'+esc(ultimo.texto)+'</textarea>'+
+    (puedePegar?'<button type="button" class="btn ancho" id="pegar">📋 Pegar lo que he copiado</button>':'')+
     '<div id="msg" aria-live="polite"></div>'+
     '<label for="r">¿Quién se lo manda? <span class="suave">(si lo sabe)</span></label>'+
     '<input id="r" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Correo o teléfono" value="'+esc(ultimo.remitente)+'">'+
-    '<div class="pila"><button type="button" class="pri ancho grande-btn" id="mirar">🔍 Mirar</button></div>'+
+    '<div class="pila"><button type="button" class="pri ancho grande-btn" id="mirar">🔍 Comprobar</button></div>'+
+    '<p class="suave" style="margin-top:24px">¿Tiene una foto del mensaje?</p>'+
+    '<label class="btn ancho" id="foto-l">📷 Usar una foto<input type="file" accept="image/*" id="foto" hidden></label>'+
     '<p class="suave">El mensaje no se envía a ningún sitio.</p>',
     luego:function(){
       if(puedePegar)$('pegar').onclick=function(){
@@ -459,7 +460,7 @@ P.engano=function(){
         var leer=function(){window.Tesseract.recognize(f,'spa').then(function(r){
           var t=(r&&r.data&&r.data.text||'').replace(/\n{2,}/g,'\n').trim();
           if(t.length<4){$('msg').innerHTML='<p class="aviso">No hemos podido leer la foto. Pruebe a copiar el mensaje.</p>';return}
-          $('m').value=t;$('msg').innerHTML='<p class="bien">✅ Hemos leído la foto. Mire que esté bien y toque «Mirar».</p>';
+          $('m').value=t;$('msg').innerHTML='<p class="bien">✅ Hemos leído la foto. Mire que esté bien y toque «Comprobar».</p>';
         }).catch(function(){$('msg').innerHTML='<p class="aviso">No hemos podido leer la foto. Pruebe a copiar el mensaje.</p>'})};
         if(window.Tesseract)leer();
         else{var sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=leer;

@@ -640,3 +640,6 @@ h2 .ico-btn,summary .ico-btn,.aviso-inicio .ico-btn,.alarma-hora .ico-btn,.tira 
   [data-tema=d] .tj .img svg{width:2.6em;height:2.6em}
   [data-tema=e] .grandes{gap:10px}
 }
+/* Bloque 3: pregunta grande en la bienvenida; Pegar pegado al cuadro en «¿Es un timo?» */
+.pregunta-grande{font-size:1.2em;margin:8px 0 18px}
+#pegar{margin-top:10px}
