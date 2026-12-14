@@ -19,11 +19,11 @@ var siguientePlanta=function(n){for(var i=0;i<PLANTA.length;i++)if(PLANTA[i].min
 
 /* Los juegos y cuándo se abren (con estrellas, que se ganan jugando o aprendiendo) */
 var JUEGOS=[
-  {id:'refranes',t:'Refranes',x:'Termine el refrán',ico:'💬',c:'#c2410c',abre:0},
-  {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',c:'#2a6bc0',abre:0},
-  {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',c:'#c8102e',abre:0},
-  {id:'sopa',    t:'Sopa de letras',x:'Busque las palabras',ico:'🔤',c:'#1f7a42',abre:10},
-  {id:'epoca',   t:'Preguntas de antes',x:'¿Se acuerda de…?',ico:'📻',c:'#6b4fb3',abre:20}
+  {id:'refranes',t:'Refranes',x:'Termine el refrán',ico:'💬',g:'refranes',col:'terra',c:'#c2410c',abre:0},
+  {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',g:'jugar',col:'azul',c:'#2a6bc0',abre:0},
+  {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',g:'engano',col:'miel',c:'#c8102e',abre:0},
+  {id:'sopa',    t:'Sopa de letras',x:'Busque las palabras',ico:'🔤',g:'sopa',col:'verde',c:'#1f7a42',abre:10},
+  {id:'epoca',   t:'Preguntas de antes',x:'¿Se acuerda de…?',ico:'📻',g:'radio',col:'lavanda',c:'#6b4fb3',abre:20}
 ];
 R.planta=planta;R.JUEGOS=JUEGOS;
 
@@ -37,8 +37,7 @@ P.jugar=function(){
     (n>0?'<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span>'+'</a>':'')+
     /* Solo se ven los juegos que ya puede abrir: los cerrados confundían (salen solos al ganar estrellas) */
     '<div class="juegos">'+JUEGOS.filter(function(j){return n>=j.abre}).map(function(j){
-      var cerrado=false;
-      return '<a class="juego'+(cerrado?' cerrado':'')+'" style="--c:'+j.c+'" href="'+(cerrado?'#planta':'#'+j.id)+'"><span class="jico" aria-hidden="true">'+(cerrado?'🔒':j.ico)+'</span><span><b>'+esc(j.t)+'</b><small>'+(cerrado?'Se abre con '+j.abre+' ⭐ (le faltan '+(j.abre-n)+')':esc(j.x))+'</small></span></a>';
+      return '<a class="juego" style="--c:'+j.c+';--o:var(--'+j.col+');--oc:var(--'+j.col+'-c)" href="#'+j.id+'"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-'+j.g+'" xlink:href="#g-'+j.g+'"/></svg></span><span><b>'+esc(j.t)+'</b><small>'+esc(j.x)+'</small></span></a>';
     }).join('')+'</div>'+
     '<button type="button" class="hoy-tarjeta refran-dia" id="rdia"><p class="paso">El refrán de hoy</p><h2>«'+esc(hoy[0])+'…»</h2><p id="rfin" class="suave">Toque para ver cómo termina</p></button>'+
     (JUEGOS.some(function(j){return n<j.abre})?'<p class="suave centro">Jugando se ganan estrellas ⭐ y se abren juegos nuevos.</p>':'<p class="suave centro">Las estrellas se ganan jugando y aprendiendo. Nunca se pierden.</p>'),

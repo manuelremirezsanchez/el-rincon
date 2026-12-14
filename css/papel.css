@@ -97,3 +97,32 @@ html[data-tema=f]{
 [data-tema=f] .sorpresa{justify-content:flex-start;text-align:left}
 [data-tema=f] .sorpresa small{color:var(--mute);font-weight:400}
 [data-tema=f] .frase-dia{font-family:var(--titulo);font-style:italic;font-weight:600;color:var(--mute)!important}
+
+/* ================= Secciones ================= */
+/* Más cosas: las mismas fichas de colores que el inicio */
+[data-tema=f] .mas-cosas .tj{min-height:clamp(120px,16vh,170px)}
+
+/* Jugar: cada juego es una ficha de su color con el dibujo en un círculo */
+[data-tema=f] .juego{--c:var(--oc);background:var(--oc);color:var(--ink);border:2px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);margin-bottom:4px;gap:16px}
+[data-tema=f] .juego:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+[data-tema=f] .juego .bola{width:58px;height:58px}
+[data-tema=f] .juego .bola .glifo{width:34px;height:34px}
+[data-tema=f] .juego b{font-family:var(--titulo);font-weight:800}
+[data-tema=f] .juego small{color:var(--mute);opacity:1;font-size:.75em}
+[data-tema=f] .marcador{background:var(--ficha);border:2px solid var(--line);border-radius:14px;color:var(--ink)}
+[data-tema=f] .refran-dia{background:var(--ficha);border:1.5px dashed var(--mute);border-radius:4px;box-shadow:none}
+
+/* Llamar: fichas verdes con la inicial o la foto; WhatsApp al lado; 112 aparte en rojo */
+[data-tema=f] .llamada{--o:var(--verde);background:var(--verde-c);color:var(--ink);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);margin-bottom:4px;font-family:var(--titulo);font-weight:800}
+[data-tema=f] .llamada:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+[data-tema=f] .llamada small{color:var(--mute);font-family:"Atkinson Hyperlegible",sans-serif;font-weight:400}
+[data-tema=f] .cara.inicial,[data-tema=f] .llamada .inicial{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:50%;background:var(--verde);color:#fff;font-family:var(--titulo)}
+[data-tema=f] .llamada .inicial .glifo{width:34px;height:34px}
+[data-tema=f] .cara{border:2px solid var(--ink)}
+[data-tema=f] .wa-mini{--o:#1f7a42;background:var(--ficha);color:var(--ink);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);margin-bottom:4px;font-size:1em;gap:6px}
+[data-tema=f] .wa-mini .bola{width:44px;height:44px;background:#1f9d55}
+[data-tema=f] .wa-mini .bola .glifo{width:28px;height:28px}
+[data-tema=f] .wa-mini small{font-size:.62em}
+[data-tema=f] .emergencia{--o:#b3261e;background:var(--ficha);border:2px solid #b3261e;color:#8f1d17;border-radius:16px}
+[data-tema=f] .emergencia .bola{width:48px;height:48px;background:#b3261e}
+[data-tema=f] .emergencia .bola .glifo{width:28px;height:28px}

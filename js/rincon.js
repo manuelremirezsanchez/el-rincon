@@ -412,7 +412,7 @@ P.llamar=function(){
         '<div class="pila"><button class="pri ancho" type="submit">✓ Guardar</button></div>'+
       '</form>'+
       '<p class="lee">Si le cuesta, pida ayuda a un familiar.</p>'+
-      '<a class="emergencia" href="tel:112"><span aria-hidden="true">🚑</span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>',
+      '<a class="emergencia" href="tel:112"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>',
       luego:function(){
         $('f').onsubmit=function(e){
           e.preventDefault();
@@ -428,9 +428,9 @@ P.llamar=function(){
     '<h1>¿A quién llama?</h1>'+
     '<div class="llamadas">'+cfg.personas.map(function(p){
       return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span>'+esc(p.n)+'<small>📞 '+esc(bonito(p.t))+'</small></span></a>'+
-        (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp">💬<small>WhatsApp</small></a>':'')+'</div>'}).join('')+
+        (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-whatsapp" xlink:href="#g-whatsapp"/></svg></span><small>WhatsApp</small></a>':'')+'</div>'}).join('')+
     '</div>'+
-    '<a class="emergencia" href="tel:112"><span aria-hidden="true">🚑</span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};
+    '<a class="emergencia" href="tel:112"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};
 };
 
 /* ¿Es un engaño? Un solo paso: pegar el mensaje y mirar */
@@ -529,8 +529,8 @@ P.resultado=function(){
     var a=RinconEngano.analizar(ultimo.texto,ultimo.remitente,{dominio:enInternet,personas:personas});
     var r=RESULTADO[a.color];
     var p1=personas[0];
-    var llamar=personas.length===1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a '+esc(p1.n)+'</span></a>'
-      :personas.length>1?'<a class="llamada" href="#llamar"><span class="inicial" aria-hidden="true">📞</span><span>Llamar a mi gente</span></a>'
+    var llamar=personas.length===1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Llamar a '+esc(p1.n)+'</span></a>'
+      :personas.length>1?'<a class="llamada" href="#llamar"><span class="inicial" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Llamar a mi gente</span></a>'
       :'<p class="lee"><b>Pregunte a alguien de confianza antes de hacer nada.</b></p>';
     var wa=p1?'<a class="btn ancho" target="_blank" rel="noopener" href="'+esc('https://wa.me/'+soloNumeros(p1.t).replace(/^(\d{9})$/,'34$1')+'?text='+encodeURIComponent('¿Esto es un engaño? Me ha llegado este mensaje'+(ultimo.remitente?' de '+ultimo.remitente:'')+':\n\n'+ultimo.texto.slice(0,700)))+'">📲 Mandárselo a '+esc(p1.n)+' por WhatsApp</a>':'';
     app.innerHTML=
@@ -705,7 +705,7 @@ P.leccion=function(){
     '<button type="button" class="btn ancho grande-btn" id="ayuda">🙋 Necesito ayuda</button>'+
     '<button type="button" class="btn ancho" id="otra">🔁 Ver los pasos otra vez</button></div>'+
     '<div id="ayuda-caja" hidden><div class="hoy-tarjeta"><p class="lee"><b>No pasa nada.</b> Aprender lleva su tiempo.</p>'+
-      (p1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true">📞</span><span>Pedir ayuda a '+esc(p1.n)+'</span></a>':'<p>Pida a alguien de su familia que le eche una mano.</p>')+
+      (p1?'<a class="llamada" href="'+esc(enlaceLlamada(p1.t))+'"><span class="inicial" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Pedir ayuda a '+esc(p1.n)+'</span></a>':'<p>Pida a alguien de su familia que le eche una mano.</p>')+
     '</div></div>',
     luego:function(){
       $('si').onclick=function(){terminarLeccion(lec)};
