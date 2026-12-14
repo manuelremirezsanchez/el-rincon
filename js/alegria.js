@@ -5,6 +5,7 @@
    4. La sorpresa del día en el inicio: una adivinanza o un chiste (1 ⭐ la primera vez al día).
    Se carga después de las demás piezas y solo añade cosas por encima. */
 (function(){'use strict';
+var REGALO='<svg class="glifo" viewBox="0 0 24 24"><use href="#g-regalo" xlink:href="#g-regalo"/></svg>';
 var R=window.R,P=R.P,st=R.st,esc=R.esc,$=R.$,D=window.RINCON||{};
 /* La fecha se mira cada vez que se abre el inicio (por si el móvil se queda con la web abierta de un día para otro) */
 var hoy,dm,diaDelAno;
@@ -60,9 +61,10 @@ var vestirInicio=function(){
   if(!document.querySelector('.frase-dia')){
     var f=fraseDelDia();
     /* Debajo de los botones grandes, para que los 4 sigan viéndose sin bajar */
+    f=f.replace(/^[^A-Za-zÁÉÍÓÚÑáéíóúñ¿¡«]+/,''); /* sin emoji delante */
     var fa=document.querySelector('#app .familia');if(fa)fa.insertAdjacentHTML('beforebegin','<p class="frase-dia">'+esc(f)+'</p>')
   }
-  if(tema!=='b')return;
+  if(tema!=='b'&&tema!=='f')return;
   var mom=momento(),cli=clima();
   cab.setAttribute('data-momento',mom);cab.setAttribute('data-clima',cli);
   var viejo=cab.querySelector('.v-cielo');if(viejo)viejo.remove();
@@ -73,9 +75,10 @@ var vestirInicio=function(){
     cab.classList.add('con-foto');
     document.documentElement.classList.add('foto-arriba');
     cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
-    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">📍 '+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):(f.web?' · Foto: '+esc(f.web):''))+'</small>');
+    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">'+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):(f.web?' · Foto: '+esc(f.web):''))+'</small>');
     return;
   }
+  if(tema==='f')return; /* sin foto, el estilo papel no lleva dibujos de cielo */
   cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
 };
 /* La barra de arriba (Volver / Escuchar) va encima de la foto solo en el inicio */
@@ -157,14 +160,14 @@ var sorpresaDeHoy=function(){
 R.EXTRAS.push(function(){
   var s=sorpresaDeHoy();if(!s)return '';
   var vista=st.get('sorpresaDia','')===R.hoyK();
-  return '<button type="button" class="sorpresa'+(vista?' vista':'')+'" id="sorpresa" data-paso="0"><span class="s-ico" aria-hidden="true">🎁</span><span class="s-txt"><b>'+(vista?'Su sorpresa de hoy':'¡Tiene una sorpresa!')+'</b><small>Toque para verla</small></span></button>';
+  return '<button type="button" class="sorpresa'+(vista?' vista':'')+'" id="sorpresa" data-paso="0"><span class="s-ico" aria-hidden="true">'+REGALO+'</span><span class="s-txt"><b>'+(vista?'Su sorpresa de hoy':'¡Tiene una sorpresa!')+'</b><small>Toque para verla</small></span></button>';
 });
 document.addEventListener('click',function(e){
   var b=e.target.closest&&e.target.closest('#sorpresa');if(!b)return;
   var s=sorpresaDeHoy(),paso=+b.dataset.paso;
   if(paso===0){
     b.dataset.paso='1';
-    b.innerHTML='<span class="s-ico" aria-hidden="true">'+(s.tipo==='adivinanza'?'🤔':'😄')+'</span><span class="s-txt"><small>'+(s.tipo==='adivinanza'?'Adivina, adivinanza':'Un chiste para hoy')+'</small><b>'+esc(s.q)+'</b><small class="s-pista">'+(s.tipo==='adivinanza'?'Piénselo… y toque para ver la solución':'Toque para ver el final')+'</small></span>';
+    b.innerHTML='<span class="s-ico" aria-hidden="true">'+REGALO+'</span><span class="s-txt"><small>'+(s.tipo==='adivinanza'?'Adivina, adivinanza':'Un chiste para hoy')+'</small><b>'+esc(s.q)+'</b><small class="s-pista">'+(s.tipo==='adivinanza'?'Piénselo… y toque para ver la solución':'Toque para ver el final')+'</small></span>';
     if(st.get('sorpresaDia','')!==R.hoyK()){st.set('sorpresaDia',R.hoyK());R.ganar(1);R.marcarDia();b.dataset.gano='1'}
   }else if(paso===1){
     b.dataset.paso='2';

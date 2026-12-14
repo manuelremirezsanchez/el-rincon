@@ -15,16 +15,16 @@ var copia=function(o){return JSON.parse(JSON.stringify(o))};
 /* ---------- Lo que ofrece El Rincón ----------
    Las que todavía no están rehechas abren la versión anterior (antes.html). */
 var SECCIONES={
-  jugar:    {t:'Jugar',               sub:'Refranes y juegos',          charla:'Jugar un rato',            c:'#e4572e',cl:'#ffe1cf',href:'#jugar'},
-  llamar:   {t:'Llamar',              sub:'A su familia',               charla:'Llamar a mi familia',      c:'#2e9d57',cl:'#d6f0dc',href:'#llamar'},
-  engano:   {t:'¿Este mensaje es un timo?',sub:'Mírelo aquí antes de contestar', charla:'Mirar si un mensaje es un timo',     c:'#c8102e',cl:'#fde0e3',href:'#engano'},
-  aprender: {t:'Clases del móvil',     sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',href:'#aprender'},
-  noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',href:'#noticias'},
-  radio:    {t:'Radio',               sub:'Poner la radio',             charla:'Poner la radio',           c:'#c2410c',cl:'#ffe4d1',href:'#radio'},
-  tiempo:   {t:'El tiempo',           sub:'¿Qué tiempo hace hoy?',      charla:'Ver qué tiempo hace',      c:'#0e7490',cl:'#d4f1f7',href:'#tiempo'},
-  recuerdos:{t:'Contar mi vida',      sub:'Una pregunta cada día',      charla:'Contar un recuerdo',       c:'#6b4fb3',cl:'#e8e0fa',href:'#recuerdos'},
-  avisos:   {t:'Mis avisos',          sub:'Pastillas y citas',          charla:'Mis pastillas y citas',    c:'#be185d',cl:'#fce0ee',href:'#avisos'},
-  lupa:     {t:'Lupa',                sub:'Leer la letra pequeña',      charla:'Usar la lupa',             c:'#475569',cl:'#e2e8f0',href:'#lupa'}
+  jugar:    {t:'Jugar',               sub:'Refranes y juegos',          charla:'Jugar un rato',            c:'#e4572e',cl:'#ffe1cf',col:'terra',href:'#jugar'},
+  llamar:   {t:'Llamar',              sub:'A su familia',               charla:'Llamar a mi familia',      c:'#2e9d57',cl:'#d6f0dc',col:'verde',href:'#llamar'},
+  engano:   {t:'¿Este mensaje es un timo?',corto:'¿Es un timo?',sub:'Mírelo aquí antes de contestar', charla:'Mirar si un mensaje es un timo',     c:'#c8102e',cl:'#fde0e3',col:'miel',href:'#engano'},
+  aprender: {t:'Clases del móvil',     sub:'Su lección de hoy',          charla:'Aprender algo del móvil',  c:'#2a6bc0',cl:'#dbe8fb',col:'azul',href:'#aprender'},
+  noticias: {t:'Noticias',            sub:'El periódico de hoy',        charla:'Ver las noticias',         c:'#a8740a',cl:'#fbedc8',col:'ciruela',href:'#noticias'},
+  radio:    {t:'Radio',               sub:'Poner la radio',             charla:'Poner la radio',           c:'#c2410c',cl:'#ffe4d1',col:'naranja',href:'#radio'},
+  tiempo:   {t:'El tiempo',           sub:'¿Qué tiempo hace hoy?',      charla:'Ver qué tiempo hace',      c:'#0e7490',cl:'#d4f1f7',col:'turquesa',href:'#tiempo'},
+  recuerdos:{t:'Contar mi vida',      sub:'Una pregunta cada día',      charla:'Contar un recuerdo',       c:'#6b4fb3',cl:'#e8e0fa',col:'lavanda',href:'#recuerdos'},
+  avisos:   {t:'Mis avisos',          sub:'Pastillas y citas',          charla:'Mis pastillas y citas',    c:'#be185d',cl:'#fce0ee',col:'rosa',href:'#avisos'},
+  lupa:     {t:'Lupa',                sub:'Leer la letra pequeña',      charla:'Usar la lupa',             c:'#475569',cl:'#e2e8f0',col:'pizarra',href:'#lupa'}
 };
 /* Los 5 estilos. La B es la de siempre (y la que sale si la persona está sola). */
 var TEMAS=[
@@ -37,16 +37,19 @@ var TEMAS=[
 var COLOR_BARRA={f:'#f5eee1',a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'#1f6f5c'};
 /* Desde el rediseño de diciembre de 2026 hay un solo estilo para todos: «papel y tinta» (f). Lo guardado en cfg.tema no se borra. */
 var ponerTema=function(t){t='f';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
+var glifo=function(id){return '<svg class="glifo" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-'+id+'" xlink:href="#g-'+id+'"/></svg>'};
 var icono=function(id,tam){return '<svg class="dib" width="'+tam+'" height="'+tam+'" aria-hidden="true"><use xlink:href="#i-'+id+'" href="#i-'+id+'"/></svg>'};
 var ORDEN=['jugar','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','lupa'];
 var MAX_INICIO=4, MAX_PERSONAS=6;
 var LETRAS=[{px:22,t:'Normal'},{px:26,t:'Grande'},{px:30,t:'Muy grande'}];
 
 /* ---------- Configuración guardada ---------- */
-var porDefecto=function(){return {nombre:'',gustos:['jugar','llamar','aprender','noticias'],personas:[],fs:26,tema:'b'}};
+var porDefecto=function(){return {nombre:'',gustos:['llamar','jugar','aprender','engano'],personas:[],fs:26,tema:'b'}};
 var cfg=st.get('cfg',null);
 /* 12/12/2026: los botones de siempre cambian (sale Noticias en vez de comprobar un mensaje). Solo si nadie los había tocado. */
 if(cfg&&cfg.gustos&&cfg.gustos.join()==='jugar,llamar,engano,aprender'){cfg.gustos=['jugar','llamar','aprender','noticias'];st.set('cfg',cfg)}
+/* Rediseño (12/2026): quien tenía los botones de siempre sin tocar pasa a Llamar, Jugar, Clases y ¿Es un timo? (Noticias sigue en «Más cosas») */
+if(cfg&&cfg.gustos&&cfg.gustos.join()==='jugar,llamar,aprender,noticias'){cfg.gustos=['llamar','jugar','aprender','engano'];st.set('cfg',cfg)}
 /* Si ya tenía una persona de confianza de la versión anterior, la aprovechamos */
 var migrar=function(c){
   if(c.personas.length)return c;
@@ -156,6 +159,10 @@ var botonSeccion=function(id,i){
   if(id==='llamar'&&cfg&&cfg.personas.length===1){titulo='Llamar a '+cfg.personas[0].n;charla=titulo}
   if(id==='llamar'&&cfg&&cfg.personas.length>1)sub=cfg.personas.slice(0,2).map(function(p){return p.n}).join(', ')+(cfg.personas.length>2?'…':'');
   var col='style="--c:'+s.c+';--cl:'+s.cl+'"',a='<a class="tj" '+col+' href="'+s.href+'">';
+  if(tema==='f'||true){ /* estilo único «papel y tinta»: ficha de color con el dibujo dentro de un círculo */
+    if(s.corto&&titulo===s.t)titulo=s.corto;
+    return '<a class="tj" style="--o:var(--'+s.col+');--oc:var(--'+s.col+'-c)" href="'+s.href+'"><span class="bola" aria-hidden="true">'+glifo(id)+'</span><b>'+esc(titulo)+'</b></a>';
+  }
   if(tema==='b')return a+'<span class="img">'+icono(id,92)+'</span><b>'+esc(titulo)+'</b></a>';
   if(tema==='c')return a+'<span class="num">0'+(i+1)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span><span class="img">'+icono(id,58)+'</span></a>';
   if(tema==='d')return a+'<span class="img">'+icono(id,78)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span><span class="sello" aria-hidden="true">★</span></a>';
@@ -169,6 +176,7 @@ var PAISAJE='<div class="paisaje" aria-hidden="true"><svg class="colina" viewBox
 var cabecera=function(){
   var tema=cfg.tema||'b',nom=cfg.nombre;
   var saludo=saludoHora()+(nom?', '+esc(nom):'');
+  if(true)return '<div class="cab"><p class="marca">'+esc(hoy())+'</p><h1>'+saludo+'</h1></div>';
   if(tema==='b')return '<div class="cab">'+'<h1>'+saludo+'</h1><p>'+esc(hoy())+'</p>'+PAISAJE+'</div>';
   if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1></div>';
   if(tema==='d')return '<div class="cab"><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div>';
@@ -372,11 +380,11 @@ P.inicio=function(){
   var quedan=ORDEN.filter(function(id){return cfg.gustos.indexOf(id)<0});
   var ex={urgente:'',resto:''};EXTRAS.forEach(function(f){var h='';try{h=f()||''}catch(e){}if(h.indexOf('aviso-inicio')>=0)ex.urgente+=h;else ex.resto+=h});
   return {sinVolver:true,html:
+    /* Saludo con foto, lo urgente (pastillas y citas), las 4 fichas, «Más cosas» y lo demás */
     '<div class="inicio">'+cabecera()+
+    (ex.urgente?'<div class="extras urgente">'+ex.urgente+'</div>':'')+
     '<nav class="grandes" aria-label="Lo que puede hacer">'+cfg.gustos.map(botonSeccion).join('')+'</nav></div>'+
-    /* Primero lo urgente (pastillas y citas), luego «Más cosas», luego lo demás */
-    (ex.urgente?'<div class="extras">'+ex.urgente+'</div>':'')+
-    (quedan.length?'<a class="btn mas" href="#mas">＋ Más cosas</a>':'')+
+    (quedan.length?'<a class="btn mas" href="#mas"><span>Más cosas</span><svg class="flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>':'')+
     (ex.resto?'<div class="extras">'+ex.resto+'</div>':'')+
     '<a class="familia" href="#familia">¿Le ayuda un familiar? Que toque aquí</a>'};
 };

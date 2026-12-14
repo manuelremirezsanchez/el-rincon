@@ -236,8 +236,8 @@ R.EXTRAS.push(function(){
   var t=tomadas(),hoy=avisos().filter(function(a){return a.tipo==='pastilla'&&t.ids.indexOf(a.id)<0});
   var citas=avisos().filter(function(a){return a.tipo==='cita'&&(a.fecha===hoyISO()||a.fecha===manana())});
   if(!hoy.length&&!citas.length)return '';
-  return '<a class="aviso-inicio" href="#avisos">'+hoy.slice(0,2).map(function(a){return '<span>💊 '+esc(a.hora||'')+' '+esc(a.t)+'</span>'}).join('')+
-    citas.slice(0,1).map(function(a){return '<span>🩺 '+fechaBonita(a.fecha)+' '+esc(a.hora||'')+' · '+esc(a.t)+'</span>'}).join('')+'</a>';
+  return '<a class="aviso-inicio" href="#avisos">'+hoy.slice(0,2).map(function(a){return '<span class="aviso-linea"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-avisos" xlink:href="#g-avisos"/></svg></span><span>'+esc(a.hora||'')+' · '+esc(a.t)+'</span></span>'}).join('')+
+    citas.slice(0,1).map(function(a){return '<span class="aviso-linea"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-cita" xlink:href="#g-cita"/></svg></span><span>'+fechaBonita(a.fecha)+' '+esc(a.hora||'')+' · '+esc(a.t)+'</span></span>'}).join('')+'</a>';
 });
 var ics=function(a){
   var dt=(a.tipo==='cita'?a.fecha:hoyISO()).replace(/-/g,'')+'T'+(a.hora||'09:00').replace(':','')+'00';
