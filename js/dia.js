@@ -231,12 +231,13 @@ var esHoy=function(a){if(a.tipo==='cita')return a.fecha===hoyISO();return true};
 var hoyISO=function(d){d=d||new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)};
 var manana=function(){var d=new Date();d.setDate(d.getDate()+1);return hoyISO(d)};
 var fechaBonita=function(f){if(f===hoyISO())return 'Hoy';if(f===manana())return 'Mañana';return new Date(f+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})};
-/* En el inicio: lo que toca hoy */
+/* En el inicio: lo que toca hoy. Si ya pasó la hora y no la ha marcado (por ejemplo, pulsó «Luego»), sale como «Pendiente» hasta que la marque */
+var pasada=function(a){if(!a.hora)return false;var d=new Date(),h=a.hora.split(':');return d.getHours()*60+d.getMinutes()>=(+h[0])*60+(+h[1]||0)};
 R.EXTRAS.push(function(){
   var t=tomadas(),hoy=avisos().filter(function(a){return a.tipo==='pastilla'&&t.ids.indexOf(a.id)<0});
   var citas=avisos().filter(function(a){return a.tipo==='cita'&&(a.fecha===hoyISO()||a.fecha===manana())});
   if(!hoy.length&&!citas.length)return '';
-  return '<a class="aviso-inicio" href="#avisos">'+hoy.slice(0,2).map(function(a){return '<span class="aviso-linea"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-avisos" xlink:href="#g-avisos"/></svg></span><span>'+esc(a.hora||'')+' · '+esc(a.t)+'</span></span>'}).join('')+
+  return '<a class="aviso-inicio" href="#avisos">'+hoy.slice(0,2).map(function(a){return '<span class="aviso-linea"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-avisos" xlink:href="#g-avisos"/></svg></span><span>'+(pasada(a)?'<b class="pendiente">Pendiente</b> ':'')+esc(a.hora||'')+' · '+esc(a.t)+(pasada(a)?'<small>Toque aquí cuando se la tome</small>':'')+'</span></span>'}).join('')+
     citas.slice(0,1).map(function(a){return '<span class="aviso-linea"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-cita" xlink:href="#g-cita"/></svg></span><span>'+fechaBonita(a.fecha)+' '+esc(a.hora||'')+' · '+esc(a.t)+'</span></span>'}).join('')+'</a>';
 });
 var ics=function(a){

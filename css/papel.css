@@ -144,3 +144,14 @@ html[data-tema=f]{
 [data-tema=f] details.porque{background:transparent;border:0;padding:0}
 [data-tema=f] .barra-progreso{background:var(--line)}
 [data-tema=f] .barra-progreso span{background:var(--verde)}
+
+/* Ajustes finales */
+/* Llamar: el número de teléfono siempre en una sola línea */
+[data-tema=f] .llamada .numero{white-space:nowrap;font-size:.72em;letter-spacing:-.01em}
+[data-tema=f] .llamada{gap:12px;padding:12px 14px}
+[data-tema=f] .llamada .inicial,[data-tema=f] .llamada img.inicial{width:56px;height:56px}
+[data-tema=f] .wa-mini{min-width:86px;padding:6px 4px}
+[data-tema=f] .wa-mini small{font-size:.56em}
+/* Pastilla pendiente (pasó la hora y no está marcada como tomada) */
+[data-tema=f] .aviso-inicio .pendiente{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:6px;background:#fff;color:var(--terra);font-size:.8em;text-transform:uppercase;letter-spacing:.04em}
+[data-tema=f] .aviso-inicio small{display:block;font-weight:400;font-size:.8em;opacity:.95}

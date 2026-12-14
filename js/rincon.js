@@ -48,6 +48,8 @@ var LETRAS=[{px:22,t:'Normal'},{px:26,t:'Grande'},{px:30,t:'Muy grande'}];
 /* ---------- Configuración guardada ---------- */
 var porDefecto=function(){return {nombre:'',gustos:['llamar','jugar','aprender','engano'],personas:[],fs:26,tema:'b'}};
 var cfg=st.get('cfg',null);
+/* Si se cambia en otra pestaña o ventana, se recoge aquí también */
+window.addEventListener('storage',function(e){if(e.key==='rincon.cfg')cfg=st.get('cfg',cfg)});
 /* 12/12/2026: los botones de siempre cambian (sale Noticias en vez de comprobar un mensaje). Solo si nadie los había tocado. */
 if(cfg&&cfg.gustos&&cfg.gustos.join()==='jugar,llamar,engano,aprender'){cfg.gustos=['jugar','llamar','aprender','noticias'];st.set('cfg',cfg)}
 /* Rediseño (12/2026): quien tenía los botones de siempre sin tocar pasa a Llamar, Jugar, Clases y ¿Es un timo? (Noticias sigue en «Más cosas») */
@@ -214,6 +216,7 @@ P.todo=function(){st.set('borrador',null);guardarBorrador(borrador());location.r
 /* Panel para la familia: primero un aviso, para que el abuelo no se pierda si lo toca sin querer */
 var esAyudante=false;
 P.familia=function(){
+  cfg=st.get('cfg',cfg); /* siempre lo último guardado */
   if(!cfg){location.replace('#bienvenida');return null}
   if(!esAyudante)return {volver:'#inicio',html:
     '<div class="grande-ico" aria-hidden="true">🤝</div>'+
@@ -433,7 +436,7 @@ P.llamar=function(){
   return {volver:'#inicio',html:
     '<h1>¿A quién llama?</h1>'+
     '<div class="llamadas">'+cfg.personas.map(function(p){
-      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span>'+esc(p.n)+'<small>📞 '+esc(bonito(p.t))+'</small></span></a>'+
+      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span>'+esc(p.n)+'<small class="numero">'+esc(bonito(p.t))+'</small></span></a>'+
         (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-whatsapp" xlink:href="#g-whatsapp"/></svg></span><small>WhatsApp</small></a>':'')+'</div>'}).join('')+
     '</div>'+
     '<a class="emergencia" href="tel:112"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};
