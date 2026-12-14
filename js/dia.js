@@ -251,8 +251,7 @@ P.avisos=function(){
   var l=avisos(),t=tomadas();
   var pastillas=l.filter(function(a){return a.tipo==='pastilla'}).sort(function(a,b){return (a.hora||'').localeCompare(b.hora||'')});
   var citas=l.filter(function(a){return a.tipo==='cita'&&a.fecha>=hoyISO()}).sort(function(a,b){return (a.fecha+a.hora).localeCompare(b.fecha+b.hora)});
-  return {volver:'#inicio',html:'<h1>Mis avisos</h1>'+
-    '<h2>💊 Pastillas de hoy</h2>'+(pastillas.length?'<div class="pila">'+pastillas.map(function(a){var ok=t.ids.indexOf(a.id)>=0;
+  return {volver:'#inicio',html:'<h1>Pastillas de hoy</h1>'+(pastillas.length?'<div class="pila">'+pastillas.map(function(a){var ok=t.ids.indexOf(a.id)>=0;
       return '<button type="button" class="btn ancho opcion pastilla'+(ok?' tomada':'')+'" data-tomar="'+a.id+'"><span class="ico" aria-hidden="true">'+(ok?'✅':'💊')+'</span><span><b>'+esc(a.hora||'')+' · '+esc(a.t)+'</b><small>'+(ok?'Tomada. ¡Muy bien!':'Toque aquí cuando se la tome')+'</small></span></button>'}).join('')+'</div>':'<p class="suave">No hay pastillas apuntadas.</p>')+
     '<h2 style="margin-top:22px">🩺 Próximas citas</h2>'+(citas.length?'<ul class="lista-grande">'+citas.map(function(a){return '<li><b>'+fechaBonita(a.fecha)+(a.hora?' a las '+esc(a.hora):'')+'</b><br>'+esc(a.t)+'</li>'}).join('')+'</ul>':'<p class="suave">No hay citas apuntadas.</p>')+
     '<div class="pila"><a class="btn ancho" href="#avisos-editar">✏️ Apuntar o quitar avisos</a></div>',
@@ -262,7 +261,7 @@ P['avisos-editar']=function(){
   var l=avisos();
   return {volver:'#avisos',html:'<h1>Apuntar avisos</h1><p>Pastillas de cada día y citas con el médico.</p>'+
     (l.length?'<ul class="lista-grande">'+l.map(function(a){return '<li class="aviso-fila"><span>'+(a.tipo==='cita'?'🩺 '+fechaBonita(a.fecha)+' ':'💊 ')+esc(a.hora||'')+' · '+esc(a.t)+'</span>'+
-      '<span class="aviso-botones"><a class="btn mini" href="#alarma" data-alarma="'+a.id+'">⏰ Que suene</a><button type="button" class="btn mini" data-quitar="'+a.id+'">✕</button></span></li>'}).join('')+'</ul>'+
+      '<span class="aviso-botones"><a class="btn mini" href="#alarma" data-alarma="'+a.id+'">⏰ Que suene</a><button type="button" class="btn mini" data-quitar="'+a.id+'" aria-label="Quitar '+esc(a.t)+'">✕</button></span></li>'}).join('')+'</ul>'+
       '<p class="suave">«⏰ Que suene» le ayuda a poner la alarma en el reloj del móvil, para que suene aunque El Rincón esté cerrado.</p>':'')+
     '<h2>Apuntar uno nuevo</h2>'+
     '<div class="dos"><button type="button" class="btn" data-tipo="pastilla" aria-pressed="true">💊 Pastilla</button><button type="button" class="btn" data-tipo="cita" aria-pressed="false">🩺 Cita</button></div>'+
