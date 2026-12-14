@@ -1,6 +1,6 @@
 /* El Rincón — «que tenga vida», sin añadir nada que aprender:
    1. El cielo del inicio cambia con la hora (sol, luna) y con nubes si está nublado. Sin nada que caiga ni parpadee.
-   2. Una frase distinta cada día bajo la fecha (fiestas, su santo, el tiempo, su racha).
+   2. Una frase distinta cada día bajo la fecha (fiestas, su santo, el tiempo).
    3. Celebraciones: confeti y un sonido suave al terminar una partida o una clase.
    4. La sorpresa del día en el inicio: una adivinanza o un chiste (1 ⭐ la primera vez al día).
    Se carga después de las demás piezas y solo añade cosas por encima. */
@@ -41,8 +41,6 @@ var fraseDelDia=function(){
   if(san&&san.n.some(function(x){return nombres.indexOf(x)>=0}))return '🎉 ¡Hoy es '+san.t+'! Muchas felicidades por su santo.';
   if(madre)return '💐 Hoy es el Día de la Madre.';
   if((D.fiestas||{})[dm])return D.fiestas[dm];
-  var r=R.racha();
-  if(r>=2&&(r<=3||r%5===0))opciones.push('Hoy es su '+(r===2?'segundo':r===3?'tercer':r+'.º')+' día seguido por aquí. Qué alegría verle.');
   var t=tiempoGuardado(),l=c.lugar;
   if(t&&l){var d=t.dias&&t.dias[0],cl=clima(),T=t.ahora.t,donde=T+'° en '+(l.n==='su zona'?'su zona':l.n)+'. ';
     opciones.push(cl==='nieve'?'❄️ '+donde+'Está nevando: mejor quedarse calentito.':

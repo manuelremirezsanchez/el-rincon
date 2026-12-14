@@ -27,12 +27,7 @@ var JUEGOS=[
 ];
 R.planta=planta;R.JUEGOS=JUEGOS;
 
-/* En el inicio: una línea pequeña con la planta y las estrellas */
-R.EXTRAS.push(function(){
-  var n=estrellas(),p=planta(n),r=R.racha();
-  if(!n)return '';
-  return '<a class="tira" href="#planta" aria-label="Su planta: '+n+' estrellas"><span class="tira-planta" aria-hidden="true">'+p.e+'</span><span>⭐ '+n+'</span></a>';
-});
+/* (13/12/2026: Manuel pidió quitar del inicio la tira de la planta y las estrellas; se siguen viendo en Jugar) */
 
 /* ---------- Menú de juegos ---------- */
 P.jugar=function(){
