@@ -1,75 +1,75 @@
 {
- "fecha": "2026-12-14",
- "fechaTexto": "Noticias del lunes 14 de diciembre",
+ "fecha": "2026-12-15",
+ "fechaTexto": "Noticias del martes 15 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "El último día en tu puesto de trabajo",
-   "x": "Todos saben que se va a cumplir una regla inmutable de la democracia española: igual que llegaron con el nombramiento de un presidente, saldrán con él.",
-   "link": "https://www.20minutos.es/nacional/ultimo-dia-tu-puesto-trabajo_7072922_3.html",
+   "t": "Fernández-Ordóñez: \"Me van a examinar con lupa por ser mujer, pero no me dejaré presionar\"",
+   "x": "Catedrática de Lengua, casada con un cirujano, madre de dos hijas, amante de los dialectos, de las plantas y de la novela. Así es la responsable de la alta institución.",
+   "link": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-directora-rae-no-me-dejare-presionar-por-ser-primera-mujer-pero-se-que-me-examinaran-con-lupa_7073088_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta",
-   "x": "El salario medio de las personas de entre 25 y 34 años ha crecido un 18,2% en tres años, mientras que los pisos se han encarecido en ese tiempo un 27%",
-   "link": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
+   "t": "Así es el 'protocolo Canonges' que despedirá a Pasqual Maragall: un operativo de tres días que contará con capilla ardiente",
+   "x": "Es la primera vez que se despide a un presidente catalán elegido en la etapa democrática posterior a la dictadura.",
+   "link": "https://www.20minutos.es/cataluna/asi-es-protocolo-canonges-que-despedira-pasqual-maragall-barcelona-un-operativo-tres-dias-que-contara-con-capilla-ardiente_7073205_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La vivienda resiste el encarecimiento de las hipotecas, aunque las compraventas empiezan a moderarse",
-   "x": "Aunque el encarecimiento de las hipotecas y la incertidumbre internacional empiezan a introducir cautela entre los compradores, los precios de la vivienda mantienen su subida y las compraventas apenas muestran, por…",
-   "link": "https://www.20minutos.es/lainformacion/opinion/vivienda-resiste-encarecimiento-las-hipotecas-aunque-las-compraventas-empiezan-moderarse_7072327_3.html",
+   "t": "Cuando Maragall vivió tres días en un piso de Cornellà: \"Dormía en el estudio, debajo del escritorio, que se le salían los pies...\"",
+   "x": "El político odiaba los formalismos, y se iba a vivir a casas de barrios obreros para conocer las condiciones de la gente de a pie: es el caso de Juan y Angelines.",
+   "link": "https://www.20minutos.es/cataluna/cuando-maragall-vivio-tres-dias-un-piso-cornella-dormia-estudio-debajo-escritorio-que-se-le-salian-los-pies_7073116_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La huelga de profesores en Madrid se encalla tras dos meses sin diálogo y deja en el aire las notas de Navidad",
-   "x": "La comunidad educativa pide con urgencia abrir la negociación ante el cúmulo de horas de clases perdidas y las consecuencias para el desarrollo del año escolar.",
-   "link": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-encalla-tras-dos-meses-sin-dialogo-con-las-notas-navidad-aire-riesgo-perder-curso_7072139_0.html",
+   "t": "Estamos durmiendo y, de repente, llega un fuerte dolor: ¿por qué tenemos calambres en los gemelos?",
+   "x": "La experta Ana Tentor Viñas explica el origen de este intenso dolor.",
+   "link": "https://www.20minutos.es/salud/estamos-durmiendo-repente-llega-un-fuerte-dolor-por-que-tenemos-calambres-los-gemelos-noche_7073194_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La paradoja del motor español: las ventas rozan niveles precovid y los ERTE crecen por el desplome de la producción",
-   "x": "Las matriculaciones han aumentado gracias a la gran cantidad de marcas chinas que han aterrizado en España, copando una cuota de casi el 17%.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/paradoja-motor-espanol-ventas-previas-covid-erte-hundimiento-produccion_7072278_0.html",
+   "t": "Así fueron las últimas horas de José Manuel Saborido, cuñado de Joaquín Sánchez: \"Estaba en una situación complicada\"",
+   "x": "Marta López ha relatado en 'La tarde se mueve' cómo transcurrió el último fin de semana del hermano de Susana Saborido, hallado sin vida este domingo.",
+   "link": "https://www.20minutos.es/gente/asi-fueron-las-ultimas-horas-jose-manuel-saborido-cunado-joaquin-sanchez-estaba-una-situacion-complicada_7073426_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los matemáticos se replantean su profesión ante la IA: \"Creíamos que no nos iba a ganar, estamos perdidos\"",
-   "x": "Tres catedráticos analizan en conversación con 20minutos cómo la inteligencia artificial está transformando su oficio, qué habilidades deberán desarrollar y qué riesgos trae delegar el razonamiento en las máquinas.",
-   "link": "https://www.20minutos.es/ciencia/los-matematicos-se-replantean-su-profesion-ante-ia-creiamos-que-no-nos-iba-ganar-mayoria-nosotros-estamos-perdidos_7070977_0.html",
+   "t": "50 horas de pie por un tercio de coche",
+   "x": "Tres mujeres pactaron un empate en A Coruña mientras miles de espectadores seguían pendientes de quién retiraría primero la mano.",
+   "link": "https://www.20minutos.es/nacional/50-horas-pie-por-un-tercio-coche_7073348_3.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Caída de WhatsApp, Instagram y Facebook: no funcionan en España",
-   "x": "La compañía de Mark Zuckerberg no ha ofrecido una explicación sobre el origen de la caída de sus aplicaciones.",
-   "link": "https://www.20minutos.es/tecnologia/aplicaciones/caida-whatsapp-instagram-facebook-las-aplicaciones-meta-no-funcionan-espana_7072934_0.html",
+   "t": "Nagore gana la competición por un coche en A Coruña al firmar un pacto con las otras dos finalistas tras más de 53 horas sin dormir",
+   "x": "El concurso llamado 'La última mano gana' se ha celebrado en el centro comercial Coruña The Style Outlets.",
+   "link": "https://www.20minutos.es/galicia/coruna/nagore-gana-competicion-por-un-coche-coruna-firmar-un-pacto-con-las-otras-dos-finalistas-tras-mas-53-horas-sin-dormir_7073291_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La fractura cerebral de diciembre: por qué llegamos agotados al final del año",
-   "x": "Con cinco pequeños hábitos puedes lograr una pequeña relajación mental en estos días de intensa actividad de todo tipo.",
-   "link": "https://www.20minutos.es/salud/psicologia/fractura-cerebral-diciembre-por-que-llegamos-agotados-diciembre_7072137_0.html",
+   "t": "Las ciudades donde puedes comprar un piso si te toca el gordo de la Lotería de Navidad... y donde no te llega el premio",
+   "x": "El primer premio reparte 400.000 euros por décimo. Sin embargo, Hacienda se queda con el 20 %, lo que significa que el monto equivaldría a unos 328.000 euros limpios.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/las-ciudades-donde-puedes-comprar-un-piso-si-te-toca-gordo-loteria-navidad-donde-no-te-llega-premio_7072394_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Las mejores películas de 2026: el ranking del mejor cine del año",
-   "x": "Los mejores títulos estrenados este año en España según los críticos de CINEMANÍA.",
-   "link": "https://www.20minutos.es/cinemania/noticias/mejores-peliculas-2026-ranking-definitivo-mejor-cine_7072164_0.html",
+   "t": "Loquillo y Ruslana, las estrellas de la Navidad de Aena al ritmo de ‘Salud y rock ‘n’ roll’",
+   "x": "Dos estrellas del rock de generaciones muy distintas, pero con la música como lenguaje común, protagonizan una historia que gira en torno a la emoción de volver a casa y reencontrarse con las personas y los lugares que…",
+   "link": "https://www.20minutos.es/branded-content/loquillo-ruslana-estrellas-navidad-aena_7073022_4.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La curiosa celebración de Kylian Mbappé tras su gol a Osasuna: ¿dedicatoria a ElXokas?",
-   "x": "El delantero francés del Real Madrid realizó un gesto que muchos han interpretado como escribir en un teclado, lo que podría ser una referencia al controvertido streamer.",
-   "link": "https://www.20minutos.es/deportes/futbol/curiosa-celebracion-kylian-mbappe-tras-su-gol-osasuna-dedicatoria-elxokas_7072917_0.html",
+   "t": "El Atlético de Madrid no encuentra el camino: ¿estamos ante el final de la 'era Simeone'?",
+   "x": "El equipo colchonero está inmerso en una racha negativa de resultados y los dirigentes del club ya dirigen sus miradas al, hasta ahora, intocable técnico argentino.",
+   "link": "https://www.20minutos.es/deportes/futbol/atletico-madrid-no-encuentra-camino-estamos-ante-final-era-simeone_7073362_0.html",
    "fuente": "20minutos"
   },
   {
@@ -91,13 +91,6 @@
    "t": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
    "x": "Los de José Mourinho borraron a los rojillos (5-0), sobre todo en una segunda parte de muchísima efectividad de cara a puerta, para volver a sumar tres puntos en el campeonato doméstico.",
    "link": "https://www.20minutos.es/deportes/futbol/real-madrid-osasuna-laliga-directo-goles-marcador-ultima-hora-jornada-16_7072869_6.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "deportes",
-   "t": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
-   "x": "El conjunto rojiblanco empató por 2-2 ante el conjunto che este domingo en el Metropolitano.",
-   "link": "https://www.20minutos.es/deportes/futbol/atletico-madrid-valencia-laliga-directo-ultima-hora-goles-resultado-jornada-16_7072626_6.html",
    "fuente": "20minutos"
   },
   {
@@ -136,45 +129,52 @@
    "fuente": "20minutos"
   },
   {
+   "sec": "deportes",
+   "t": "Paddy Pimblett, sobre el KO de Diego Lopes ante Oliveira: \"Es prácticamente el mismo golpe que le conectó Topuria\"",
+   "x": "El Matador noqueó a Oliveira de un modo muy similar en junio de 2025 cuando se proclamó campeón del peso ligero de la UFC.",
+   "link": "https://www.20minutos.es/deportes/paddy-pimblett-sobre-ko-diego-lopes-ante-oliveira-es-practicamente-mismo-golpe-que-le-conecto-topuria_7073136_0.html",
+   "fuente": "20minutos"
+  },
+  {
    "sec": "cultura",
-   "t": "La música de Navidad con la que Pau Casals pidió paz y libertad desde el exilio",
-   "x": "Los homenajes al violonchelista y compositor en el 150º aniversario de su nacimiento, el 29 de diciembre, culminan con ‘El cant dels ocells’ y ‘El pessebre’ en el Palau de la Música Catalana y El Vendrell",
-   "link": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html",
+   "t": "Gabi Martínez, escritor: “Gritar es euforia, placer, liberación”",
+   "x": "El gran autor de viajes y naturaleza aborda en su nuevo libro la revuelta social a partir de algo tan primario como elevar la voz",
+   "link": "https://elpais.com/cultura/2026-12-15/gabi-martinez-escritor-gritar-es-euforia-placer-liberacion.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Tus libros, videojuegos o discos digitales no te pertenecen: la trampa mundial de comprar cultura ‘online’",
-   "x": "El lanzamiento de ‘GTA VI’ sin el formato físico pone en evidencia cómo las compañías han ido privando a los usuarios de derechos sobre sus obras favoritas sustituyendo la propiedad por una licencia de uso",
-   "link": "https://elpais.com/cultura/2026-12-13/tus-libros-videojuegos-o-discos-digitales-no-te-pertenecen-la-trampa-mundial-de-comprar-cultura-online.html",
+   "t": "Los momentos clave del discurso de ingreso de Álex Grijelmo en la Real Academia: “No hay buen estilo sin sorpresa”",
+   "x": "La intervención del flamante académico versó sobre los libros de estilo periodísticos y la vigencia del saber clásico, de Aristóteles o Cicerón, a la hora de escribir en los periódicos contemporáneos",
+   "link": "https://elpais.com/cultura/2026-12-14/los-momentos-clave-del-discurso-de-ingreso-de-alex-grijelmo-en-la-real-academia-no-hay-buen-estilo-sin-sorpresa.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "¿Montsegur? ¿Krak des Chévaliers? ¿Schloss Adler? Vote por su castillo favorito",
-   "x": "Un libro indispensable del historiador Dan Jones repasa la historia de las más célebres fortalezas del mundo e invita a escoger las que más nos gustan",
-   "link": "https://elpais.com/cultura/2026-12-12/montsegur-krak-des-chevaliers-schloss-adler-vote-por-su-castillo-favorito.html",
+   "t": "‘Dunesday’, la unión de ‘Dune’ y ‘Vengadores’: Doomsday’ que ha vendido 100 millones de dólares en entradas por adelantado y busca ser el nuevo ‘Barbenheimer’",
+   "x": "En 2019, la última entrega de Vengadores se convirtió en la película más taquillera de la historia, con 2.800 millones de dólares, por lo que la llegada de ambas películas a las salas de cara a Navidad se prevé…",
+   "link": "https://elpais.com/us/entretenimiento/2026-12-14/dunesday-la-union-de-dune-y-vengadores-doomsday-que-ha-vendido-100-millones-de-dolares-en-entradas-por-adelantado-y-busca-ser-el-nuevo-barbenheimer.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "RAE, ni antigua ni barbuda",
-   "x": "La imagen vetusta que a veces se tiene de la Real Academia Española contrasta con el rigor y la modernidad de sus trabajos sobre la lengua",
-   "link": "https://elpais.com/cultura/2026-12-11/rae-ni-antigua-ni-barbuda.html",
+   "t": "Una nueva aventura de Astérix y Obélix en su aldea gala llegará a las librerías en octubre de 2027",
+   "x": "El escritor Fabrice Caro y el ilustrador Didier Conrad firman el álbum número 42 en el que aparecerá un misterioso personaje con capa",
+   "link": "https://elpais.com/cultura/2026-12-14/una-nueva-aventura-de-asterix-y-obelix-en-su-aldea-gala-llegara-a-las-librerias-en-octubre-de-2027.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Álex Grijelmo, ante su ingreso en la RAE: “El lenguaje es un termómetro de la sociedad: nos dice si está más o menos enferma”",
-   "x": "El periodista y escritor pronunciará su discurso esta tarde en la Real Academia Española, donde pasará a ocupar el sillón o",
-   "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
+   "t": "Rosalía alegrará la Navidad de sus aficionados con una película sobre el cierre de la gira ‘Lux’",
+   "x": "El estreno, que llegará a España con Amazon Music el 25 de diciembre, recoge el espectáculo en Miami, con el que la catalana concluyó un año vertiginoso que sumó 57 conciertos y cosechó cinco Latin Grammy",
+   "link": "https://elpais.com/cultura/musica/2026-12-14/rosalia-alegrara-la-navidad-de-sus-aficionados-con-una-pelicula-sobre-el-cierre-de-la-gira-lux.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Las cartas de amor de Chopin a otros hombres desmienten al mujeriego de su nuevo ‘biopic’",
-   "x": "El investigador Moritz Weber impugna dos siglos de manipulaciones sobre la vida sentimental del compositor polaco y documenta la huella de sus amores masculinos en algunas de sus obras",
-   "link": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
+   "t": "Mark Elder ilumina en Valencia el ‘Lohengrin’ que Damiano Michieletto deja a ciegas",
+   "x": "La Orquestra de la Comunitat Valenciana y el Cor de la Generalitat destacan en una producción donde el símbolo devora al drama y solo sobresale la Elsa de Jennifer Davis",
+   "link": "https://elpais.com/cultura/musica/2026-12-14/mark-elder-ilumina-en-valencia-el-lohengrin-que-damiano-michieletto-deja-a-ciegas.html",
    "fuente": "El País Cultura"
   }
  ]
