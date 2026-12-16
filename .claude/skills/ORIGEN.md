@@ -13,3 +13,8 @@ Importante: las reglas de CLAUDE.md (sencillez para mayores, nada que se mueva, 
 ## Añadidas el 14/12/2026 (las pidió Manuel)
 - **impeccable**: github.com/pbakaus/impeccable, commit 5b481ccf91eb73792ba2ed14db8706139c2d8def, licencia Apache 2.0 (LICENSE.txt). Copiados solo SKILL.md y reference/ de plugin/skills/impeccable. **No se copian** scripts/ (lanzador de un programa compilado), agents/ ni hooks (se ejecutarían solos al abrir cada sesión). La skill sabe trabajar sin ellos («Launcher unavailable»).
 - **accessibility-general**: github.com/mgifford/accessibility-skills, commit 52a0f4d29db9aed87766e7e4daa0ecdf9cce2310, carpeta skills/ACCESSIBILITY-general (SKILL.md y SYNC.md), licencia AGPL-3.0 (LICENSE.txt). Las skills de temas a las que remite (contraste, lenguaje sencillo…) no están copiadas.
+
+## Spec Kit (16/12/2026, lo pidió Manuel)
+- **speckit-*** (9 skills) y la carpeta `.specify/`: github.com/github/spec-kit, specify-cli 1.5.2.dev0, instalado con `specify init --here --force --integration claude --script ps`.
+- Usa guiones de PowerShell (`.specify/scripts/powershell/`), pensados para Windows. En la nube de Claude (Linux) no hay PowerShell, así que esos guiones no se pueden ejecutar allí.
+- Licencia MIT (proyecto de GitHub).
