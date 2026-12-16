@@ -1,26 +1,8 @@
 {
  "fecha": "2026-12-16",
  "radios": {
-  "rne": [
-   "https://d121.rndfnk.com/star/crtve/rne1/and/mp3/128/stream.mp3?cid=01GEP25GKPEYMHB1N41HBDTHHA&sid=3NVwJGQRSnZSk8zaQ7VlleyXZ3M&token=OdGXzsjTsbK88cP-HDPuo5bQvDSASIAxKqbr6l36HH0&tvf=eIp7VdOH8RhkMTIxLnJuZGZuay5jb20",
-   "https://dispatcher.rndfnk.com/crtve/rne1/cnr/mp3/high",
-   "https://d121.rndfnk.com/star/crtve/rne1/ara/mp3/128/stream.mp3?cid=01GENZWHP8NT4XFGV9EAFXK644&sid=3NVYckVCGXuV5gtG3G7m1UPEc06&token=EDvYU1IB7meq0oh-Enp5im8dbXDxT0hZB4N08hrBmdo&tvf=1JQ4njJ98RhkMTIxLnJuZGZuay5jb20"
-  ],
-  "ser": [
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3",
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_MAS_GRANADA.mp3",
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_VALLADOLID.mp3"
-  ],
   "cope": [
-   "https://wecast12-o-cloud.flumotion.com/copesedes/albacete.mp3",
-   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036",
-   "https://wecast-bl01.flumotion.com/copesedes/tenerife-mas.mp3"
-  ],
-  "ondacero": [
-   "https://sonando-us.digitalproserver.com/litera.aac"
-  ],
-  "dial": [
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3"
+   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036"
   ],
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
@@ -32,8 +14,7 @@
   ],
   "marca": [
    "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
-   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
-   "https://marca-sansebastian.streaming-pro.com:6101/live"
+   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb"
   ]
  }
 }
