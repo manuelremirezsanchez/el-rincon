@@ -1,7 +1,9 @@
 /* El Rincón — versión 2.
    Ideas: muy pocos elementos, botones enormes, letra muy legible, mucho contraste.
    Cada sección tiene su color y su dibujo, que se repiten siempre igual para reconocerla sin leer.
-   Hay 5 estilos (html[data-tema=a…e]); la B es la de siempre. */
+   El diseño de todas las pantallas está en css/papel.css (estilo único «papel y tinta»);
+   aquí queda la base común: tamaños, distribución y piezas de cada pantalla.
+   Los 5 estilos antiguos (a…e) se borraron el 16/12/2026 (siguen en _copia_seguridad_v2/). */
 :root{
   --fs:24px;
   --bg:#ffffff;--ink:#151515;--mute:#4a4f55;--card:#f2f3f5;--line:#c9ced4;
@@ -51,99 +53,6 @@ svg.dib{display:block;flex:none;max-width:100%}
 .opcion b{display:block}
 .opcion small{display:block;font-weight:400;font-size:.72em;color:var(--mute);margin-top:2px}
 .cab p{color:var(--mute);font-size:.8em;margin:4px 0 0}
-
-/* ---------- A · Cálido ---------- */
-html[data-tema=a]{--bg:#fbf3e6;--ink:#2b2118;--mute:#7a6650;--card:#f3e7d4;--line:#e3d3bb;--pri:#c4643a}
-[data-tema=a] .cab{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-[data-tema=a] .cab>div{flex:1}
-[data-tema=a] .tj{background:#fff;border-radius:26px;padding:12px 18px 12px 12px;box-shadow:0 3px 0 #e8d9c2,0 8px 18px #b08a5a22}
-[data-tema=a] .tj .img{width:4.2em;height:4.2em;border-radius:22px}
-[data-tema=a] .tj .img svg{width:3.4em;height:3.4em}
-[data-tema=a] .mas{--mas:#c4643a}
-@media (min-width:640px){[data-tema=a] .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-/* ---------- B · Ilustrado (el de siempre) ---------- */
-html[data-tema=b]{--bg:#ffffff;--ink:#1d3b4f;--mute:#4f6475;--card:#f1f4f6;--line:#d5dee5;--pri:#2a6bc0}
-[data-tema=b] .top{background:#bfe3f5;border-bottom:0}
-[data-tema=b] .escuchar{background:#fff;border-color:#fff;box-shadow:0 2px 8px #0002}
-[data-tema=b] .volver{background:#fff;border-color:#fff}
-[data-tema=b] .cab{position:relative;margin:-18px calc(50% - 50vw) 18px;padding:4px calc(50vw - 50% + max(4vw,14px)) 0;background:linear-gradient(#bfe3f5,#e9f6fc)}
-[data-tema=b] .paisaje{position:relative;height:84px;margin:6px calc(-1*(50vw - 50% + max(4vw,14px))) 0}
-[data-tema=b] .paisaje .colina{position:absolute;left:0;bottom:0;width:100%;height:46px}
-[data-tema=b] .paisaje .casas{position:absolute;left:max(4vw,14px);bottom:8px}
-[data-tema=b] .paisaje .flor{position:absolute;right:18%;bottom:14px}
-[data-tema=b] body{background:#fff}
-[data-tema=b] .cab p{color:#2d4d63}
-[data-tema=b] .grandes{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (max-width:290px){[data-tema=b] .grandes{grid-template-columns:minmax(0,1fr)}}
-@media (min-width:900px){[data-tema=b] .tj .img{height:6.5em}[data-tema=b] .tj .img svg{width:5em;height:5em}}
-[data-tema=b] .tj{flex-direction:column;align-items:stretch;gap:0;border-radius:24px;overflow:hidden;background:var(--c);color:#fff;box-shadow:0 6px 16px #0002}
-[data-tema=b] .tj .img{height:5.4em}
-[data-tema=b] .tj .img svg{width:4.2em;height:4.2em}
-[data-tema=b] .tj b{padding:.5em .5em .6em;text-align:center;font-size:min(1.05em,6.4vw)}
-[data-tema=b] .mas{--mas:#6b4fb3}
-
-/* ---------- C · Revista ---------- */
-html[data-tema=c]{--bg:#f5efe3;--ink:#1c2a39;--mute:#6b5a45;--card:#ece2cf;--line:#d8c9ae;--pri:#1c2a39;--titulo:"Fraunces",Georgia,serif}
-[data-tema=c] .top{border-bottom:3px double var(--ink)}
-[data-tema=c] .logo{font:900 .8em Fraunces,Georgia,serif;letter-spacing:.18em;border-bottom:3px double var(--ink);padding-bottom:6px}
-[data-tema=c] .cab .fecha{text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:#8a6f4d;font-size:.68em;margin:14px 0 4px}
-[data-tema=c] .cab h1{font-size:1.85em;line-height:1.02}
-[data-tema=c] .cab h1 i{color:#e4572e;font-weight:700;overflow-wrap:anywhere}
-[data-tema=c] .cab h1,[data-tema=d] .cab h1,[data-tema=b] .cab h1{overflow-wrap:break-word}
-[data-tema=c] .pastillas span{display:inline-block;background:#fff;border-radius:999px;padding:6px 14px;box-shadow:0 1px 0 #e3d6bf;color:var(--ink);font-size:.95em}
-[data-tema=c] .grandes{gap:0;margin-top:10px}
-[data-tema=c] .tj{padding:14px 0;border-top:1.5px solid var(--line)}
-[data-tema=c] .tj .num{font:900 1.25em Fraunces,Georgia,serif;color:#c9b38c;width:1.8em;flex:none}
-[data-tema=c] .tj .txt{flex:1}
-[data-tema=c] .tj b{font-size:1.25em;line-height:1.02}
-[data-tema=c] .tj .img{width:3.2em;height:3.2em;border-radius:50%}
-[data-tema=c] .tj .img svg{width:2.4em;height:2.4em}
-[data-tema=c] .mas{--mas:#1c2a39;font-family:Fraunces,Georgia,serif}
-[data-tema=c] .pri,[data-tema=c] .btn,[data-tema=c] button{border-radius:999px}
-
-/* ---------- D · Postales ---------- */
-html[data-tema=d]{--bg:#f4f0e6;--ink:#1f2f4a;--mute:#5a6b85;--card:#fffdf8;--line:#c9d3e3;--pri:#2f5d9e}
-[data-tema=d] body{background-color:#f4f0e6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%232f5d9e' stroke-opacity='.16' stroke-width='2'%3E%3Crect x='1' y='1' width='62' height='62'/%3E%3Cpath d='M32 6c8 10 8 18 0 26-8-8-8-16 0-26zM32 58c8-10 8-18 0-26-8 8-8 16 0 26zM6 32c10-8 18-8 26 0-8 8-16 8-26 0zM58 32c-10-8-18-8-26 0 8 8 16 8 26 0z'/%3E%3Ccircle cx='32' cy='32' r='4'/%3E%3C/g%3E%3C/svg%3E")}
-[data-tema=d] .top{background:#f4f0e6ee;border-bottom:3px solid var(--pri)}
-[data-tema=d] .escuchar,[data-tema=d] .volver{background:#fff;border-color:var(--pri);color:var(--pri);border-radius:14px}
-[data-tema=d] .cab{background:#fff;border:3px solid var(--pri);border-radius:6px;outline:3px solid #fff;outline-offset:-9px;padding:16px 18px;margin-bottom:18px;text-align:center}
-[data-tema=d] .grandes{gap:16px;padding:0 4px}
-[data-tema=d] .tj{position:relative;background:#fffdf8;border-radius:10px;padding:12px 44px 12px 12px;box-shadow:0 6px 14px #1f2f4a26}
-[data-tema=d] .tj:nth-child(odd){transform:rotate(-1deg)}
-[data-tema=d] .tj:nth-child(even){transform:rotate(.8deg)}
-[data-tema=d] .tj .img{width:4.6em;height:3.8em;border-radius:6px}
-[data-tema=d] .tj .img svg{width:3.3em;height:3.3em}
-[data-tema=d] .tj small{font-style:italic}
-[data-tema=d] .sello{position:absolute;right:10px;top:10px;width:28px;height:34px;border:2px dashed #c98a12;border-radius:3px;display:grid;place-items:center;font-size:16px;color:#c98a12;transform:rotate(6deg)}
-[data-tema=d] .mas{--mas:#2f5d9e}
-[data-tema=d] main>*:not(.inicio){background:transparent}
-
-/* ---------- E · Conversación ---------- */
-html[data-tema=e]{--bg:#efe7dc;--ink:#16332a;--mute:#4d5f58;--card:#f7f3ec;--line:#d6cbbb;--pri:#1f6f5c}
-[data-tema=e] body{background-color:#efe7dc;background-image:radial-gradient(#d9cdbb 1.2px,transparent 1.2px);background-size:22px 22px}
-[data-tema=e] .top{background:#1f6f5c;border-bottom:0}
-[data-tema=e] .escuchar,[data-tema=e] .volver{background:#fff;border-color:#fff;color:#1f6f5c}
-[data-tema=e] .cab{display:flex;align-items:center;gap:12px;margin:-18px calc(50% - 50vw) 16px;padding:4px calc(50vw - 50% + max(4vw,14px)) 14px;background:#1f6f5c;color:#fff}
-[data-tema=e] .cab b{font:900 1em Nunito,sans-serif;display:block}
-[data-tema=e] .cab small{font-size:.65em;opacity:.9}
-[data-tema=e] .rosa svg{width:2.4em;height:2.4em}
-[data-tema=e] .globo{background:#fff;border-radius:4px 20px 20px 20px;padding:12px 16px;max-width:90%;box-shadow:0 1px 1px #0002;margin-bottom:10px;width:max-content}
-[data-tema=e] .grandes{gap:12px;margin-top:8px;justify-items:end}
-[data-tema=e] .tj{width:94%;background:#d6f5cf;border-radius:20px 4px 20px 20px;padding:10px 14px;box-shadow:0 2px 0 #b5dcab}
-[data-tema=e] .tj .img{width:2.4em;height:2.4em;border-radius:14px;background:#fff}
-[data-tema=e] .tj .img svg{width:2em;height:2em}
-[data-tema=e] .tj b{font-size:1em}
-[data-tema=e] .mas{--mas:#1f6f5c;border-radius:999px}
-
-/* ---------- Elegir estilo ---------- */
-.estilos{display:grid;gap:14px;margin-top:18px}
-@media (min-width:640px){.estilos{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.estilo{justify-content:flex-start;text-align:left;border-color:var(--line);background:var(--card);padding:10px;gap:16px}
-.estilo img{width:96px;height:auto;border-radius:12px;box-shadow:0 2px 8px #0003;flex:none}
-.estilo b{display:block;font-family:var(--titulo);font-size:1.1em}
-.estilo small{display:block;font-weight:400;font-size:.75em;color:var(--mute);margin-top:4px}
-.estilo[aria-pressed=true]{border-color:var(--ink);background:#fff;box-shadow:0 0 0 3px var(--pri)}
 
 /* Primera configuración */
 .paso{font-size:.75em;color:var(--mute);font-weight:700;margin:0 0 6px}
@@ -237,8 +146,6 @@ textarea{display:block;width:100%;min-height:170px;margin-top:14px;font-family:i
 /* ---------- Juegos ---------- */
 .tira{display:inline-flex;align-items:center;gap:8px;margin:0 8px 12px 0;padding:8px 14px;border-radius:999px;background:#fff6d1;border:2px solid #f0d36b;color:#5a4500;font-weight:700;font-size:.78em;text-decoration:none;width:fit-content;max-width:100%}
 .tira-planta{font-size:1.5em;line-height:1}
-[data-tema=b] .tira{margin-top:4px}
-[data-tema=e] .tira{margin-left:auto}
 a.marcador{text-decoration:none}
 .refran-dia{display:block;width:100%;text-align:left;font-weight:400;min-height:0;margin:8px 0 6px}
 .refran-dia h2{margin:4px 0 6px;font-size:1.2em}
@@ -497,18 +404,12 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* Dibujos que no tapan el texto */
 .btn .ico{flex:none}
 .movil .ico{font-size:1.6em;width:1.3em;text-align:center}
-/* Inicio: con letra grande, el paisaje de arriba más bajito para que quepan los botones */
-[data-tema=b] .paisaje{height:clamp(44px,calc(150px - 3.4*var(--fs)),84px)}
-[data-tema=b] .paisaje .casas{width:auto;height:min(72px,80%)}
 /* Lupa: mensaje dentro del cuadro negro */
 .lupa-espera{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;color:#fff}
 .lupa-espera span{font-size:2.4em}
 .lupa-espera .btn{background:#fff;color:#111}
 /* Resultado del engaño: el círculo, algo menor para que se lea el consejo sin bajar */
 .semaforo .luz{font-size:2.4em}
-/* Inicio: que los 4 botones quepan en la pantalla aunque la letra sea muy grande */
-[data-tema=b] .tj .img{height:min(5.4em,max(15vh,84px))}
-[data-tema=b] .tj .img svg{width:min(4.2em,max(11.5vh,64px));height:min(4.2em,max(11.5vh,64px))}
 /* Sin partir palabras con guiones en los botones grandes («men-saje» confunde) */
 .tj b,.tj small{-webkit-hyphens:manual;hyphens:manual}
 /* Paso del nombre: se ve cómo le saludará la app */
@@ -521,9 +422,6 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 .ia-opinion.dudoso{background:#fff4cc;border-left-color:#e0a800}
 .ia-puntos::after{content:'';animation:puntos 1.2s steps(4) infinite}
 @keyframes puntos{0%{content:''}25%{content:'.'}50%{content:'..'}75%{content:'...'}}
-/* Más cosas: dibujos algo menores para que se vean más secciones sin bajar */
-[data-tema=b] .mas-cosas .tj .img{height:min(4.2em,max(12vh,72px))}
-[data-tema=b] .mas-cosas .tj .img svg{width:min(3.4em,max(9vh,56px));height:min(3.4em,max(9vh,56px))}
 
 /* ======== Vida (js/alegria.js) ======== */
 /* Botones que se hunden un poco al tocarlos, como uno de verdad */
@@ -531,18 +429,7 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 /* La frase del día */
 .frase-dia{margin:24px 4px 0!important;padding:0;background:none;border:0;font-weight:600;font-style:italic;line-height:1.4;color:#4b5563!important;text-align:left}
 /* Cielo del estilo Ilustrado según la hora */
-[data-tema=b] .cab{overflow:hidden;transition:background .6s}
-[data-tema=b] .cab>h1,[data-tema=b] .cab>p{position:relative;z-index:2}
-[data-tema=b] .cab[data-momento=tarde]{background:linear-gradient(#ffe2b8,#fff4e2)}
-[data-tema=b] .cab[data-momento=atardecer]{background:linear-gradient(#f9b88f,#fde3c8)}
-[data-tema=b] .cab[data-momento=noche]{background:linear-gradient(#17284a,#2f4a7a)}
-[data-tema=b] .cab[data-momento=noche] h1,[data-tema=b] .cab[data-momento=noche] p,[data-tema=b] .cab[data-momento=noche] .frase-dia{color:#fff!important}
-[data-tema=b] .cab[data-momento=noche] .colina path{fill:#3f6b4a}
-[data-tema=b] .cab[data-momento=noche] .ventana{fill:#ffd25a}
-[data-tema=b] .cab[data-clima=lluvia]:not([data-momento=noche]),[data-tema=b] .cab[data-clima=nubes]:not([data-momento=noche]){background:linear-gradient(#cdd8e1,#eef2f5)}
-[data-tema=b] .cab[data-clima=nieve]:not([data-momento=noche]){background:linear-gradient(#dfe8f0,#f7fafc)}
 .v-cielo{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
-[data-tema=b] .paisaje{z-index:1}
 .v-sol{position:absolute;right:9%;bottom:30px;width:44px;height:44px;border-radius:50%;background:radial-gradient(#ffe066,#ffb703);box-shadow:0 0 0 8px #ffd16633,0 0 26px #ffb70399;}
 .cab[data-momento=tarde] .v-sol,.cab[data-momento=atardecer] .v-sol{background:radial-gradient(#ffcf70,#ff8a3d);bottom:22px}
 .v-luna{position:absolute;right:12%;bottom:120px;width:36px;height:36px;border-radius:50%;box-shadow:-9px 4px 0 0 #fff4c2;transform:rotate(-20deg)}
@@ -574,13 +461,7 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 .alarma-ico{font-size:3em}
 
 /* ======== Foto de fondo en el inicio (datos/fotos.js) ======== */
-[data-tema=b] .cab.con-foto{background-size:cover!important;background-position:center 55%!important;background-color:#5b6b78}
-[data-tema=b] .cab.con-foto h1,[data-tema=b] .cab.con-foto>p{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.7),0 0 2px rgba(0,0,0,.8)}
-[data-tema=b] .cab.con-foto .paisaje{display:none}
-[data-tema=b] .cab.con-foto{padding-top:clamp(20px,6vh,56px);padding-bottom:clamp(34px,7vh,64px)}
 /* El botón Escuchar dentro de la foto: la barra de arriba se vuelve transparente y la foto sube detrás */
-[data-tema=b].foto-arriba .top{position:absolute;left:0;right:0;background:transparent}
-[data-tema=b].foto-arriba .cab.con-foto{padding-top:calc(76px + clamp(8px,3vh,32px))}
 .foto-pie{position:absolute;right:10px;bottom:6px;z-index:2;max-width:calc(100% - 20px);font-size:max(12px,.48em);color:#fff;opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.9);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .foto-bienvenida{height:clamp(84px,19vh,190px);margin:0 0 14px;border-radius:20px;background:#d9cfc4 center 62%/cover no-repeat}
 
@@ -612,28 +493,6 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 h1,h2,.tj b{text-wrap:balance}
 p,li{text-wrap:pretty}
 .alarma-hora,.aviso-inicio,.reloj,time{font-variant-numeric:tabular-nums}
-/* Bloque 2 (14/12/2026): los 4 botones del inicio se ven sin bajar en todos los estilos (móviles) */
-@media (max-width:699px){
-  [data-tema=a] .cab .planta{display:none}
-  [data-tema=a] .cab{margin-bottom:12px}
-  [data-tema=a] .cab h1{font-size:1.55em;line-height:1.05}
-  [data-tema=a] .grandes{gap:10px}
-  [data-tema=a] .tj{padding:8px 14px 8px 8px}
-  [data-tema=a] .tj .img{width:3.3em;height:3.3em;border-radius:18px}
-  [data-tema=a] .tj .img svg{width:2.7em;height:2.7em}
-  [data-tema=c] .cab .fecha{margin-top:10px}
-  [data-tema=c] .cab h1{font-size:1.6em}
-  [data-tema=c] .tj{padding:9px 0}
-  [data-tema=c] .tj .img{width:2.7em;height:2.7em}
-  [data-tema=c] .tj .img svg{width:2.1em;height:2.1em}
-  [data-tema=d] .cab{padding:10px 14px;margin-bottom:14px}
-  [data-tema=d] .cab h1{font-size:1.5em}
-  [data-tema=d] .grandes{gap:10px}
-  [data-tema=d] .tj{padding:8px 40px 8px 8px}
-  [data-tema=d] .tj .img{width:3.6em;height:3em}
-  [data-tema=d] .tj .img svg{width:2.6em;height:2.6em}
-  [data-tema=e] .grandes{gap:10px}
-}
 /* Bloque 3: pregunta grande en la bienvenida; Pegar pegado al cuadro en «¿Es un timo?» */
 .pregunta-grande{font-size:1.2em;margin:8px 0 18px}
 #pegar{margin-top:10px}

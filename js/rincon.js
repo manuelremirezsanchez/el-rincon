@@ -26,15 +26,7 @@ var SECCIONES={
   avisos:   {t:'Mis avisos',          sub:'Pastillas y citas',          charla:'Mis pastillas y citas',    c:'#be185d',cl:'#fce0ee',col:'rosa',href:'#avisos'},
   lupa:     {t:'Lupa',                sub:'Leer la letra pequeña',      charla:'Usar la lupa',             c:'#475569',cl:'#e2e8f0',col:'pizarra',href:'#lupa'}
 };
-/* Los 5 estilos. La B es la de siempre (y la que sale si la persona está sola). */
-var TEMAS=[
-  {id:'b',t:'Ilustrado ⭐ Recomendado',x:'El más fácil de entender para personas que no saben de móviles'},
-  {id:'a',t:'Cálido',x:'Tranquilo, color crema'},
-  {id:'c',t:'Revista',x:'Elegante, como un periódico'},
-  {id:'d',t:'Postales',x:'Azulejos y postales'},
-  {id:'e',t:'Conversación',x:'Como un WhatsApp con Rosa'}
-];
-var COLOR_BARRA={f:'#f5eee1',a:'#fbf3e6',b:'#bfe3f5',c:'#f5efe3',d:'#f4f0e6',e:'#1f6f5c'};
+var COLOR_BARRA={f:'#f5eee1'};
 /* Desde el rediseño de diciembre de 2026 hay un solo estilo para todos: «papel y tinta» (f). Lo guardado en cfg.tema no se borra. */
 var ponerTema=function(t){t='f';document.documentElement.setAttribute('data-tema',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=COLOR_BARRA[t]||'#ffffff'};
 var glifo=function(id){return '<svg class="glifo" viewBox="0 0 24 24" aria-hidden="true"><use href="#g-'+id+'" xlink:href="#g-'+id+'"/></svg>'};
@@ -157,39 +149,17 @@ document.addEventListener('click',function(e){
 });
 var bonito=function(t){var d=soloNumeros(t);return d.length===9?d.replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3'):String(t)};
 /* Un botón grande de la pantalla de inicio, dibujado según el estilo elegido */
-var botonSeccion=function(id,i){
-  var s=SECCIONES[id],tema=(cfg&&cfg.tema)||'b';
-  var titulo=s.t,sub=s.sub,charla=s.charla;
-  if(id==='llamar'&&cfg&&cfg.personas.length===1){titulo='Llamar a '+cfg.personas[0].n;charla=titulo}
-  if(id==='llamar'&&cfg&&cfg.personas.length>1)sub=cfg.personas.slice(0,2).map(function(p){return p.n}).join(', ')+(cfg.personas.length>2?'…':'');
-  var col='style="--c:'+s.c+';--cl:'+s.cl+'"',a='<a class="tj" '+col+' href="'+s.href+'">';
-  /* Estilo único «papel y tinta»: ficha de color con el dibujo dentro de un círculo.
-     (Lo que sigue a este return es de los estilos antiguos a…e, que ya no se usan.) */
-  {
-    if(s.corto&&titulo===s.t)titulo=s.corto;
-    return '<a class="tj" style="--o:var(--'+s.col+');--oc:var(--'+s.col+'-c)" href="'+s.href+'"><span class="bola" aria-hidden="true">'+glifo(id)+'</span><b>'+esc(titulo)+'</b></a>';
-  }
-  if(tema==='b')return a+'<span class="img">'+icono(id,92)+'</span><b>'+esc(titulo)+'</b></a>';
-  if(tema==='c')return a+'<span class="num">0'+(i+1)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span><span class="img">'+icono(id,58)+'</span></a>';
-  if(tema==='d')return a+'<span class="img">'+icono(id,78)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span><span class="sello" aria-hidden="true">★</span></a>';
-  if(tema==='e')return a+'<span class="img">'+icono(id,46)+'</span><b>'+esc(charla)+'</b></a>';
-  return a+'<span class="img">'+icono(id,84)+'</span><span class="txt"><b>'+esc(titulo)+'</b><small>'+esc(sub)+'</small></span></a>';
+var botonSeccion=function(id){
+  var s=SECCIONES[id],titulo=s.t;
+  if(id==='llamar'&&cfg&&cfg.personas.length===1)titulo='Llamar a '+cfg.personas[0].n;
+  if(s.corto&&titulo===s.t)titulo=s.corto;
+  /* Ficha de color con el dibujo dentro de un círculo */
+  return '<a class="tj" style="--o:var(--'+s.col+');--oc:var(--'+s.col+'-c)" href="'+s.href+'"><span class="bola" aria-hidden="true">'+glifo(id)+'</span><b>'+esc(titulo)+'</b></a>';
 };
-/* La cabecera de la pantalla de inicio en cada estilo */
-var PAISAJE='<div class="paisaje" aria-hidden="true"><svg class="colina" viewBox="0 0 390 40" preserveAspectRatio="none"><path d="M0 24q60-30 130-8t130-6 130 4v26H0z" fill="#9fd39b"/></svg>'+
-  '<svg class="casas" viewBox="0 0 150 72" width="150" height="72"><rect x="10" y="30" width="46" height="42" fill="#fff4dc"/><path d="M4 32l29-24 29 24z" fill="#d9774a"/><rect x="26" y="50" width="14" height="22" fill="#a86a3c"/><rect x="74" y="40" width="36" height="32" fill="#fde7c4"/><path d="M69 42l23-18 23 18z" fill="#c4643a"/><rect class="ventana" x="84" y="48" width="10" height="10" fill="#7fb7e0"/></svg>'+
-  '<svg class="flor" viewBox="0 0 44 50" width="44" height="50"><path d="M22 50V22" stroke="#3f7d43" stroke-width="4"/><path d="M22 32c0-14-10-20-20-18 1 10 9 17 20 18z" fill="#6bb36b"/><path d="M22 28c0-13 10-20 20-18-1 10-9 16-20 18z" fill="#4e9a52"/><circle cx="22" cy="14" r="7" fill="#ff8fa3"/></svg></div>';
+/* La cabecera de la pantalla de inicio: fecha y saludo (la foto la pone js/alegria.js) */
 var cabecera=function(){
-  var tema=cfg.tema||'b',nom=cfg.nombre;
-  var saludo=saludoHora()+(nom?', '+esc(nom):'');
-  /* Estilo único: fecha y saludo (la foto la pone js/alegria.js). Lo de debajo es de los estilos antiguos. */
+  var nom=cfg.nombre,saludo=saludoHora()+(nom?', '+esc(nom):'');
   return '<div class="cab"><p class="marca">'+esc(hoy())+'</p><h1>'+saludo+'</h1></div>';
-  if(tema==='b')return '<div class="cab">'+'<h1>'+saludo+'</h1><p>'+esc(hoy())+'</p>'+PAISAJE+'</div>';
-  if(tema==='c')return '<div class="cab"><div class="logo">EL RINCÓN</div><p class="fecha">'+esc(hoy())+'</p><h1>'+saludoHora()+(nom?', <i>'+esc(nom)+'.</i>':'.')+'</h1></div>';
-  if(tema==='d')return '<div class="cab"><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div>';
-  if(tema==='e')return '<div class="cab"><span class="rosa">'+icono('rosa',56)+'</span><span><b>Rosa</b><small>Su vecina de El Rincón</small></span></div>'+
-    '<div class="globo">¡'+saludo+'! '+(new Date().getHours()>=21||new Date().getHours()<7?'🌙':'🌞')+'<br>¿Qué le apetece hacer?</div>';
-  return '<div class="cab"><div><h1>'+saludo+'</h1><p>'+esc(hoy())+'</p></div><span class="planta">'+icono('planta',80)+'</span></div>';
 };
 
 /* ---------- Pantallas ---------- */
@@ -226,7 +196,6 @@ P.familia=function(){
     '<button type="button" class="btn ancho" id="soy">Soy el familiar que ayuda: entrar</button></div>',
     luego:function(){$('soy').onclick=function(){esAyudante=true;mostrar()}}};
   var o=function(h,ico,t,x){return '<a class="btn opcion" href="'+h+'"><span class="ico" aria-hidden="true">'+ico+'</span><span><b>'+t+'</b><small>'+x+'</small></span></a>'};
-  var tema=TEMAS.filter(function(t){return t.id===(cfg.tema||'b')})[0];
   return {volver:'#inicio',html:
     '<h1>Panel para la familia</h1>'+
     '<p>Prepare El Rincón para '+(cfg.nombre?esc(cfg.nombre):'su familiar')+'. Toque lo que quiera cambiar.</p>'+
@@ -351,29 +320,6 @@ P.letra=function(){
         if(b.solo){delete b.solo;b.tema='b';guardar(b);st.set('borrador',null);location.hash='#inicio'}
         /* Ya no hay paso de estilo (un solo estilo para todos): la letra es el último paso */
         else if(b.volverA)avanzar(b);
-        else{guardar(b);st.set('borrador',null);location.hash='#inicio'}
-      };
-    }};
-};
-
-/* Paso 5: elegir estilo (solo si está acompañado) */
-P.estilo=function(){
-  var b=borrador();if(!b.tema)b.tema='b';
-  var pinta=function(){
-    $('lista').innerHTML=TEMAS.map(function(t){
-      return '<button type="button" class="btn estilo" data-t="'+t.id+'" aria-pressed="'+(b.tema===t.id)+'"><img src="img/temas/'+t.id+'.jpg" alt="" width="120" height="196" loading="lazy"><span><b>'+esc(t.t)+'</b><small>'+esc(t.x)+'</small></span></button>'}).join('');
-  };
-  return {volver:b.volverA||'#letra',html:
-    etiquetaPaso(b,5)+
-    '<h1>¿Qué estilo le gusta más?</h1>'+
-    '<p>Toque uno para verlo. Se puede cambiar cuando quiera.</p>'+
-    '<div class="estilos" id="lista"></div>'+
-    '<div class="pila fija"><button class="pri ancho" id="listo" type="button">Así me gusta ✓</button></div>',
-    luego:function(){
-      pinta();
-      $('lista').onclick=function(e){var el=e.target.closest('[data-t]');if(!el)return;b.tema=el.dataset.t;ponerTema(b.tema);guardarBorrador(b);pinta()};
-      $('listo').onclick=function(){
-        if(b.volverA)avanzar(b);
         else{guardar(b);st.set('borrador',null);location.hash='#inicio'}
       };
     }};
@@ -753,7 +699,7 @@ var mostrar=function(){
   callar();
   var id=location.hash.slice(1).split(/[=?&]/)[0]||'inicio';
   if(!P[id])id='inicio';
-  if(id!=='estilo')ponerTema(cfg&&cfg.tema);
+  ponerTema();
   /* Cada pantalla de dentro lleva el color de su ficha del inicio (css/papel.css, «Pantallas de dentro») */
   if(SEC_DE[id])document.documentElement.dataset.sec=SEC_DE[id];else delete document.documentElement.dataset.sec;
   if(id==='inicio')esAyudante=false;
