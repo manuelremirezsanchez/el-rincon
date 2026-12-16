@@ -1,50 +1,76 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Versión: plantilla → 1.0.0 (primera constitución)
+- Principios añadidos: I a VI (todos nuevos)
+- Secciones añadidas: Límites técnicos, Forma de trabajar, Gobierno
+- Pendientes: ninguno
+-->
+# Constitución de El Rincón
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Se entiende sin explicaciones
+Cada pantalla MUST tener una sola idea, frases muy cortas y botones enormes con dibujo.
+Nadie MUST tener que «aprender» la web: la ayuda va dentro de lo que la persona ya hace
+(llamar, mandar mensajes, jugar). Trato de usted, con cariño; nunca palabras técnicas
+como «configuración» o «error».
+Razón: en la primera prueba real el abuelo dijo «para entender eso hay que sacarse un curso».
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Cabe en cualquier pantalla
+Nada se corta ni obliga a hacer zoom en 320, 360, 430 y 768 px de ancho. Los 4 botones
+del inicio MUST verse sin bajar en un móvil de 360 × 740. Todo cambio visual MUST pasar
+`node pruebas/pantallas.js` sin avisos.
+Razón: los mayores usan móviles pequeños, antiguos y con la letra grande.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Accesible y con voz
+MUST cumplir WCAG 2.2 AA (contraste, tamaño de toque de al menos 44 px, etiquetas).
+Toda pantalla se puede leer en voz alta con «Escuchar». Nada cae, parpadea ni se mueve
+en el inicio, y se respeta «reducir movimiento».
+Razón: vista cansada, manos que tiemblan y poca costumbre con las pantallas.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Seguridad y privacidad primero (NO NEGOCIABLE)
+La web MUST NOT pedir nunca datos bancarios ni claves. Todo se guarda solo en el
+dispositivo (localStorage `rincon.*`, IndexedDB). El comprobador de timos orienta, nunca
+dice «está bien», y siempre anima a preguntar a la persona de confianza. Las reglas del
+comprobador MUST pasar `node pruebas/comprobador.js`. Las claves secretas viven solo en
+el servidor (Cloudflare), nunca en el código.
+Razón: el público es el blanco favorito de los timos.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Un solo estilo «papel y tinta»
+Papel crema, tinta oscura, títulos Fraunces, texto Atkinson Hyperlegible, botones como
+fichas con borde y sombra plana, y un color fijo por sección. Sin emojis como iconos:
+dibujos propios en SVG. Fotos solo de Unsplash, Pexels o propias.
+Razón: coherencia visual; el rediseño del 15/12/2026 lo eligió Manuel.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### VI. Gratis y sin mantenimiento
+Coste 0 €. Sin servidores de pago ni cuentas a nombre de Manuel. Lo que cambia cada día
+(noticias, radio) lo hace un robot de GitHub; si falla, se ve lo del día anterior.
+Razón: Manuel no puede estar pendiente a diario.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Límites técnicos
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+- HTML, CSS y JavaScript sin frameworks ni paso de compilación; publicado en GitHub Pages
+  desde la rama `main`.
+- Cada pantalla es una función en `P`; la dirección (`#inicio`, `#llamar`…) dice cuál se ve.
+- Diseño en `css/papel.css` (`data-tema=f`); dibujos de sección `#g-*` en `index.html`.
+- Funciona sin conexión gracias a `sw.js` (primero internet, si no la copia guardada).
+- Solo España por ahora.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Forma de trabajar
+
+- Manuel no programa: los cambios se explican en dos frases sencillas.
+- Antes de programar algo nuevo se enseña la propuesta (especificación o boceto) y se espera
+  su aprobación.
+- Trabajo en bloques pequeños y terminados; cada bloque se comprueba en 360, 430 y 768 px.
+- Antes de un cambio grande, copia de seguridad o punto de vuelta en la historia de Git.
+- Tras cada cambio importante, prueba con una persona mayor en su propio móvil, sin explicarle.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Esta constitución manda sobre las guías de las skills. Lo que Manuel pida en el momento
+manda sobre esta constitución; si contradice un principio, se le avisa antes de hacerlo.
+Cambiarla exige su aprobación y subir la versión: MAJOR si se quita o cambia un principio,
+MINOR si se añade uno, PATCH si solo se aclara. Cada plan (`/speckit-plan`) MUST comprobar
+estos principios en su «Constitution Check». `CLAUDE.md` guarda los detalles del día a día.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-12-16 | **Last Amended**: 2026-12-16
