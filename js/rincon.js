@@ -545,12 +545,12 @@ P.resultado=function(){
     app.innerHTML=
       '<div class="semaforo '+a.color+'" role="status"><div class="luz" aria-hidden="true">'+r.luz+'</div><h1>'+r.t+'</h1>'+(a.tipo?'<p class="tipo">Parece '+esc(a.tipo)+'.</p>':'')+'<p>'+esc(a.consejo||r.x)+'</p></div>'+
       '<div class="pila">'+llamar+wa+'</div>'+
-      '<details class="porque"><summary>¿Por qué?</summary>'+
+      '<details class="porque por-que"><summary><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-lupa" xlink:href="#g-lupa"/></svg></span><span>¿Por qué?</span></summary>'+
         (a.motivos.length?'<ul>'+a.motivos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'<p>No hemos encontrado las señales típicas de un engaño.</p>')+
         (a.datos.length?'<p><b>Además:</b></p><ul>'+a.datos.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul>':'')+
       '</details>'+
       (window.RINCON_IA?'<div id="ia" class="ia-caja" aria-live="polite">'+iaHtml()+'</div>':'')+
-      (a.color!=='verde'?'<a class="btn ancho ayuda017" href="tel:017"><span aria-hidden="true">🛟</span> Llamar al 017: ayuda gratis contra engaños por internet</a>':'')+
+      (a.color!=='verde'?'<a class="btn ancho ayuda017" href="tel:017"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Llamar al 017<small>Ayuda gratis contra engaños por internet</small></span></a>':'')+
       '<p class="suave">Esto le orienta, pero no es seguro al cien por cien. Ante la duda, pregunte.</p>'+
       '<div class="pila"><a class="btn ancho" href="#engano" id="otro">🔄 Mirar otro mensaje</a></div>';
     $('otro').onclick=function(){ultimo={texto:'',remitente:'',ia:null}};
@@ -748,11 +748,14 @@ P.bien=function(){
 };
 
 /* ---------- Navegación ---------- */
+var SEC_DE={noticias:'ciruela',noticia:'ciruela',engano:'miel',resultado:'miel',aprender:'azul','aprender-movil':'azul',pregunta:'azul',leccion:'azul',bien:'azul'};
 var mostrar=function(){
   callar();
   var id=location.hash.slice(1).split(/[=?&]/)[0]||'inicio';
   if(!P[id])id='inicio';
   if(id!=='estilo')ponerTema(cfg&&cfg.tema);
+  /* Cada pantalla de dentro lleva el color de su ficha del inicio (css/papel.css, «Pantallas de dentro») */
+  if(SEC_DE[id])document.documentElement.dataset.sec=SEC_DE[id];else delete document.documentElement.dataset.sec;
   if(id==='inicio')esAyudante=false;
   var v=P[id]();
   if(!v)return; /* la pantalla ha mandado a otra */

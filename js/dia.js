@@ -137,8 +137,8 @@ P.noticias=function(){
         if(!lista.length){$('nots').innerHTML='<p class="bien">📰 Las noticias llegan solas cada mañana. Vuelva un poco más tarde.</p>';return}
         var secs=Object.keys(SECC).filter(function(s){return lista.some(function(n){return n.sec===s})});
         $('nots').innerHTML='<p class="suave">'+esc(d.fechaTexto||'')+'</p><p>¿Qué quiere leer?</p><div class="secciones">'+
-          '<button type="button" class="seccion" data-s="todas"><span aria-hidden="true">📰</span>Todas</button>'+
-          secs.map(function(s){return '<button type="button" class="seccion" data-s="'+s+'"><span aria-hidden="true">'+SECC[s].ico+'</span>'+SECC[s].t+'</button>'}).join('')+'</div>'+
+          '<button type="button" class="seccion" data-s="todas"><span class="bola" aria-hidden="true">📰</span>Todas</button>'+
+          secs.map(function(s){return '<button type="button" class="seccion" data-s="'+s+'"><span class="bola" aria-hidden="true">'+SECC[s].ico+'</span>'+SECC[s].t+'</button>'}).join('')+'</div>'+
           '<p class="suave centro">Sin sucesos ni noticias tristes. Se actualizan solas cada mañana.</p>';
         $('nots').onclick=function(e){var b=e.target.closest('[data-s]');if(!b)return;nSec=b.dataset.s;nIdx=0;location.hash='#noticia'};
       }).catch(function(){$('nots').innerHTML='<p class="nota-ayuda">📶 Ahora no se pueden cargar las noticias. Compruebe que tiene internet.</p>'});
@@ -154,8 +154,8 @@ P.noticia=function(){
     '<p class="paso">'+s.ico+' '+esc(s.t)+' · '+(nIdx+1)+' de '+lista.length+'</p>'+
     '<div class="barra-progreso"><span style="width:'+Math.round((nIdx+1)/lista.length*100)+'%"></span></div>'+
     '<article class="noticia"><h1>'+esc(n.t)+'</h1>'+(n.x?'<p>'+esc(n.x)+'</p>':'')+'<p class="suave">'+esc(n.fuente||'')+'</p></article>'+
-    '<div class="pila">'+(nIdx<lista.length-1?'<button type="button" class="pri ancho grande-btn" id="sig">Siguiente noticia →</button>':'<a class="btn pri ancho grande-btn" href="#noticias">✓ Ya las ha leído todas</a>')+
-    (nIdx?'<button type="button" class="btn ancho" id="ant">← La anterior</button>':'')+
+    '<div class="sig-fijo">'+(nIdx<lista.length-1?'<button type="button" class="pri ancho grande-btn" id="sig">Siguiente noticia →</button>':'<a class="btn pri ancho grande-btn" href="#noticias">✓ Ya las ha leído todas</a>')+'</div>'+
+    '<div class="pila">'+(nIdx?'<button type="button" class="btn ancho" id="ant">← La anterior</button>':'')+
     (n.link?'<a class="btn ancho suave-btn" href="'+esc(n.link)+'" target="_blank" rel="noopener">Leer la noticia entera</a>':'')+'</div>',
     luego:function(){if($('sig'))$('sig').onclick=function(){nIdx++;R.mostrar()};if($('ant'))$('ant').onclick=function(){nIdx--;R.mostrar()}}};
 };

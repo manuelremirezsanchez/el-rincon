@@ -76,6 +76,9 @@ Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU 
 ## Forma de trabajar desde el 14/12/2026
 Manuel pidió varias veces «ignora el CLAUDE.md» para que mandaran sus mensajes y las skills: lo que pida en el momento manda sobre estos apuntes. Estos apuntes siguen sirviendo para saber cómo está hecha la web. Pruebas de pantallas: `node pruebas/pantallas.js` (con la web servida en el puerto 8765). Lo pendiente está en docs/para-manana.md.
 
+## Spec Kit (16/12/2026)
+Reglas del proyecto en `.specify/memory/constitution.md` (6 principios). Cada mejora va en `specs/NNN-nombre/` (spec, plan, tasks). Para que sus guiones funcionen en la nube se instala PowerShell (pwsh) en la sesión. **Mejora 001 (hecha):** Noticias (ciruela), Clases (azul) y ¿Es un timo? (miel) llevan el color de su ficha por dentro: `mostrar()` pone `<html data-sec>` según la pantalla (`SEC_DE` en js/rincon.js) y css/papel.css («Pantallas de dentro») lo usa. En el resultado del timo, «¿Por qué?» y «Llamar al 017» son dos fichas iguales con dibujo; en una noticia, «Siguiente» se queda pegado abajo (`.sig-fijo`).
+
 ## Skills instaladas (14/12/2026)
 En .claude/skills/ (origen y versiones en .claude/skills/ORIGEN.md): **frontend-design** (Anthropic: diseño propio, evitar el «aspecto de IA»), **web-design-guidelines** (Vercel: repaso de accesibilidad, toques, formularios, textos) y **impeccable** (pbakaus, solo sus guías de texto, sin el programa que traía), **accessibility-general** (mgifford) y **unslop-anything** (detector `node .claude/skills/unslop-anything/scripts/detect.js index.html css js --platform web --json`; primera pasada: 147 avisos, 124 por emojis usados como iconos). Las reglas de este CLAUDE.md mandan sobre las de las skills.
 

@@ -155,3 +155,51 @@ html[data-tema=f]{
 /* Pastilla pendiente (pasó la hora y no está marcada como tomada) */
 [data-tema=f] .aviso-inicio .pendiente{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:6px;background:#fff;color:var(--terra);font-size:.8em;text-transform:uppercase;letter-spacing:.04em}
 [data-tema=f] .aviso-inicio small{display:block;font-weight:400;font-size:.8em;opacity:.95}
+
+/* ================= Pantallas de dentro con el color de su sección (16/12/2026) =================
+   mostrar() pone <html data-sec="azul|ciruela|miel"> en Clases, Noticias y ¿Es un timo?.
+   Fondo claro (--oc) en las fichas y color fuerte (--o) en los círculos, como en el inicio. */
+html[data-tema=f][data-sec=azul]{--o:var(--azul);--oc:var(--azul-c)}
+html[data-tema=f][data-sec=ciruela]{--o:var(--ciruela);--oc:var(--ciruela-c)}
+html[data-tema=f][data-sec=miel]{--o:var(--miel);--oc:var(--miel-c)}
+[data-tema=f][data-sec] .barra-progreso span{background:var(--o)}
+[data-tema=f][data-sec] .hoy-tarjeta{background:var(--oc);border-color:var(--ink);box-shadow:0 4px 0 var(--ink)}
+[data-tema=f][data-sec] .paso{color:var(--ink);font-weight:700}
+
+/* Noticias: temas como fichas ciruela con el dibujo en un círculo */
+[data-tema=f] .seccion{background:var(--oc,var(--ficha));border-color:var(--ink);gap:10px;font-family:var(--titulo);font-weight:800;line-height:1.1}
+[data-tema=f] .seccion .bola{width:56px;height:56px;font-size:1em}
+[data-tema=f] .seccion .bola .ico-btn{width:30px;height:30px;margin:0;stroke:#fff}
+[data-tema=f] .seccion .bola .ico-btn .lleno{fill:#fff}
+/* Una noticia: el titular en su ficha; «Siguiente» es la barra de tinta */
+[data-tema=f][data-sec] .noticia{background:var(--oc);border:2px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);padding:14px 14px 10px;margin:8px 0 16px}
+[data-tema=f] .noticia h1{font-size:1.15em;line-height:1.12;margin-bottom:8px}
+[data-tema=f] .noticia p{font-size:.9em;line-height:1.4;margin:0 0 6px}
+[data-tema=f] .noticia .suave{font-size:.72em;margin:0}
+/* «Siguiente» se queda pegado abajo mientras se lee una noticia larga */
+.sig-fijo{position:sticky;bottom:0;z-index:2;padding:10px 0 12px;background:var(--bg)}
+.sig-fijo .btn,.sig-fijo button{margin:0}
+.sig-fijo + .pila{margin-top:8px}
+
+/* Clases del móvil: niveles, círculos de las lecciones y elección del móvil en azul */
+[data-tema=f] .nivel{background:var(--o,var(--ink));color:#fff;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);font-family:var(--titulo)}
+[data-tema=f] .pronto-tramo .nivel{background:var(--mute)}
+[data-tema=f] .nodo,[data-tema=f] .nodo:active{border:0;background:none;box-shadow:none;transform:none}
+[data-tema=f] .nodo .bola{border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);background:var(--ficha);color:var(--mute)}
+[data-tema=f] .nodo.hecha .bola,[data-tema=f] .nodo.sabida .bola{background:var(--oc);color:var(--ink);box-shadow:0 4px 0 var(--ink)}
+[data-tema=f] .nodo.actual .bola{background:var(--o);color:#fff;box-shadow:0 4px 0 var(--ink)}
+[data-tema=f] .nodo .nt small{color:var(--o,var(--ink))}
+[data-tema=f] .nodo.cerrada .nt,[data-tema=f] .nodo.pronto .nt{color:var(--mute)}
+[data-tema=f][data-sec] .eleccion .btn{background:var(--oc)}
+
+/* ¿Es un timo?: los botones de ayuda en miel; «Comprobar» sigue en tinta */
+[data-tema=f][data-sec=miel] #pegar,[data-tema=f][data-sec=miel] #foto-l{background:var(--oc)}
+/* Resultado: «¿Por qué?» y «Llamar al 017» son dos fichas iguales con su dibujo */
+[data-tema=f] details.por-que summary,[data-tema=f] .ayuda017{display:flex;align-items:center;gap:14px;min-height:72px;padding:10px 16px;background:var(--oc,var(--ficha));border:2px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);color:var(--ink);font:800 1em/1.15 var(--titulo);text-align:left;margin:0 0 16px}
+[data-tema=f] details.por-que summary::-webkit-details-marker{display:none}
+[data-tema=f] details.por-que summary{list-style:none;cursor:pointer}
+[data-tema=f] details.por-que summary .bola,[data-tema=f] .ayuda017 .bola{width:48px;height:48px}
+[data-tema=f] .ayuda017 small{display:block;margin-top:3px;font:400 .78em/1.25 "Atkinson Hyperlegible",sans-serif;color:var(--mute)}
+[data-tema=f] details.por-que[open] summary{margin-bottom:8px}
+[data-tema=f] details.por-que ul{margin:0 0 16px}
+body:has(.radio-barra) .sig-fijo{bottom:72px} /* que no lo tape la barra de la radio */

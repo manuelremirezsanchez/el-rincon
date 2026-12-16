@@ -18,7 +18,7 @@ Estado a 15 de diciembre de 2026, por la noche.
 2. Preguntarle si echa de menos las Noticias en el inicio: ahora están en «Más cosas».
 
 ## Ideas para seguir (de más a menos útil)
-1. Poner las mismas fichas de colores en las pantallas que aún son sencillas: Noticias por dentro, el resultado del timo y las clases.
+1. ~~Fichas de colores en Noticias, el resultado del timo y las clases~~ (hecho el 16/12 con Spec Kit, en specs/001-colores-pantallas-dentro).
 2. Borrar de css/rincon.css los 5 estilos antiguos, que ya no se usan. Así el archivo queda más corto y más fácil de retocar.
 3. Una foto propia de su pueblo para la cabecera: solo de Unsplash o Pexels, o hecha por ti.
 4. Revisar con tu abuelo los textos de las clases del móvil.

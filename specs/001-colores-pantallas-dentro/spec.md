@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-16
 
-**Status**: Draft
+**Status**: Hecho (16/12/2026)
 
 **Input**: User description: "Usa Spec Kit para mejorar la web". Primera mejora elegida de
 docs/para-manana.md: «Poner las mismas fichas de colores en las pantallas que aún son
