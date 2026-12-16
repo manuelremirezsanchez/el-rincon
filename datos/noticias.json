@@ -1,180 +1,187 @@
 {
- "fecha": "2026-12-14",
- "fechaTexto": "Noticias del lunes 14 de diciembre",
+ "fecha": "2026-12-16",
+ "fechaTexto": "Noticias del miércoles 16 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "El último día en tu puesto de trabajo",
-   "x": "Todos saben que se va a cumplir una regla inmutable de la democracia española: igual que llegaron con el nombramiento de un presidente, saldrán con él.",
-   "link": "https://www.20minutos.es/nacional/ultimo-dia-tu-puesto-trabajo_7072922_3.html",
+   "t": "Así son los cuatro negociadores que se encargarán del traspaso de poderes entre Sánchez y Feijóo",
+   "x": "Feijóo ha ofrecido a Vox incorporar a un representante a esa mesa y el partido ultraderechista ha aceptado.",
+   "link": "https://www.20minutos.es/nacional/bolanos-rubio-ezcurra-varela-asi-son-los-cuatro-negociadores-que-se-encargaran-traspaso-poderes-entre-sanchez-feijoo_7073607_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta",
-   "x": "El salario medio de las personas de entre 25 y 34 años ha crecido un 18,2% en tres años, mientras que los pisos se han encarecido en ese tiempo un 27%",
-   "link": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
+   "t": "Los países de la UE acuerdan las cuotas de pesca para 2027 \"con sabor agridulce\"",
+   "x": "La delegación española se reunirá en Bruselas con los representantes del sector para comunicarles el resultado de las negociaciones.",
+   "link": "https://www.20minutos.es/internacional/los-paises-ue-acuerdan-las-cuotas-pesca-para-2027-con-sabor-agridulce_7074010_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La vivienda resiste el encarecimiento de las hipotecas, aunque las compraventas empiezan a moderarse",
-   "x": "Aunque el encarecimiento de las hipotecas y la incertidumbre internacional empiezan a introducir cautela entre los compradores, los precios de la vivienda mantienen su subida y las compraventas apenas muestran, por…",
-   "link": "https://www.20minutos.es/lainformacion/opinion/vivienda-resiste-encarecimiento-las-hipotecas-aunque-las-compraventas-empiezan-moderarse_7072327_3.html",
+   "t": "El gasto personal que ha crecido más de un 8% en el último año y que puede convertirse en 'hormiga'",
+   "x": "Realizar compras pequeñas, cotidianas e impulsivas de forma continuada daña mucho a final de mes nuestras finanzas personales.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gasto-personal-que-ha-crecido-mas-un-8-ultimo-ano-que-puede-convertirse-hormiga_7068695_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La huelga de profesores en Madrid se encalla tras dos meses sin diálogo y deja en el aire las notas de Navidad",
-   "x": "La comunidad educativa pide con urgencia abrir la negociación ante el cúmulo de horas de clases perdidas y las consecuencias para el desarrollo del año escolar.",
-   "link": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-encalla-tras-dos-meses-sin-dialogo-con-las-notas-navidad-aire-riesgo-perder-curso_7072139_0.html",
+   "t": "Tres amigos, 48 horas y una 'app' agrícola, así ganaron Óscar, Alex y Max el 'hackatón' de la NASA: \"La IA fue una más del equipo\"",
+   "x": "Tres estudiantes de la Carlos III ganan la sede madrileña del certamen con una herramienta que ayuda a los agricultores a optimizar sus cultivos y aspira a convertirse en negocio.",
+   "link": "https://www.20minutos.es/nacional/tres-amigos-48-horas-una-app-agricola-asi-ganaron-oscar-alex-max-hackaton-nasa-ia-fue-una-mas-equipo_7072345_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La paradoja del motor español: las ventas rozan niveles precovid y los ERTE crecen por el desplome de la producción",
-   "x": "Las matriculaciones han aumentado gracias a la gran cantidad de marcas chinas que han aterrizado en España, copando una cuota de casi el 17%.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/paradoja-motor-espanol-ventas-previas-covid-erte-hundimiento-produccion_7072278_0.html",
+   "t": "Un frente atlántico llega hoy a España y deja ocho comunidades en aviso por lluvia, viento, niebla y oleaje",
+   "x": "Las precipitaciones se extenderán por buena parte de la Península el jueves, mientras que las temperaturas subirán de cara al fin de semana.",
+   "link": "https://www.20minutos.es/nacional/un-frente-atlantico-llega-este-miercoles-espana-deja-ocho-comunidades-aviso-por-lluvias-viento-frio-niebla-oleaje_7073945_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los matemáticos se replantean su profesión ante la IA: \"Creíamos que no nos iba a ganar, estamos perdidos\"",
-   "x": "Tres catedráticos analizan en conversación con 20minutos cómo la inteligencia artificial está transformando su oficio, qué habilidades deberán desarrollar y qué riesgos trae delegar el razonamiento en las máquinas.",
-   "link": "https://www.20minutos.es/ciencia/los-matematicos-se-replantean-su-profesion-ante-ia-creiamos-que-no-nos-iba-ganar-mayoria-nosotros-estamos-perdidos_7070977_0.html",
+   "t": "Topuria intensifica su preparación para el próximo combate: \"Cada batalla se gana en la mente\"",
+   "x": "El luchador hispano-georgiano prepara su regreso al octágono con las armas más sofisticadas.",
+   "link": "https://www.20minutos.es/deportes/ilia-topuria-intensifica-su-preparacion-para-proximo-combate-cada-batalla-se-gana-mente-antes-que-suene-campana_7073710_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Caída de WhatsApp, Instagram y Facebook: no funcionan en España",
-   "x": "La compañía de Mark Zuckerberg no ha ofrecido una explicación sobre el origen de la caída de sus aplicaciones.",
-   "link": "https://www.20minutos.es/tecnologia/aplicaciones/caida-whatsapp-instagram-facebook-las-aplicaciones-meta-no-funcionan-espana_7072934_0.html",
+   "t": "Loquillo y Ruslana, las estrellas de la Navidad de Aena al ritmo de 'Salud y rock ‘n’ roll'",
+   "x": "Dos estrellas del rock de generaciones muy distintas, pero con la música como lenguaje común, protagonizan una historia que gira en torno a la emoción de volver a casa y reencontrarse con las personas y los lugares que…",
+   "link": "https://www.20minutos.es/branded-content/loquillo-ruslana-estrellas-navidad-aena_7073022_4.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La fractura cerebral de diciembre: por qué llegamos agotados al final del año",
-   "x": "Con cinco pequeños hábitos puedes lograr una pequeña relajación mental en estos días de intensa actividad de todo tipo.",
-   "link": "https://www.20minutos.es/salud/psicologia/fractura-cerebral-diciembre-por-que-llegamos-agotados-diciembre_7072137_0.html",
+   "t": "Elisa Mouliaá, denunciada por un presunto delito de allanamiento de morada en un piso de lujo en Madrid",
+   "x": "La actriz habría recurrido a un cerrajero para acceder al inmueble tras frustrarse el alquiler y habría dejado en la calle a una madre y su hijo menor de edad, según la documentación difundida por 'La tarde se mueve'.",
+   "link": "https://www.20minutos.es/gente/elisa-mouliaa-denunciada-por-un-presunto-allanamiento-morada-un-piso-lujo-madrid_7073840_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Las mejores películas de 2026: el ranking del mejor cine del año",
-   "x": "Los mejores títulos estrenados este año en España según los críticos de CINEMANÍA.",
-   "link": "https://www.20minutos.es/cinemania/noticias/mejores-peliculas-2026-ranking-definitivo-mejor-cine_7072164_0.html",
+   "t": "Los interurbanos del corredor de la A-5 volverán a tener cabecera en Príncipe Pío con la apertura del túnel: esta es la fecha de regreso",
+   "x": "Las líneas que conectan la capital con municipios del suroeste de Madrid recuperan sus itinerarios habituales con el final del soterramiento de la A-5.",
+   "link": "https://www.20minutos.es/madrid/los-buses-interurbanos-corredor-5-volveran-tener-cabecera-principe-pio-23-diciembre-con-apertura-tunel_7073899_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La curiosa celebración de Kylian Mbappé tras su gol a Osasuna: ¿dedicatoria a ElXokas?",
-   "x": "El delantero francés del Real Madrid realizó un gesto que muchos han interpretado como escribir en un teclado, lo que podría ser una referencia al controvertido streamer.",
-   "link": "https://www.20minutos.es/deportes/futbol/curiosa-celebracion-kylian-mbappe-tras-su-gol-osasuna-dedicatoria-elxokas_7072917_0.html",
+   "t": "Así fue la surrealista expulsión de Cancelo ante el Zaragoza en Copa: el gesto que el árbitro pilló",
+   "x": "El lateral portugués fue expulsado en el minuto 65 de partido con tarjeta roja directa.",
+   "link": "https://www.20minutos.es/deportes/futbol/asi-fue-surrealista-expulsion-joao-cancelo-ante-zaragoza-copa-roja-por-realizar-un-gesto-que-arbitro-pillo_7073995_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "buenas",
-   "t": "Paul Giamatti: “Los hombres mayores son más interesantes que los jóvenes”",
-   "x": "El actor interpreta a un duro director de teatro en ‘El debut’, reflexiona sobre cómo los personajes mejoran con la edad, no haber interpretado nunca a un héroe y el futuro de su profesión ante la inteligencia artificial",
-   "link": "https://elpais.com/us/entretenimiento/2026-12-14/paul-giamatti-los-hombres-mayores-son-mas-interesantes-que-los-jovenes.html",
+   "t": "¿Por qué mi pareja me muerde? Una de las mayores búsquedas de Google en 2026 y varias respuestas para explicarlo",
+   "x": "El impulso de morder es mucho más común de lo que se cree y tiene varias justificaciones.",
+   "link": "https://www.20minutos.es/salud/psicologia/por-que-mi-pareja-me-muerde-una-las-mayores-busquedas-google-2026-varias-respuestas-para-explicarlo_7073009_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "buenas",
+   "t": "El difícil camino del Mubea, la “memoria visual” del arte canario que abre sus puertas en Las Palmas",
+   "x": "El Cabildo inaugura el nuevo museo en un antiguo hospital del XVIII tras una odisea de más de una década. Manrique, Millares, Goya, Murillo o Giordano forman parte de la colección",
+   "link": "https://elpais.com/cultura/2026-12-16/el-dificil-camino-del-mubea-la-memoria-visual-del-arte-canario-que-abre-sus-puertas-las-palmas.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "deportes",
-   "t": "España pierde su quinta final del Mundial sub-17: Italia conquista el título",
-   "x": "La selección española de fútbol volvió a quedarse a las puertas del único trofeo que falta en sus vitrinas tras los goles de Jacopo Landi, Diego Perillo y Tomasso Casagrande.",
-   "link": "https://www.20minutos.es/deportes/futbol/espana-italia-directo-ultima-hora-goles-resultado-final-mundial-sub-17_7072766_6.html",
+   "t": "El Real Madrid, investigado por la Comisión Europea por presuntas ayudas públicas ilegales concedidas por la Administración",
+   "x": "El organismo está analizando la información recibida sobre la recalificación de una parcela en Valdebebas.",
+   "link": "https://www.20minutos.es/deportes/futbol/real-madrid-investigado-por-comision-europea-por-presuntas-ayudas-publicas-ilegales-concedidas-por-administracion_7073953_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
-   "x": "Los de José Mourinho borraron a los rojillos (5-0), sobre todo en una segunda parte de muchísima efectividad de cara a puerta, para volver a sumar tres puntos en el campeonato doméstico.",
-   "link": "https://www.20minutos.es/deportes/futbol/real-madrid-osasuna-laliga-directo-goles-marcador-ultima-hora-jornada-16_7072869_6.html",
+   "t": "Antiviolencia propone el cierre de La Cartuja por un mes y una multa al Betis de 150.000 euros",
+   "x": "El organismo propone dicha sanción por la \"reiteración de comportamientos contrarios a los principios y obligaciones establecidos\" por la ley.",
+   "link": "https://www.20minutos.es/deportes/futbol/antiviolencia-propone-cierre-cartuja-por-un-mes-una-dura-multa-economica-betis-150-000-euros_7073890_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
-   "x": "El conjunto rojiblanco empató por 2-2 ante el conjunto che este domingo en el Metropolitano.",
-   "link": "https://www.20minutos.es/deportes/futbol/atletico-madrid-valencia-laliga-directo-ultima-hora-goles-resultado-jornada-16_7072626_6.html",
+   "t": "El discurso de Luis de la Fuente antes de medirse a Austria en el Mundial: \"Soy amante de Roma y de sus grandes emperadores\"",
+   "x": "La selección española de fútbol sacó a la luz un nuevo extracto del documental 'Un equipo llamado España: campeones del mundo'.",
+   "link": "https://www.20minutos.es/deportes/futbol/discurso-luis-fuente-antes-medirse-austria-mundial-soy-amante-roma-sus-grandes-emperadores_7073864_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El futuro del tenis español promete: Landaluce gana las Finales Next Gen tras doblegar a Blanch",
-   "x": "El tenista madrileño, de 20 años, se impuso en cuatro sets (4-0, 4-2, 3-4(4), 4-2) a su rival y se convierte en el segundo español en ganar el torneo, tras Carlos Alcaraz.",
-   "link": "https://www.20minutos.es/deportes/tenis/futuro-tenis-espanol-promete-martin-landaluce-gana-las-finales-next-gen-tras-doblegar-darwin-blanch_7072887_0.html",
+   "t": "El COI prepara una revolución en los JJ. OO: nueve competiciones en la cuerda floja, incluidas el waterpolo o la hípica",
+   "x": "Brisbane 2032 albergaría 47 disciplinas, con 38 ya prácticamente aseguradas, mientras que las otras nueve están por decidir, con estos icónicos deportes en la cuerda floja.",
+   "link": "https://www.20minutos.es/deportes/coi-prepara-una-revolucion-los-juegos-olimpicos-nueve-competiciones-cuerda-floja-incluidas-waterpolo-hipica_7073856_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "España conquista la plata europea por equipos en el cross femenino",
-   "x": "Brillante carrera de María Forero, Carolina Robles e Idaira Prieto que tuvieron muy cerca el oro, decidido en los 'sprints' de la última vuelta.",
-   "link": "https://www.20minutos.es/deportes/espana-conquista-plata-europea-por-equipos-cross-femenino_7072803_0.html",
+   "t": "Simeone, sobre su renovación en el Atlético de Madrid: \"A la gente le importa que el equipo gane y tenga buenos futbolistas\"",
+   "x": "El entrenador del Atlético de Madrid está en el foco tras varios partidos seguidos sin ganar y con su ampliación de contrato en el aire.",
+   "link": "https://www.20minutos.es/deportes/futbol/simeone-sobre-su-renovacion-atletico-madrid-gente-le-importa-que-equipo-gane-tenga-buenos-futbolistas_7073771_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Arman Tsarukyan, indignado con Justin Gaethje: \"Si quiere pelear contra Volkanovski, tiene que dejar el cinturón\"",
-   "x": "El actual campeón del peso ligero ha asegurado que el mejor oponente para él sería Volkanovski.",
-   "link": "https://www.20minutos.es/deportes/arman-tsarukyan-indignado-con-justin-gaethje-si-quiere-pelear-contra-volkanovski-tiene-que-dejar-cinturon_7071191_0.html",
+   "t": "Leo Messi, nombrado mejor jugador de la MLS por tercer año consecutivo",
+   "x": "El astro argentino, que milita en el Inter de Miami, se llevó el MVP de la liga estadounidense de fútbol con casi un 80% de los votos.",
+   "link": "https://www.20minutos.es/deportes/futbol/leo-messi-nombrado-mejor-jugador-mls-por-tercer-ano-consecutivo_7073859_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El grave error de Ebrima Tunkara que le costó a España el Mundial sub-17: acabó desolado",
-   "x": "La selección italiana aprovechó un mal pase del jugador del Barça para hacer el 1-2 justo antes del descanso.",
-   "link": "https://www.20minutos.es/deportes/futbol/grave-error-ebrima-tunkara-que-le-costo-espana-mundial-sub-17-acabo-desolado-con-consuelo-todos-sus-companeros_7072885_0.html",
+   "t": "Imane Khelif, campeona olímpica en París 2024, ante su debut como profesional: \"Me siento invencible, no se me puede romper\"",
+   "x": "Lleva más de dos años sin combatir tras las dudas sobre su elegibilidad en la categoría femenina y también por una lesión.",
+   "link": "https://www.20minutos.es/deportes/imane-khelif-campeona-olimpica-paris-2024-ante-su-debut-como-profesional-me-siento-invencible-no-se-me-puede-romper_7073719_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Imane Khelif, campeona olímpica en París 2024, en contra de la prueba genética del COI: \"Debería defender los derechos humanos\"",
-   "x": "La boxeadora argelina se vio envuelta en una gran polémica sobre su feminidad biológica durante la última cita olímpica.",
-   "link": "https://www.20minutos.es/deportes/imane-khelif-campeona-olimpica-paris-2024-contra-prueba-genetica-coi-deberia-defender-los-derechos-humanos_7072852_0.html",
+   "t": "Ilia Topuria intensifica su preparación para el próximo combate: \"Cada batalla se gana en la mente, antes de que suene la campana\"",
+   "x": "El luchador hispano-georgiano prepara su regreso al octágono con las armas más sofisticadas.",
+   "link": "https://www.20minutos.es/deportes/ilia-topuria-intensifica-su-preparacion-para-proximo-combate-cada-batalla-se-gana-mente-antes-que-suene-campana_7073710_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "cultura",
-   "t": "La música de Navidad con la que Pau Casals pidió paz y libertad desde el exilio",
-   "x": "Los homenajes al violonchelista y compositor en el 150º aniversario de su nacimiento, el 29 de diciembre, culminan con ‘El cant dels ocells’ y ‘El pessebre’ en el Palau de la Música Catalana y El Vendrell",
-   "link": "https://elpais.com/cultura/2026-12-14/la-musica-de-navidad-con-la-que-pau-casals-pidio-paz-y-libertad-desde-el-exilio.html",
+   "t": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
+   "x": "Hasta ahora no se había localizado ninguno de los títulos que en los años treinta las socias copiaron para facilitar el acceso a la cultura de los ciegos.",
+   "link": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Tus libros, videojuegos o discos digitales no te pertenecen: la trampa mundial de comprar cultura ‘online’",
-   "x": "El lanzamiento de ‘GTA VI’ sin el formato físico pone en evidencia cómo las compañías han ido privando a los usuarios de derechos sobre sus obras favoritas sustituyendo la propiedad por una licencia de uso",
-   "link": "https://elpais.com/cultura/2026-12-13/tus-libros-videojuegos-o-discos-digitales-no-te-pertenecen-la-trampa-mundial-de-comprar-cultura-online.html",
+   "t": "Ana Garriga, filóloga: “Es una chaladura que vivamos en ese pacto simbólico llamado dinero”",
+   "x": "La salmantina lanza el libro ‘Oro líquido’, que conecta crisis económica, exuberancia lingüística y alquimia en el siglo XVII",
+   "link": "https://elpais.com/cultura/2026-12-16/ana-garriga-filologa-es-una-chaladura-que-vivamos-en-ese-pacto-simbolico-llamado-dinero.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "¿Montsegur? ¿Krak des Chévaliers? ¿Schloss Adler? Vote por su castillo favorito",
-   "x": "Un libro indispensable del historiador Dan Jones repasa la historia de las más célebres fortalezas del mundo e invita a escoger las que más nos gustan",
-   "link": "https://elpais.com/cultura/2026-12-12/montsegur-krak-des-chevaliers-schloss-adler-vote-por-su-castillo-favorito.html",
+   "t": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+   "x": "‘El ser querido’, de Rodrigo Sorogoyen, segunda favorita, con 14, y ‘Amarga Navidad’, de Pedro Almodóvar, con nueve, encabezan las candidaturas en unos galardones que se entregarán en Pamplona el 6 de febrero",
+   "link": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "RAE, ni antigua ni barbuda",
-   "x": "La imagen vetusta que a veces se tiene de la Real Academia Española contrasta con el rigor y la modernidad de sus trabajos sobre la lengua",
-   "link": "https://elpais.com/cultura/2026-12-11/rae-ni-antigua-ni-barbuda.html",
+   "t": "Todas las nominaciones a los 41º premios Goya",
+   "x": "‘La bola negra’ y ‘El ser querido’ lideran las candidaturas a los galardones del cine español, que se celebrarán el 6 de febrero en Pamplona",
+   "link": "https://elpais.com/cultura/premios-goya/2026-12-15/todos-los-nominados-a-los-premios-goya-2027.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Álex Grijelmo, ante su ingreso en la RAE: “El lenguaje es un termómetro de la sociedad: nos dice si está más o menos enferma”",
-   "x": "El periodista y escritor pronunciará su discurso esta tarde en la Real Academia Española, donde pasará a ocupar el sillón o",
-   "link": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
+   "t": "Dónde ver las películas nominadas a los Goya 2027: de ‘La bola negra’ a ‘El ser querido’",
+   "x": "La película de Los Javis encabeza las candidaturas, seguida del filme de Sorogoyen y ‘Amarga Navidad’, de Almodóvar. Buena parte de las favoritas ya pueden verse en plataformas",
+   "link": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Las cartas de amor de Chopin a otros hombres desmienten al mujeriego de su nuevo ‘biopic’",
-   "x": "El investigador Moritz Weber impugna dos siglos de manipulaciones sobre la vida sentimental del compositor polaco y documenta la huella de sus amores masculinos en algunas de sus obras",
-   "link": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
+   "t": "El Constitucional suspende la orden de Castilla y León que vetaba las ayudas al cine por “adoctrinamiento”",
+   "x": "Tras la admisión a trámite del recurso del Gobierno central, la norma deja automáticamente de estar en vigor",
+   "link": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
    "fuente": "El País Cultura"
   }
  ]

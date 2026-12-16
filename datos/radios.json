@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-16",
  "radios": {
   "rne": [
-   "https://d121.rndfnk.com/star/crtve/rne1/and/mp3/128/stream.mp3?cid=01GEP25GKPEYMHB1N41HBDTHHA&sid=3NQHe40ieWmmzciO0mTT2yiyfKa&token=uy5_mJSa_3WCFHoMqfM_1bPImzwxOaOs843gz-kn8f8&tvf=jqCYaHrq8BhkMTIxLnJuZGZuay5jb20",
+   "https://d121.rndfnk.com/star/crtve/rne1/and/mp3/128/stream.mp3?cid=01GEP25GKPEYMHB1N41HBDTHHA&sid=3NVwJGQRSnZSk8zaQ7VlleyXZ3M&token=OdGXzsjTsbK88cP-HDPuo5bQvDSASIAxKqbr6l36HH0&tvf=eIp7VdOH8RhkMTIxLnJuZGZuay5jb20",
    "https://dispatcher.rndfnk.com/crtve/rne1/cnr/mp3/high",
-   "https://d121.rndfnk.com/star/crtve/rne1/ara/mp3/128/stream.mp3?cid=01GENZWHP8NT4XFGV9EAFXK644&sid=3NPu2ojjHq4nObze6u5MzEbZ044&token=wgMJ0lI_AU-E9JcilqpGjyfeXZOJw9hRxNVXtmTi3S8&tvf=TDTHN-Pf8BhkMTIxLnJuZGZuay5jb20"
+   "https://d121.rndfnk.com/star/crtve/rne1/ara/mp3/128/stream.mp3?cid=01GENZWHP8NT4XFGV9EAFXK644&sid=3NVYckVCGXuV5gtG3G7m1UPEc06&token=EDvYU1IB7meq0oh-Enp5im8dbXDxT0hZB4N08hrBmdo&tvf=1JQ4njJ98RhkMTIxLnJuZGZuay5jb20"
   ],
   "ser": [
    "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3",
@@ -12,9 +12,9 @@
    "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_VALLADOLID.mp3"
   ],
   "cope": [
-   "https://wecast01-o-cloud.flumotion.com/copesedes/albacete.mp3",
+   "https://wecast12-o-cloud.flumotion.com/copesedes/albacete.mp3",
    "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036",
-   "https://wecast12-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3"
+   "https://wecast-bl01.flumotion.com/copesedes/tenerife-mas.mp3"
   ],
   "ondacero": [
    "https://sonando-us.digitalproserver.com/litera.aac"
@@ -23,7 +23,7 @@
    "https://playerservices.streamtheworld.com/api/livestream-redirect/DIAL_ASO_MORON.mp3"
   ],
   "clasica": [
-   "https://d131.rndfnk.com/star/crtve/rnerc/main/mp3/128/stream.mp3?cid=01GEM633TKTAHEB3GYTNAEZB90&sid=3NRVyyDvDZavPjtQnPz8mH18jJn&token=PjN-LUVNXkzFLEERllUdp-vER3fEpFcEZKl7AAkr1Cc&tvf=cmQ4HrsM8RhkMTMxLnJuZGZuay5jb20"
+   "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
   ],
   "cien": [
    "https://str1.mediatelekom.net/proxy/cadena100/stream",
