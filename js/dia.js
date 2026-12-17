@@ -231,7 +231,6 @@ P.libro=function(){
 /* ======================= MIS AVISOS (pastillas y citas) ======================= */
 var avisos=function(){return st.get('avisos',[])};
 var tomadas=function(){var t=st.get('tomadas',{});return t.dia===R.hoyK()?t:{dia:R.hoyK(),ids:[]}};
-var esHoy=function(a){if(a.tipo==='cita')return a.fecha===hoyISO();return true};
 var hoyISO=function(d){d=d||new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)};
 var manana=function(){var d=new Date();d.setDate(d.getDate()+1);return hoyISO(d)};
 var fechaBonita=function(f){if(f===hoyISO())return 'Hoy';if(f===manana())return 'Mañana';return new Date(f+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})};

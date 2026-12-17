@@ -1,5 +1,5 @@
 /* El Rincón — «que tenga vida», sin añadir nada que aprender:
-   1. El cielo del inicio cambia con la hora (sol, luna) y con nubes si está nublado. Sin nada que caiga ni parpadee.
+   1. Una foto de un pueblo o ciudad cada día detrás del saludo, más oscura de noche. Nada cae ni parpadea.
    2. Una frase distinta cada día bajo la fecha (fiestas, su santo, el tiempo).
    3. Celebraciones: confeti y un sonido suave al terminar una partida o una clase.
    4. La sorpresa del día en el inicio: una adivinanza o un chiste (1 ⭐ la primera vez al día).
@@ -13,7 +13,7 @@ var ponerFecha=function(){hoy=new Date();dm=hoy.getDate()+'-'+(hoy.getMonth()+1)
 ponerFecha();
 var quitaTildes=function(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')};
 
-/* ---------- Cómo está el cielo ---------- */
+/* ---------- La hora del día y el tiempo guardado ---------- */
 var momento=function(){var h=new Date().getHours();return h>=7&&h<13?'manana':h>=13&&h<19?'tarde':h>=19&&h<21?'atardecer':'noche'};
 var tiempoGuardado=function(){var t=st.get('tiempo',null);return t&&t.ahora&&Date.now()-t.cuando<6*36e5?t:null};
 var clima=function(){
@@ -22,16 +22,6 @@ var clima=function(){
   if(c>=51&&c<=67||c>=80&&c<=82||c>=95)return 'lluvia';
   if(c===3||c===45||c===48)return 'nubes';
   return '';
-};
-
-/* Lo que se dibuja encima del paisaje (solo en el estilo Ilustrado, que es el de casi todos) */
-/* Sencillo y quieto: solo sol de día, luna de noche y nubes si está nublado. Nada cae ni parpadea. */
-var adornos=function(mom,cli){
-  var o='';
-  if(mom==='noche')o+='<span class="v-luna"></span>';
-  else if(!cli)o+='<span class="v-sol"></span>';
-  if(cli)o+='<span class="v-nube n1"></span><span class="v-nube n2"></span>';
-  return '<div class="v-cielo" aria-hidden="true">'+o+'</div>';
 };
 
 /* ---------- La frase del día ---------- */
@@ -56,7 +46,6 @@ var fraseDelDia=function(){
 /* ---------- Dar vida al inicio ---------- */
 var vestirInicio=function(){
   var cab=document.querySelector('#app .cab');if(!cab)return;
-  var tema=document.documentElement.getAttribute('data-tema')||'b';
   /* La frase, una sola vez */
   if(!document.querySelector('.frase-dia')){
     var f=fraseDelDia();
@@ -64,10 +53,7 @@ var vestirInicio=function(){
     f=f.replace(/^[^A-Za-zÁÉÍÓÚÑáéíóúñ¿¡«]+/,''); /* sin emoji delante */
     var fa=document.querySelector('#app .familia');if(fa)fa.insertAdjacentHTML('beforebegin','<p class="frase-dia">'+esc(f)+'</p>')
   }
-  if(tema!=='b'&&tema!=='f')return;
-  var mom=momento(),cli=clima();
-  cab.setAttribute('data-momento',mom);cab.setAttribute('data-clima',cli);
-  var viejo=cab.querySelector('.v-cielo');if(viejo)viejo.remove();
+  var mom=momento();
   /* Si hay fotos de pueblos, una cada día de fondo (con una sombra para que el saludo se lea bien) */
   var fotos=D.fotosInicio||[];
   if(fotos.length){
@@ -76,10 +62,7 @@ var vestirInicio=function(){
     document.documentElement.classList.add('foto-arriba');
     cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
     if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">'+esc([f.lugar,'Foto: '+(f.autor?f.autor+(f.web?' ('+f.web+')':''):(f.web||''))].filter(Boolean).join(' · '))+'</small>');
-    return;
   }
-  if(tema==='f')return; /* sin foto, el estilo papel no lleva dibujos de cielo */
-  cab.insertAdjacentHTML('afterbegin',adornos(mom,cli));
 };
 /* La barra de arriba (Volver / Escuchar) va encima de la foto solo en el inicio */
 window.addEventListener('hashchange',function(){if(location.hash!=='#inicio'&&location.hash!=='')document.documentElement.classList.remove('foto-arriba')});
@@ -91,7 +74,7 @@ P.inicio=function(){
   v.luego=function(){
     if(luego)luego.apply(this,arguments);
     vestirInicio();
-    /* Si el tiempo llega un poco después, se vuelve a mirar el cielo (y la frase, si aún no había tiempo) */
+    /* Si el tiempo llega un poco después, se vuelve a mirar la frase (por si, si aún no había tiempo) */
     setTimeout(function(){if(location.hash==='#inicio'||location.hash===''){var f=document.querySelector('.frase-dia');if(f&&!tiempoGuardado.antes&&tiempoGuardado())f.remove();vestirInicio()}},2500);
   };
   tiempoGuardado.antes=!!tiempoGuardado();

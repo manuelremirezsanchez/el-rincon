@@ -327,7 +327,6 @@ P.letra=function(){
 
 /* Cosas pequeñas que otras partes añaden al inicio (mensaje del nieto, el tiempo, la planta…) */
 var EXTRAS=[];
-var extrasInicio=function(){return EXTRAS.map(function(f){try{return f()||''}catch(e){return ''}}).join('')};
 
 /* Pantalla de inicio */
 P.inicio=function(){

@@ -59,7 +59,6 @@ html[data-tema=f]{
 [data-tema=f] .inicio .cab.con-foto .marca{color:#fff;opacity:.95;text-shadow:0 1px 4px #000a}
 [data-tema=f] .inicio .cab.con-foto h1{color:#fff;text-shadow:0 2px 10px #000b}
 [data-tema=f] .inicio .cab .foto-pie{position:absolute;right:12px;bottom:8px;font-size:.5em;color:#fff;opacity:.9;text-shadow:0 1px 3px #000}
-[data-tema=f] .inicio .cab .paisaje,[data-tema=f] .inicio .cab .v-cielo{display:none}
 /* En el inicio con foto, «Escuchar» va dentro de la foto, arriba a la derecha */
 [data-tema=f].foto-arriba .top{position:absolute;left:0;right:0;background:transparent;border:0;padding:28px calc(max(4vw,14px) + 12px) 0}
 

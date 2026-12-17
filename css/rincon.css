@@ -93,7 +93,6 @@ input{display:block;width:100%;margin-top:6px;font-family:inherit;font-size:1em;
 .pronto .ico{font-size:4em;line-height:1.2}
 
 /* ¿Es un engaño? */
-.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 textarea{display:block;width:100%;min-height:170px;margin-top:14px;font-family:inherit;font-size:1em;padding:14px;border:3px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);resize:vertical}
 .grande-btn{min-height:80px;font-size:1.15em}
 .semaforo{border-radius:24px;padding:22px 18px;text-align:center;border:5px solid}
@@ -145,7 +144,6 @@ textarea{display:block;width:100%;min-height:170px;margin-top:14px;font-family:i
 
 /* ---------- Juegos ---------- */
 .tira{display:inline-flex;align-items:center;gap:8px;margin:0 8px 12px 0;padding:8px 14px;border-radius:999px;background:#fff6d1;border:2px solid #f0d36b;color:#5a4500;font-weight:700;font-size:.78em;text-decoration:none;width:fit-content;max-width:100%}
-.tira-planta{font-size:1.5em;line-height:1}
 a.marcador{text-decoration:none}
 .refran-dia{display:block;width:100%;text-align:left;font-weight:400;min-height:0;margin:8px 0 6px}
 .refran-dia h2{margin:4px 0 6px;font-size:1.2em}
@@ -153,7 +151,6 @@ a.marcador{text-decoration:none}
 .juego{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:20px;background:var(--c);color:#fff;text-decoration:none;box-shadow:0 4px 0 #0003;min-height:84px}
 .juego b{font-family:var(--titulo);font-size:1.12em;display:block;line-height:1.1}
 .juego small{display:block;font-size:.72em;opacity:.95;margin-top:3px}
-.jico{font-size:1.9em;flex:0 0 1.4em;text-align:center;line-height:1}
 .juego.cerrado{background:var(--card);color:var(--mute);box-shadow:none;border:2px dashed var(--line)}
 @media (min-width:700px){.juegos{grid-template-columns:1fr 1fr}}
 .pregunta-juego{margin:14px 0 6px;font-size:1.45em}
@@ -425,18 +422,8 @@ body:has(.radio-barra) .pila.fija{bottom:70px}
 
 /* ======== Vida (js/alegria.js) ======== */
 /* Botones que se hunden un poco al tocarlos, como uno de verdad */
-.tira-planta{display:inline-block}
 /* La frase del día */
 .frase-dia{margin:24px 4px 0!important;padding:0;background:none;border:0;font-weight:600;font-style:italic;line-height:1.4;color:#4b5563!important;text-align:left}
-/* Cielo del estilo Ilustrado según la hora */
-.v-cielo{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
-.v-sol{position:absolute;right:9%;bottom:30px;width:44px;height:44px;border-radius:50%;background:radial-gradient(#ffe066,#ffb703);box-shadow:0 0 0 8px #ffd16633,0 0 26px #ffb70399;}
-.cab[data-momento=tarde] .v-sol,.cab[data-momento=atardecer] .v-sol{background:radial-gradient(#ffcf70,#ff8a3d);bottom:22px}
-.v-luna{position:absolute;right:12%;bottom:120px;width:36px;height:36px;border-radius:50%;box-shadow:-9px 4px 0 0 #fff4c2;transform:rotate(-20deg)}
-.v-nube{position:absolute;height:22px;border-radius:20px;background:#fff;opacity:.85;box-shadow:16px -10px 0 4px #fff,34px 0 0 0 #fff}
-.v-nube.n1{width:44px;right:22%;bottom:52px}
-.v-nube.n2{width:34px;right:58%;bottom:64px;opacity:.65}
-.cab[data-momento=noche] .v-nube{background:#8fa0bd;box-shadow:16px -10px 0 4px #8fa0bd,34px 0 0 0 #8fa0bd}
 /* Confeti de celebración */
 .confeti{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
 .confeti i{position:absolute;top:-16px;width:10px;height:14px;border-radius:2px;animation:confeti ease-in forwards}
