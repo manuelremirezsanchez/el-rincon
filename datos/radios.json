@@ -1,20 +1,15 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "radios": {
-  "cope": [
-   "https://sonic.mediatelekom.net/8448/;?type=http&nocache=107036"
-  ],
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
   ],
   "cien": [
-   "https://str1.mediatelekom.net/proxy/cadena100/stream",
-   "https://server9.emitironline.com:9373/radio",
-   "https://stream.zeno.fm/129gp05ccchvv"
+   "https://str1.mediatelekom.net/proxy/cadena100/stream"
   ],
   "marca": [
-   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
-   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb"
+   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
+   "https://sonic.mediatelekom.net/9316/stream"
   ]
  }
 }
