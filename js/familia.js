@@ -150,7 +150,7 @@ P['familia-app']=function(){
       aviso?'<div class="pila"><button type="button" class="pri ancho grande-btn" id="inst">📲 Ponerlo en la pantalla</button></div>':
       esIOS?'<ol class="pasos-lista"><li>Abra esta página con <b>Safari</b> (la brújula azul).</li><li>Toque el botón de <b>Compartir</b> (el cuadrado con una flecha hacia arriba ⬆️), abajo.</li><li>Baje y toque <b>«Añadir a pantalla de inicio»</b>.</li><li>Toque <b>«Añadir»</b>, arriba a la derecha.</li></ol>':
       '<ol class="pasos-lista"><li>Abra esta página con <b>Chrome</b>.</li><li>Toque los <b>tres puntitos ⋮</b> de arriba a la derecha.</li><li>Toque <b>«Añadir a pantalla de inicio»</b> o <b>«Instalar aplicación»</b>.</li><li>Toque <b>«Añadir»</b> o <b>«Instalar»</b>.</li></ol>')+
-    '<p class="suave">Además, en Android podrá mandar un mensaje sospechoso directamente a El Rincón: en WhatsApp, mantenga el dedo sobre el mensaje, toque «Compartir» y elija El Rincón.</p>'+
+    '<p class="suave">Además, en Android podrá mandar un mensaje sospechoso directamente a El Rincón: en WhatsApp, abra la foto o captura del mensaje, toque «Compartir» y elija El Rincón: la leerá solo.</p>'+
     '<div class="pila"><a class="btn ancho" href="#familia">← Volver al panel</a></div>',
     luego:function(){if($('inst'))$('inst').onclick=function(){aviso.prompt();aviso.userChoice.then(function(){aviso=null;R.mostrar()})}}};
 };

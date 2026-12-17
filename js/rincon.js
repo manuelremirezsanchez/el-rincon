@@ -394,7 +394,7 @@ var RESULTADO={
   amarillo:{luz:'🟡',t:'Tenga cuidado',                x:'Tiene cosas raras. No pulse nada y pregunte antes.'},
   verde:   {luz:'🟢',t:'No vemos señales de engaño',   x:'Pero si le pide dinero o datos, pregunte antes.'}
 };
-var ultimo={texto:'',remitente:''};
+var ultimo={texto:'',remitente:''};var fotoCompartida=false;
 P.engano=function(){
   var puedePegar=!!(navigator.clipboard&&navigator.clipboard.readText);
   return {volver:'#inicio',html:
@@ -418,8 +418,7 @@ P.engano=function(){
           else $('msg').innerHTML='<p class="aviso">No hay nada copiado. Copie antes el mensaje.</p>';
         }).catch(function(){$('msg').innerHTML='<p class="aviso">Mantenga el dedo en el cuadro blanco y toque «Pegar».</p>'});
       };
-      $('foto').onchange=function(){
-        var f=this.files&&this.files[0];if(!f)return;
+      var leerFoto=function(f){
         $('msg').innerHTML='<p class="bien">📷 Leyendo la foto… La primera vez tarda un poco.</p>';
         var leer=function(){window.Tesseract.recognize(f,'spa').then(function(r){
           var t=(r&&r.data&&r.data.text||'').replace(/\n{2,}/g,'\n').trim();
@@ -430,6 +429,11 @@ P.engano=function(){
         else{var sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=leer;
           sc.onerror=function(){$('msg').innerHTML='<p class="aviso">Ahora no se puede leer la foto. Compruebe que tiene internet.</p>'};document.head.appendChild(sc)}
       };
+      $('foto').onchange=function(){var f=this.files&&this.files[0];if(f)leerFoto(f)};
+      if(fotoCompartida&&window.caches){fotoCompartida=false;
+        caches.open('rincon-compartido').then(function(c){return c.match('foto-compartida').then(function(r){c.delete('foto-compartida');return r&&r.blob()})})
+          .then(function(b){if(b&&b.size)leerFoto(b)}).catch(function(){});
+      }
       $('mirar').onclick=function(){
         ultimo={texto:$('m').value.trim(),remitente:$('r').value.trim()};
         if(!ultimo.texto&&!ultimo.remitente){$('msg').innerHTML='<p class="aviso">Primero pegue el mensaje.</p>';return}
@@ -718,7 +722,9 @@ var mostrar=function(){
 window.addEventListener('hashchange',mostrar);
 (function(){
   var q=new URLSearchParams(location.search),t=[q.get('title'),q.get('text'),q.get('url')].filter(Boolean).join('\n').trim();
-  if(t){ultimo={texto:t.slice(0,4000),remitente:''};history.replaceState(null,'',location.pathname+'#resultado')}
+  /* Con foto compartida: se lee en «¿Este mensaje es un timo?»; solo con texto: se comprueba directamente */
+  if(q.get('foto')){fotoCompartida=true;ultimo={texto:t.slice(0,4000),remitente:''};history.replaceState(null,'',location.pathname+'#engano')}
+  else if(t){ultimo={texto:t.slice(0,4000),remitente:''};history.replaceState(null,'',location.pathname+'#resultado')}
 })();
 
 /* Lo que comparten las otras partes de El Rincón (juegos, prácticas, día a día, familia) */
