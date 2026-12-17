@@ -86,7 +86,7 @@ var FAMILIA=R('\\b(mama|mami|papa|papi|abuel[oa]s?|abu|yay[oa]|hij[oa]|niet[oa]|
 var DINERO=R(['\\b(bizum|transferencia|transfiere(me)?|ingresa(r|me)?|ingreso|euros?|pavos|pelas|pasta|dinero|tarjeta regalo|paysafecard|tarjeta de google play|tarjeta de itunes|recarga(r)?|abona(r)?|abone|tasas?|pago|pagos|pagar|pague|paga(me)?|cobro|cargo de|importe)\\b',
   '\\d+([.,]\\d+)?\\s?(€|eur\\b|euros?\\b|pavos\\b|pelas\\b)','€',
   '\\b(necesito|prestame|dejame|mandame|enviame|pasame|hazme)\\s+(un\\s+)?(\\d+|dinero|pasta|algo de dinero|un bizum|una transferencia)'].join('|'));
-var CLAVES=R('\\b(contrasena|clave|claves|pin|cvv|cvc|codigo|codigos|numero de (la )?tarjeta|datos bancarios|datos de (la|su|tu) tarjeta|fecha de caducidad|iban|coordenadas|firma electronica|verifica(r)? (tu|su) (cuenta|identidad)|confirma(r)? (tus|sus) datos|actualiza(r)? (tus|sus) datos|foto de(l| su| tu) dni|usuario y contrasena)\\b');
+var CLAVES=R('\\b(contrasena|clave|claves|pin|cvv|cvc|codigo|codigos|numero de (la )?tarjeta|datos bancarios|datos de (la|su|tu) tarjeta|fecha de caducidad|iban|coordenadas|firma electronica|(verifica(r)?|verifique) (tu|su) (cuenta|identidad)|(confirma(r)?|confirme) (tus|sus) datos|(actualiza(r)?|actualice) (tus|sus) datos|foto de(l| su| tu) dni|usuario y contrasena)\\b');
 var NUMERO_NUEVO=/(numero nuevo|nuevo numero|movil nuevo|nuevo movil|telefono nuevo|este es mi numero|se me ha (roto|caido|perdido|mojado|estropeado)|he perdido (el|mi) movil|guarda (este|mi) numero|escribeme (a|por) (este|aqui)|borra el (otro|antiguo))/;
 var NO_PUEDE_HABLAR=/(no puedo (hablar|llamar|coger)|no me llames|solo (puedo )?por (mensaje|whatsapp)|el microfono no (me )?funciona)/;
 var SECRETO=/(no se lo (digas|cuentes)|no lo (digas|cuentes|comentes)|no (le )?digas nada|entre tu y yo|confidencial|que no se entere|no cuelgue|no cuelgues|no hable con nadie)/;
@@ -100,16 +100,23 @@ var CONTROL_REMOTO=/\b(anydesk|teamviewer|quicksupport|quick support|rustdesk|su
 var INSTALAR=/\b(descarga(r|te)?|instala(r)?|actualiza(r)?) (esta |la |nuestra |una |el )?(app|aplicacion|programa|archivo)\b/;
 var TECNICO=/(virus|infectad|hackead|soporte tecnico|servicio tecnico de (microsoft|windows|apple)|su (ordenador|equipo|movil) (tiene|esta))/;
 var CODIGO_WHATSAPP=/((codigo|numero).{0,40}(por error|equivocacion|sin querer)|(reenvia|pasa|manda|dime|dimelo|envia)(me)? (el |ese |un )?codigo|codigo de (6|seis) (cifras|digitos)|te (ha|habra) llegado un codigo)/;
-var BIZUM_INVERSO=/((te|le) (he|hemos) (enviado|mandado|hecho|ingresado) (un )?(bizum|dinero|pago|transferencia) por error|por error.{0,30}(bizum|dinero|transferencia)|devuelve(me)?( el)? (bizum|dinero)|acepta(r)? (la )?(solicitud|peticion) de (bizum|pago|dinero))/;
+var BIZUM_INVERSO=/((te|le) (he|hemos) (enviado|mandado|hecho|ingresado) (un |una )?(bizum|dinero|pago|transferencia) por error|por error.{0,30}(bizum|dinero|transferencia)|devuelve(me)?( el)? (bizum|dinero)|acepta(r)? (la )?(solicitud|peticion) de (bizum|pago|dinero))/;
 var BANCO_ALARMA=/(acceso (no autorizado|sospechoso|inusual)|movimiento(s)? (sospechoso|inusual|no reconocido)|compra no reconocida|cargo no reconocido|(cuenta|tarjeta) (ha sido |sera |esta )?(bloquead|suspendid|limitad|desactivad)|nuevo dispositivo|inicio de sesion|operacion (sospechosa|pendiente))/;
 var PAQUETE=/\b(paquete|envio|pedido|entrega|repartidor|aduana)\b/;
 var PAQUETE_PROBLEMA=/(retenid|pendiente|no (se )?ha podido|no hemos podido|direccion (incompleta|incorrecta)|tasas?|aduana|reprogramar|confirme? (la |su )?direccion|intento de entrega|en espera)/;
-var ORGANISMO=/\b(hacienda|agencia tributaria|aeat|dgt|trafico|seguridad social|policia|guardia civil|juzgado|tribunal|ayuntamiento|ministerio)\b/;
-var ORGANISMO_PROBLEMA=/(multa|sancion|reembolso|devolucion|deuda|embargo|citacion|denuncia|expediente|notificacion pendiente|pendiente de pago|irregularidad)/;
+var ORGANISMO=/\b(hacienda|agencia tributaria|aeat|dgt|trafico|seguridad social|policia|guardia civil|juzgado|tribunal|ayuntamiento|ministerio|gobierno|junta|imserso)\b/;
+var ORGANISMO_PROBLEMA=/(multa|sancion|reembolso|devolucion|deuda|embargo|citacion|denuncia|expediente|notificacion pendiente|pendiente de pago|irregularidad|pension|ayuda de|subvencion|cheque|certificado digital)/;
 var SUMINISTRO=/\b(luz|gas|agua|factura|electricidad|fibra|tarifa|endesa|iberdrola|naturgy|repsol|movistar|vodafone|orange|yoigo)\b/;
-var SUMINISTRO_PROBLEMA=/(corte|cortar|impago|descuento|reembolso|devolucion|bajada|subida|tarifa (nueva|especial)|revision del contador|tecnico (ira|pasara))/;
-var SUSCRIPCION=/(suscripcion|membresia|renovacion|renovad|prime|antivirus|norton|mcafee|cuota)/;
+var SUMINISTRO_PROBLEMA=/(corte|cortar|impago|descuento|reembolso|devolucion|bajada|subida|tarifa (nueva|especial)|revision del contador|tecnico (ira|pasara)|bono social)/;
+var SUSCRIPCION=/(almacenamiento|suscripcion|membresia|renovacion|renovad|prime|antivirus|norton|mcafee|cuota)/;
 var SUSCRIPCION_PROBLEMA=/(pago (fallido|rechazado)|no (se )?ha podido (procesar|cobrar)|caducad|actualiz|expirad|cargo)/;
+/* Nuevos de 2026: cuenta segura, recogida en casa, peajes y amor por internet */
+var CUENTA_SEGURA=/(cuenta (segura|de seguridad|protegida)|proteger su dinero|(mover|pasar|traspasar)(lo)? (su dinero )?a (otra|una|esta) cuenta)/;
+var RECOGER_CASA=/((agente|mensajero|tecnico|empleado|companero|policia).{0,40}(recoger|retirar).{0,40}(tarjeta|joyas|dinero|oro|efectivo))/;
+var PEAJE=/\b(peaje|autopista|aparcamiento|zona azul)\b/;
+var PEAJE_PROBLEMA=/(pendiente|recargo|impago|sancion|multa|abon)/;
+var AMOR=/(me he enamorado|amor mio|carino mio|mi amor|te amo|alma gemela)/;
+var AMOR_LEJOS=/(militar|soldado|mision|plataforma petrolifera|\bonu\b|en el extranjero|aduana|billete de avion|gastos de (envio|aduana|viaje))/;
 var VIDEO=/((eres|sales|apareces) tu en (este|el|un) (video|foto)|mira (este|el) video|han (publicado|subido) (una )?(foto|video)|es este tu video)/;
 var CHANTAJE=/((he|hemos) grabado|tengo (fotos|videos) (tuyas|tuyos|suyas|suyos)|tu (webcam|camara)|he hackeado|tengo acceso a tu|paga(r)? en bitcoin)/;
 var COMPRAVENTA=/\b(wallapop|milanuncios|vinted|todocoleccion)\b/;
@@ -142,6 +149,9 @@ var TIPOS={
   alquiler:  ['un timo de alquiler','Nunca pague una fianza sin ver el piso y conocer al dueño.'],
   suscripcion:['un falso aviso de pago de una suscripción','Entre usted en la aplicación oficial para mirarlo, nunca desde el enlace.'],
   tienda:    ['un falso aviso de una tienda','Entre usted en la aplicación oficial de la tienda para mirarlo.'],
+  puerta:    ['el timo del falso agente que va a su casa','Nadie de la Policía ni del banco va a su casa a recoger tarjetas, joyas ni dinero. No abra y llame al 091.'],
+  peaje:     ['un falso aviso de peaje o aparcamiento','No pulse el enlace. Los peajes y multas de verdad no se pagan desde un SMS.'],
+  romance:   ['el timo del amor por internet','Si alguien a quien solo conoce por mensajes le pide dinero, es un engaño, por mucho cariño que diga.'],
   desconocido:['un desconocido que empieza a hablarle','Tenga cuidado: muchos engaños empiezan con un «hola» amable.']
 };
 
@@ -215,6 +225,10 @@ var analizar=function(texto,remitente,opciones){
   if(hay(SUSCRIPCION)&&hay(SUSCRIPCION_PROBLEMA))anotar(2,'Dice que ha fallado el pago de una suscripción.','suscripcion');
   if(hay(COMPRAVENTA)&&hay(COMPRAVENTA_PROBLEMA))anotar(2,'Le quiere sacar de la aplicación de compraventa o le manda enlaces para cobrar.','compraventa');
   if(hay(ALQUILER)&&hay(ALQUILER_PROBLEMA))anotar(3,'Pide dinero por un piso antes de verlo.','alquiler');
+  if(hay(CUENTA_SEGURA))anotar(3,'Le pide pasar su dinero a otra cuenta «segura». Ningún banco hace eso.','banco');
+  if(hay(RECOGER_CASA))anotar(3,'Dice que alguien irá a su casa a recoger su tarjeta, joyas o dinero.','puerta');
+  if(hay(PEAJE)&&hay(PEAJE_PROBLEMA))anotar(2,'Dice que tiene un peaje o un aparcamiento sin pagar.','peaje');
+  if(hay(AMOR)&&hay(AMOR_LEJOS))anotar(3,'Le habla de amor y a la vez de dinero o de viajes. Es un engaño muy conocido.','romance');
   if(hay(DESCONOCIDO))anotar(1,'Parece un desconocido que empieza a hablarle sin motivo.','desconocido');
 
   /* --- Señales generales --- */

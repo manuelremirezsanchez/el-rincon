@@ -119,7 +119,12 @@ RINCON.enganos = [
  ['Papá, estoy en un apuro y no puedo hablar. Necesito 600 € hoy para una factura',true,'Prisa, dinero y «no puedo hablar»: llame a su hijo al número de siempre.'],
  ['Netflix: su suscripción se ha cancelado. Actualice su tarjeta aquí',true,'Es una imitación. Entre usted en la aplicación, nunca por el enlace.'],
  ['¿Quedamos el jueves para el paseo? Salimos a las 10:30.',false,'Una cita entre amigos.'],
- ['Hola, ¿eres Carmen? Me han dado este número. Soy un ingeniero en el extranjero…',true,'Desconocidos muy amables que acaban pidiendo dinero. No conteste.']
+ ['Hola, ¿eres Carmen? Me han dado este número. Soy un ingeniero en el extranjero…',true,'Desconocidos muy amables que acaban pidiendo dinero. No conteste.'],
+ ['Le llamamos de su banco. Para proteger sus ahorros, páselos a esta cuenta segura',true,'Ningún banco le pide mover su dinero a otra cuenta. Cuelgue y llame usted a su oficina.'],
+ ['Policía: un agente pasará esta tarde por su casa a recoger su tarjeta y sus joyas',true,'La Policía nunca va a casa a recoger tarjetas ni joyas. No abra y llame al 091.'],
+ ['Tiene un peaje sin pagar de 2,40 €. Evite la multa pagando en este enlace',true,'Los peajes y las multas no se pagan desde un SMS con enlace.'],
+ ['Me he enamorado de usted. Soy militar en el extranjero y necesito dinero para el viaje',true,'Alguien que solo conoce por mensajes y le pide dinero le está engañando.'],
+ ['La farmacia le avisa: ya tiene preparada su receta. Puede pasar a recogerla',false,'Es un aviso normal: no pide dinero, datos ni pulsar enlaces.'],
 ];
 
 RINCON.sopa = [
