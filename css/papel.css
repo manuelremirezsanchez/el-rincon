@@ -202,3 +202,7 @@ html[data-tema=f][data-sec=miel]{--o:var(--miel);--oc:var(--miel-c)}
 [data-tema=f] details.por-que[open] summary{margin-bottom:8px}
 [data-tema=f] details.por-que ul{margin:0 0 16px}
 body:has(.radio-barra) .sig-fijo{bottom:72px} /* que no lo tape la barra de la radio */
+
+/* Juegos de preguntas: al contestar, la buena en verde y las demás en rojo (17/12/2026, pedido por Manuel) */
+html[data-tema=f] .op.acierto{background:#cdeed5;border-color:#1d7a45;color:#0c4d27}
+html[data-tema=f] .op.fallo{background:#fbd9dd;border-color:#c8102e;color:#7a0d1e}

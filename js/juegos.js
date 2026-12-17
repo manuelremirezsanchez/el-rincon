@@ -105,7 +105,7 @@ var pantallaPregunta=function(titulo,volver){
       $('ops').onclick=function(e){
         var b=e.target.closest('[data-k]');if(!b||ronda.resp!=null)return;
         var k=+b.dataset.k,ok=k===q.c;ronda.resp=k;if(ok)ronda.bien++;
-        $('ops').querySelectorAll('.op').forEach(function(x,i){x.disabled=true;if(i===q.c)x.classList.add('acierto');else if(i===k)x.classList.add('fallo')});
+        $('ops').querySelectorAll('.op').forEach(function(x,i){x.disabled=true;if(i===q.c)x.classList.add('acierto');else x.classList.add('fallo');if(i===k)x.classList.add('elegida')});
         var ult=ronda.i===tot-1;
         $('res').innerHTML='<div class="'+(ok?'bien':'aviso')+' grande-res"><b>'+(ok?'✅ ¡Muy bien!':'Casi…')+'</b> '+esc(q.e||'')+'</div>'+
           '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">'+(ult?'Terminar ✓':'Siguiente →')+'</button></div>';
