@@ -256,3 +256,26 @@ html[data-tema=f] .b-boton{padding:0;border:0;background:none;box-shadow:none;mi
 .carta-b.gana{outline:4px solid #1d7a45;outline-offset:2px}
 .b-boton:not(:disabled):active .carta-b{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
 @media (max-height:650px){.b-mesa{min-height:100px;padding:4px}.en-mesa .carta-b{width:58px}.carta-b.mini{width:34px}.en-mesa small{font-size:.62em}.en-mesa .carta-b .cb-nom{display:none}.b-mano .carta-b{max-width:80px}.b-msg{min-height:0;font-size:.92em}.brisca{gap:6px}.b-rival{min-height:36px}.dorso-b{width:24px;height:34px}}
+
+/* Dominó (17/12/2026): fichas con puntos, las que se pueden poner resaltadas */
+.domino{display:flex;flex-direction:column;gap:10px}
+.d-rival{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.d-dorsos{display:flex;gap:3px;flex-wrap:wrap;max-width:60%}
+.dorso-d{width:12px;height:24px;border:2px solid var(--ink);border-radius:3px;background:#4a6074}
+.d-rival small{font-weight:700;color:var(--mute);font-size:.78em}
+.d-mesa{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:3px;min-height:90px;padding:10px;border:2px dashed var(--line);border-radius:16px;background:#e9dfcb}
+.ficha{display:block;width:44px;height:auto}
+.ficha.horiz{width:62px}
+.ficha rect{fill:#fffdf7;stroke:var(--ink);stroke-width:1.6}
+.ficha path{stroke:var(--ink);stroke-width:1.2}
+.ficha circle{fill:var(--ink)}
+.ficha.punta rect{fill:#fff3c4;stroke-width:2.2}
+.d-puntas{margin:0;text-align:center;font-weight:700}
+.d-puntas b{font-family:var(--titulo);font-size:1.5em;padding:0 2px}
+.d-mano{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+html[data-tema=f] .d-boton{padding:6px;margin:0;min-height:0;border:2px solid var(--line);border-radius:10px;background:transparent;box-shadow:none;opacity:.45}
+html[data-tema=f] .d-boton.vale{opacity:1;border-color:var(--ink);background:var(--ficha);box-shadow:3px 3px 0 var(--ink)}
+html[data-tema=f] .d-boton.elegida{outline:4px solid #1d7a45;outline-offset:2px}
+.d-boton .ficha{width:54px}
+.d-lados .btn{font-size:.9em;line-height:1.2}
+@media (max-height:650px){.ficha.horiz{width:50px}.d-boton .ficha{width:44px}.d-mesa{min-height:70px;padding:6px}.domino{gap:6px}}

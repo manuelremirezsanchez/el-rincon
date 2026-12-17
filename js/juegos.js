@@ -1,4 +1,4 @@
-/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes, Adivina la palabra, Cuentas de la compra y Brisca.
+/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes, Adivina la palabra, Cuentas de la compra, Brisca y Dominó.
    También la planta que crece con las estrellas y lo que se desbloquea con ellas. */
 (function(){
 'use strict';
@@ -20,6 +20,7 @@ var siguientePlanta=function(n){for(var i=0;i<PLANTA.length;i++)if(PLANTA[i].min
 /* Los juegos y cuándo se abren (con estrellas, que se ganan jugando o aprendiendo) */
 var JUEGOS=[
   {id:'brisca',  t:'Brisca',x:'Contra el móvil, como en el bar',ico:'🂡',g:'baraja',col:'ciruela',c:'#8e3b7a',abre:0},
+  {id:'domino',  t:'Dominó',x:'Contra el móvil, fichas grandes',ico:'🁫',g:'domino',col:'pizarra',c:'#4a6074',abre:0},
   {id:'refranes',t:'Refranes',x:'Termine el refrán',ico:'💬',g:'refranes',col:'terra',c:'#c2410c',abre:0},
   {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',g:'jugar',col:'azul',c:'#2a6bc0',abre:0},
   {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',g:'engano',col:'miel',c:'#c8102e',abre:0},
@@ -303,6 +304,101 @@ P.brisca=function(){
     }};
 };
 window.addEventListener('hashchange',function(){if(B&&location.hash!=='#brisca')B.terminada=true});
+
+/* ---------- Dominó contra el móvil (17/12/2026) ----------
+   28 fichas, 7 para cada uno y el resto al pozo. Empieza quien tenga el doble más alto (se pone solo).
+   Si no puede poner, roba del pozo; si está vacío, pasa. Gana quien se quede sin fichas;
+   si se cierra (nadie puede), gana quien sume menos puntos. El móvil suelta primero las fichas que más suman. */
+var PUNTOS_PIPS={0:[],1:[[1,1]],2:[[0,0],[2,2]],3:[[0,0],[1,1],[2,2]],4:[[0,0],[2,0],[0,2],[2,2]],5:[[0,0],[2,0],[1,1],[0,2],[2,2]],6:[[0,0],[0,1],[0,2],[2,0],[2,1],[2,2]]};
+var mitad=function(n,ox,oy){return PUNTOS_PIPS[n].map(function(q){return '<circle cx="'+(ox+4+q[0]*6)+'" cy="'+(oy+4+q[1]*6)+'" r="1.9"/>'}).join('')};
+var ficha=function(f,horiz,extra){
+  var a=f[0],b=f[1];
+  return horiz?
+    '<svg class="ficha horiz'+(extra||'')+'" viewBox="0 0 40 20" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="38" height="18" rx="3"/><path d="M20 3v14"/>'+mitad(a,2,2)+mitad(b,22,2)+'</svg>':
+    '<svg class="ficha'+(extra||'')+'" viewBox="0 0 20 40" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="18" height="38" rx="3"/><path d="M3 20h14"/>'+mitad(a,2,2)+mitad(b,2,22)+'</svg>';
+};
+var NUM_NOMBRE=['blanca','uno','dos','tres','cuatro','cinco','seis'];
+var nombreFicha=function(f){return f[0]===f[1]?(f[0]===0?'la blanca doble':'el '+NUM_NOMBRE[f[0]]+' doble'):'la ficha de '+NUM_NOMBRE[f[0]]+' y '+NUM_NOMBRE[f[1]]};
+var DM=null;
+var sumaF=function(l){return l.reduce(function(t,f){return t+f[0]+f[1]},0)};
+var extremos=function(){return [DM.mesa[0][0],DM.mesa[DM.mesa.length-1][1]]};
+var cabe=function(f){if(!DM.mesa.length)return true;var e=extremos();return f.indexOf(e[0])>=0||f.indexOf(e[1])>=0};
+var poner=function(f,lado){ /* lado: 'i' izquierda, 'd' derecha */
+  var e=extremos();
+  if(lado==='i'){DM.mesa.unshift(f[1]===e[0]?[f[0],f[1]]:[f[1],f[0]])}
+  else{DM.mesa.push(f[0]===e[1]?[f[0],f[1]]:[f[1],f[0]])}
+};
+var ladosPosibles=function(f){var e=extremos(),l=[];if(f.indexOf(e[0])>=0)l.push('i');if(f.indexOf(e[1])>=0)l.push('d');return l};
+var nuevoDomino=function(){
+  var t=[];for(var a=0;a<=6;a++)for(var b=a;b<=6;b++)t.push([a,b]);t=barajar(t);
+  var d={y:t.splice(0,7),m:t.splice(0,7),pozo:t,mesa:[],pasa:0,bloq:false,id:Math.random(),elige:null};
+  /* Sale el doble más alto (si nadie tiene dobles, la ficha que más suma) */
+  var mejor=null,quien=null;
+  ['y','m'].forEach(function(q){d[q].forEach(function(f){var v=(f[0]===f[1]?100:0)+f[0]+f[1];if(!mejor||v>mejor.v){mejor={f:f,v:v};quien=q}})});
+  d[quien].splice(d[quien].indexOf(mejor.f),1);d.mesa.push(mejor.f);
+  d.turno=quien==='y'?'m':'y';
+  d.msg=(quien==='y'?'Usted tenía':'El móvil tenía')+' '+nombreFicha(mejor.f)+' y ya está en la mesa. '+(quien==='y'?'Ahora juega el móvil.':'Le toca a usted.');
+  return d;
+};
+var pintaDomino=function(){if(location.hash!=='#domino'||!DM)return;var v=P.domino();R.app.innerHTML=v.html;v.luego()};
+var luegoD=function(f,ms){var id=DM.id;setTimeout(function(){if(DM&&DM.id===id&&location.hash==='#domino')f()},ms)};
+var acabarDomino=function(){
+  var gana=!DM.y.length?'y':!DM.m.length?'m':sumaF(DM.y)<sumaF(DM.m)?'y':sumaF(DM.m)<sumaF(DM.y)?'m':null;
+  var t=!DM.y.length?'¡Se ha quedado sin fichas! Ha ganado usted.':!DM.m.length?'El móvil se ha quedado sin fichas. ¡La próxima es suya!':
+    'El juego se ha cerrado. Usted suma '+sumaF(DM.y)+' y el móvil '+sumaF(DM.m)+'. '+(gana==='y'?'Gana usted, que suma menos.':gana==='m'?'Gana el móvil, que suma menos.':'Empate.');
+  DM.terminada=true;terminar('domino',gana==='y'?1:0,1,t);
+};
+var siguienteTurno=function(quien){
+  if(!DM.y.length||!DM.m.length||DM.pasa>=2){acabarDomino();return}
+  DM.turno=quien;
+  if(quien==='m'){DM.bloq=true;pintaDomino();luegoD(juegaMovilD,1000)}
+  else{DM.bloq=false;pintaDomino()}
+};
+var juegaMovilD=function(){
+  var robadas=0;
+  while(!DM.m.some(cabe)&&DM.pozo.length){DM.m.push(DM.pozo.shift());robadas++}
+  var pos=DM.m.filter(cabe).sort(function(a,b){return (b[0]+b[1])-(a[0]+a[1])});
+  var antes=robadas?'El móvil ha robado '+(robadas===1?'una ficha':robadas+' fichas')+'. ':'';
+  if(!pos.length){DM.pasa++;DM.msg=antes+'El móvil no puede poner y pasa. Le toca a usted.';siguienteTurno('y');return}
+  var f=pos[0],l=ladosPosibles(f);DM.m.splice(DM.m.indexOf(f),1);
+  /* Si cabe por los dos lados, lo pone donde deja peor al jugador (al azar, para no complicar) */
+  poner(f,l[Math.floor(Math.random()*l.length)]);DM.pasa=0;
+  DM.msg=antes+'El móvil pone '+nombreFicha(f)+'. Le toca a usted.';
+  siguienteTurno('y');
+};
+P.domino=function(){
+  if(!DM||DM.terminada){DM=nuevoDomino();if(DM.turno==='m'){DM.bloq=true;luegoD(juegaMovilD,1400)}}
+  var e=extremos(),miTurno=DM.turno==='y'&&!DM.bloq,puede=DM.y.some(cabe);
+  var mano=DM.y.slice().sort(function(a,b){return (a[0]+a[1])-(b[0]+b[1])});
+  var dorsos='';for(var i=0;i<DM.m.length;i++)dorsos+='<span class="dorso-d"></span>';
+  return {volver:'#jugar',html:
+    '<div class="domino">'+
+    '<div class="d-rival"><span class="sr">El móvil tiene '+DM.m.length+' fichas.</span><span class="d-dorsos">'+dorsos+'</span><small>Móvil: '+DM.m.length+' fichas · Pozo: '+DM.pozo.length+'</small></div>'+
+    '<div class="d-mesa" aria-label="La mesa">'+DM.mesa.map(function(f,i){return ficha(f,true,i===0||i===DM.mesa.length-1?' punta':'')}).join('')+'</div>'+
+    '<p class="d-puntas">Puede poner un <b>'+e[0]+'</b>'+(e[1]!==e[0]?' o un <b>'+e[1]+'</b>':'')+'</p>'+
+    '<p class="b-msg" aria-live="polite">'+esc(DM.msg)+'</p>'+
+    (DM.elige?'<div class="dos d-lados"><button type="button" class="btn" data-lado="i">A la izquierda<br>(con el '+e[0]+')</button><button type="button" class="btn" data-lado="d">A la derecha<br>(con el '+e[1]+')</button></div>':'')+
+    (miTurno&&!puede?'<div class="pila"><button type="button" class="pri ancho grande-btn" id="robar">'+(DM.pozo.length?'No puedo poner: robar una ficha':'No puedo poner: pasar')+'</button></div>':'')+
+    '<div class="d-mano" id="dmano">'+mano.map(function(f){var k=DM.y.indexOf(f),ok=miTurno&&cabe(f);
+      return '<button type="button" class="d-boton'+(ok?' vale':'')+(DM.elige===f?' elegida':'')+'" data-k="'+k+'" aria-label="'+esc(nombreFicha(f))+(ok?', se puede poner':'')+'"'+(ok?'':' disabled')+'>'+ficha(f,false)+'</button>'}).join('')+'</div>'+
+    '</div>'+
+    '<details class="porque"><summary>¿Cómo se juega?</summary><p>Ponga una ficha que tenga el mismo número que una de las puntas de la mesa. Si no puede, robe del pozo; si el pozo está vacío, pase.</p><p>Gana quien se quede antes sin fichas. Si nadie puede poner, gana quien sume menos puntos.</p></details>',
+    luego:function(){
+      $('dmano').onclick=function(ev){
+        var bt=ev.target.closest('[data-k]');if(!bt||bt.disabled||DM.bloq||DM.turno!=='y')return;
+        var f=DM.y[+bt.dataset.k],l=ladosPosibles(f);
+        if(l.length===2&&extremos()[0]!==extremos()[1]){DM.elige=f;DM.msg='Esta ficha cabe por los dos lados. ¿Dónde la pone?';pintaDomino();return}
+        ponerYo(f,l[0]);
+      };
+      document.querySelectorAll('[data-lado]').forEach(function(b){b.onclick=function(){var f=DM.elige;DM.elige=null;ponerYo(f,b.dataset.lado)}});
+      if($('robar'))$('robar').onclick=function(){
+        if(DM.pozo.length){var f=DM.pozo.shift();DM.y.push(f);DM.msg='Ha robado '+nombreFicha(f)+'.'+(cabe(f)?' ¡Esa sí cabe!':'');pintaDomino()}
+        else{DM.pasa++;DM.msg='Usted pasa.';siguienteTurno('m')}
+      };
+    }};
+};
+var ponerYo=function(f,lado){DM.y.splice(DM.y.indexOf(f),1);poner(f,lado);DM.pasa=0;DM.msg='Ha puesto '+nombreFicha(f)+'.';siguienteTurno('m')};
+window.addEventListener('hashchange',function(){if(DM&&location.hash!=='#domino')DM.terminada=true});
 
 /* ---------- Parejas ---------- */
 var DIBUJOS=['🍎','🌻','🐱','⚽','🎸','🚗','🏠','☕','🐟','🍇','🌙','🎂'];
