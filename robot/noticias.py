@@ -140,30 +140,57 @@ def es_local(url):
     u = url.lower()
     return any(t in u for t in LOCALES)
 
-def suena(url):
-    """Escucha unos segundos: devuelve True si llega sonido y la emisora no dice ser de una región o ciudad."""
+# Palabras que pueden ir en el nombre de una emisora nacional sin delatar una ciudad
+GENERICAS = {'radio', 'cadena', 'directo', 'vivo', 'en', 'online', 'stream', 'espana', 'nacional', 'oficial', 'emisora',
+             'live', 'fm', 'am', 'de', 'la', 'el', 'y', 'mp3', 'aac', 'high', 'low', 'main', 'rne', 'rtve', 'spain', 'es'}
+
+def nombre_raro(icy, permitidas):
+    """La palabra del nombre (icy-name) que sobra: una ciudad o algo que no es el nombre de la cadena.
+    Así cae «Cadena 100 Benidorm» aunque Benidorm no esté en ninguna lista."""
+    junto = ''.join(sorted(permitidas, key=len))
+    for t in normal(icy):
+        if t.isdigit() or t in GENERICAS or t in permitidas:
+            continue
+        if len(t) <= 3 or t in junto or any(t in p or p in t for p in permitidas if len(p) > 3):
+            continue  # trozos de nombres mal escritos por la emisora («cla sica», «radiomarca»)
+        return t
+    return None
+
+def suena(url, permitidas):
+    """Escucha unos segundos: True si llega sonido y el nombre que dice la emisora es solo el de la cadena."""
     try:
         r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'ElRincon/1.0', 'Icy-MetaData': '1'}), timeout=12)
         tipo = (r.headers.get('content-type') or '').lower()
-        nombre = ' '.join(normal((r.headers.get('icy-name') or '') + ' ' + (r.headers.get('icy-description') or '')))
+        icy = r.headers.get('icy-name') or ''
         datos = r.read(16000)
+        final = r.geturl()
         r.close()
     except Exception as e:
-        print('  ✗ no suena', url[:80], e)
+        print('  ✗ no suena', url[:90], str(e)[:80])
         return False
-    if any(t in nombre for t in REGIONES) or es_local(r.geturl()):
-        print('  ✗ es local:', nombre, url[:80])
+    nombre = ' '.join(normal(icy))
+    raro = nombre_raro(icy, permitidas)
+    if any(t in nombre for t in REGIONES) or es_local(final) or raro:
+        print('  ✗ es local o desconocida:', repr(icy), '(sobra «%s»)' % raro if raro else '', url[:90])
         return False
     ok = len(datos) >= 8000 and ('audio' in tipo or 'mpeg' in tipo or 'aac' in tipo or 'ogg' in tipo)
-    print('  ' + ('✓' if ok else '✗'), tipo, nombre, url[:80])
+    print('  ' + ('✓' if ok else '✗ no es sonido'), tipo, repr(icy), url[:90])
     return ok
 
 def radios():
-    lista = re.findall(r"id:'([^']+)',\s*t:'[^']*',\s*buscar:'([^']+)'", (RAIZ / 'datos' / 'vida.js').read_text(encoding='utf-8'))
+    texto = (RAIZ / 'datos' / 'vida.js').read_text(encoding='utf-8')
+    lista = re.findall(r"id:'([^']+)',\s*t:'([^']*)',\s*buscar:'([^']+)'[^\n]*?urls:\[([^\]]*)\]", texto)
     salida = {}
-    for ident, nombres in lista:
-        urls = []
+    for ident, titulo, nombres, fijas in lista:
+        permitidas = set(normal(titulo + ' ' + nombres.replace('|', ' ')))
+        print('radio', ident, '· direcciones fijas:')
+        # 1.º las direcciones fijas de datos/vida.js (las oficiales), comprobadas una a una
+        urls = [u for u in re.findall(r"'([^']+)'", fijas) if suena(u, permitidas)]
+        # 2.º si faltan, las del listado público radio-browser, solo con el nombre EXACTO
+        print('radio', ident, '· listado público:')
         for nombre in nombres.split('|'):
+            if len(urls) >= 3:
+                break
             for servidor in ('https://all.api.radio-browser.info', 'https://de2.api.radio-browser.info', 'https://nl1.api.radio-browser.info', 'https://at1.api.radio-browser.info'):
                 try:
                     q = urllib.parse.urlencode({'name': nombre, 'countrycode': 'ES', 'hidebroken': 'true', 'order': 'votes', 'reverse': 'true', 'limit': 20})
@@ -173,20 +200,16 @@ def radios():
                     continue
                 buscado = normal(nombre)
                 for d in datos:
-                    n = normal(d.get('name', ''))
-                    # Solo la emisora con ese nombre EXACTO: «COPE Tenerife» o «SER Madrid» no valen,
-                    # porque a la hora de comer ponen las noticias de su ciudad (pasó con COPE Canarias en Logroño)
-                    if n == buscado and not d.get('hls') and d.get('url_resolved', '').startswith('https://') and not es_local(d.get('url_resolved', '')):
-                        if d['url_resolved'] not in urls and suena(d['url_resolved']):
-                            urls.append(d['url_resolved'])
+                    u = d.get('url_resolved', '')
+                    # «COPE Tenerife» o «SER Madrid» no valen: a la hora de comer dan las noticias de su ciudad
+                    if normal(d.get('name', '')) == buscado and not d.get('hls') and u.startswith('https://') and not es_local(u) and u not in urls and suena(u, permitidas):
+                        urls.append(u)
                     if len(urls) >= 3:
                         break
                 break
-            if len(urls) >= 3:
-                break
         if urls:
             salida[ident] = urls[:3]
-        print('radio', ident, len(urls))
+        print('radio', ident, '→', len(urls), 'que suenan')
     return salida
 
 def main():

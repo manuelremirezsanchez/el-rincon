@@ -4,12 +4,8 @@
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
   ],
-  "cien": [
-   "https://str1.mediatelekom.net/proxy/cadena100/stream"
-  ],
   "marca": [
-   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb",
-   "https://sonic.mediatelekom.net/9316/stream"
+   "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb"
   ]
  }
 }

@@ -105,7 +105,8 @@ var ponerRadio=function(r,aviso){
     return audio.play().catch(function(){return probar(urls,i+1)});
   };
   cargarDirecciones().then(function(d){
-    var urls=(r.urls||[]).concat(d[r.id]||[]).filter(function(u){return !esLocal(u)});
+    /* Primero las que el robot ha escuchado esta mañana; si no hay, las oficiales de datos/vida.js */
+    var urls=(d[r.id]||[]).concat((r.urls||[]).filter(function(u){return (d[r.id]||[]).indexOf(u)<0})).filter(function(u){return !esLocal(u)});
     return probar(urls,0).catch(function(){return buscarEmisora(r).then(function(u){return probar(u,0)})});
   }).then(function(){sonando=r;st.set('ultimaRadio',r.id);barraRadio();aviso('');if(location.hash==='#radio')R.mostrar()})
     .catch(function(){aviso('<p class="nota-ayuda">📶 Ahora no se puede poner '+esc(r.t)+'. Pruebe otra emisora o más tarde.</p>')});
