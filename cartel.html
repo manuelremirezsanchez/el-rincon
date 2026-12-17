@@ -4,53 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El Rincón · Cartel para imprimir</title>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Nunito:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,800;9..144,900&display=swap" rel="stylesheet">
+<!-- Cartel y hoja para nietos, con el mismo estilo «papel y tinta» de la web (actualizado el 17/12/2026) -->
 <style>
  @page{size:A4;margin:12mm}
- body{margin:0;font:20px/1.4 "Atkinson Hyperlegible",Arial,sans-serif;color:#151515;background:#eee}
- .hoja{background:#fff;max-width:186mm;margin:20px auto;padding:14mm;box-sizing:border-box;page-break-after:always;border-radius:8px}
- h1,h2{font-family:Nunito,Arial,sans-serif;font-weight:900;margin:0;line-height:1.1}
- h1{font-size:64px;color:#214431}
- .fila img{border-radius:22%}
- .sub{font-size:30px;margin:8px 0 22px}
- .fila{display:flex;gap:24px;align-items:center}
- .qr{width:260px;height:260px;flex:none;border:6px solid #2a6bc0;border-radius:18px}
- ul{font-size:26px;padding-left:0;list-style:none}
- li{margin:10px 0}
- .pie{margin-top:22px;font-size:22px;background:#fff6d1;border-radius:14px;padding:14px 18px}
- .url{font-weight:700;color:#2a6bc0;word-break:break-all}
- ol li{margin:12px 0;font-size:22px}
- .boton{display:block;text-align:center;margin:20px auto;max-width:186mm;font:700 22px Arial;padding:14px;border-radius:14px;background:#2a6bc0;color:#fff;border:0;cursor:pointer}
- @media print{body{background:#fff}.hoja{margin:0;border-radius:0;padding:0;max-width:none}.boton{display:none}}
- @media (max-width:600px){h1{font-size:40px}.fila{flex-direction:column}.sub{font-size:22px}ul{font-size:20px}}
+ :root{--papel:#f5eee1;--ficha:#fcf8f0;--tinta:#1f1b16;--suave:#4f463d;--linea:#d6c7ae}
+ *{box-sizing:border-box}
+ body{margin:0;font:20px/1.4 "Atkinson Hyperlegible",Arial,sans-serif;color:var(--tinta);background:#e4dccd;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .hoja{background:var(--papel);max-width:186mm;margin:20px auto;padding:13mm;page-break-after:always;border-radius:8px}
+ .hoja:last-of-type{page-break-after:auto}
+ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:900;margin:0;line-height:1.05;letter-spacing:-.01em}
+ h1{font-size:68px}
+ h2{font-size:38px;margin-bottom:6px}
+ .cab{display:flex;gap:22px;align-items:center;margin-bottom:22px}
+ .cab img{border-radius:22%;border:3px solid var(--tinta)}
+ .sub{font-size:28px;margin:6px 0 0;color:var(--suave)}
+ .fila{display:flex;gap:26px;align-items:center}
+ .qr{width:250px;height:250px;flex:none;background:#fff;padding:10px;border:3px solid var(--tinta);border-radius:16px;box-shadow:5px 5px 0 var(--tinta)}
+ ul{font-size:25px;padding:0;margin:0;list-style:none}
+ li{display:flex;align-items:center;gap:14px;margin:12px 0;line-height:1.2}
+ .p{flex:none;width:26px;height:26px;border-radius:50%;border:3px solid var(--tinta)}
+ .verde{background:#2e8b45}.terra{background:#c4532a}.azul{background:#1d74bf}.miel{background:#b37a07}.naranja{background:#c45f0e}.rosa{background:#c2306a}
+ .pie{margin-top:24px;font-size:22px;background:var(--ficha);border:3px solid var(--tinta);border-radius:14px;padding:14px 18px;box-shadow:4px 4px 0 var(--tinta)}
+ .url{font-weight:700;word-break:break-all;text-decoration:underline}
+ ol{padding-left:1.3em;margin:14px 0 0}
+ ol li{display:list-item;margin:14px 0;font-size:22px;line-height:1.35}
+ ol li::marker{font-family:Fraunces,Georgia,serif;font-weight:900}
+ .consejo{margin-top:20px;font-size:22px;background:#f9d985;border:3px solid var(--tinta);border-radius:14px;padding:14px 18px}
+ .nota{font-size:19px;color:var(--suave);margin-top:18px}
+ .boton{display:block;text-align:center;margin:20px auto;max-width:186mm;font:700 22px "Atkinson Hyperlegible",Arial,sans-serif;padding:14px;border-radius:14px;background:var(--tinta);color:#fff;border:0;cursor:pointer}
+ @media print{body{background:var(--papel)}.hoja{margin:0;border-radius:0;padding:0;max-width:none}.boton{display:none}
+  .cartel h1{font-size:88px}.cartel .sub{font-size:34px}.cartel .cab{margin-bottom:26px}.cartel .cab img{width:130px;height:130px}
+  .cartel .fila{flex-direction:column;align-items:center;gap:24px}.cartel .qr{width:290px;height:290px}.cartel ul{font-size:30px}.cartel li{margin:11px 0}.cartel .p{width:32px;height:32px}.cartel .pie{font-size:24px;margin-top:26px}}
+ @media (max-width:600px){h1{font-size:44px}h2{font-size:28px}.fila,.cab{flex-direction:column;align-items:flex-start}.sub{font-size:21px}ul{font-size:20px}.qr{width:200px;height:200px}}
 </style>
 </head>
 <body>
-<button class="boton" onclick="print()">🖨️ Imprimir el cartel y la hoja para nietos</button>
-<section class="hoja">
- <div class="fila"><img src="img/icono/512.png" alt="" width="110" height="110"><div><h1>El Rincón</h1><p class="sub">La web fácil para las personas mayores</p></div></div>
+<button class="boton" onclick="print()">Imprimir el cartel y la hoja para nietos</button>
+
+<section class="hoja cartel">
+ <div class="cab"><img src="img/icono/512.png" alt="" width="110" height="110"><div><h1>El Rincón</h1><p class="sub">La página de inicio para las personas mayores</p></div></div>
  <div class="fila">
   <img class="qr" src="img/qr.png" alt="Código QR de El Rincón">
   <ul>
-   <li>🎲 Juegos: refranes, parejas, sopa de letras</li>
-   <li>📞 Llamar a la familia con un botón</li>
-   <li>📱 Aprender a usar el móvil, poco a poco</li>
-   <li>🔍 Comprobar si un mensaje es un engaño</li>
-   <li>📻 Radio, noticias y el tiempo</li>
+   <li><span class="p verde"></span>Llamar a la familia con un botón</li>
+   <li><span class="p terra"></span>Juegos: refranes, parejas, sopa de letras</li>
+   <li><span class="p azul"></span>Clases del móvil de 3 minutos</li>
+   <li><span class="p miel"></span>Le dice si un mensaje es un timo</li>
+   <li><span class="p naranja"></span>Radio, noticias y el tiempo</li>
+   <li><span class="p rosa"></span>Le recuerda las pastillas y las citas</li>
   </ul>
  </div>
- <p class="pie"><b>Gratis y sin anuncios.</b> Abra la cámara del móvil y apunte al cuadrado.<br>O escriba: <span class="url">manuelremirezsanchez.github.io/el-rincon</span></p>
+ <p class="pie"><b>Gratis, sin anuncios y sin registrarse.</b> Abra la cámara del móvil y apunte al cuadrado.<br>O escriba: <span class="url">manuelremirezsanchez.github.io/el-rincon</span></p>
 </section>
+
 <section class="hoja">
- <h2 style="font-size:40px;color:#2a6bc0">Para los nietos: instale El Rincón a su abuelo en 2 minutos</h2>
+ <h2>Para los nietos</h2>
+ <p class="sub" style="margin-top:0">Prepare El Rincón a su abuelo o abuela en 5 minutos</p>
  <ol>
-  <li>Abra en el móvil de su abuelo: <span class="url">manuelremirezsanchez.github.io/el-rincon</span> (o apunte con la cámara al QR del otro lado).</li>
-  <li>Toque <b>«Sí, estoy acompañado»</b> y conteste las 5 preguntas: su nombre, lo que le gusta, su gente de confianza, el tamaño de letra y el estilo.</li>
-  <li>Abajo del inicio, toque <b>«¿Le está ayudando un familiar?»</b>. Ahí puede dejarle un mensaje cariñoso, poner fotos de la familia, apuntar cumpleaños, pastillas y citas, y su pueblo para el tiempo.</li>
-  <li>En el mismo panel, toque <b>«Ponerlo como una app»</b> para que tenga el dibujo de El Rincón en la pantalla.</li>
-  <li>¿Lo prefiere preparar desde su móvil? En el panel, <b>«Pasar a otro móvil»</b> le da un enlace para mandárselo por WhatsApp.</li>
+  <li>En el móvil de su abuelo, abra <span class="url">manuelremirezsanchez.github.io/el-rincon</span> o apunte con la cámara al cuadrado del cartel.</li>
+  <li>Toque <b>«Sí, alguien me ayuda»</b> y conteste 4 cosas: su nombre, lo que le gusta, su gente de confianza y el tamaño de la letra.</li>
+  <li>Abajo del inicio, toque <b>«¿Le ayuda un familiar? Que toque aquí»</b>. Ahí puede dejarle un mensaje, poner fotos de la familia, apuntar cumpleaños, pastillas y citas, y su pueblo para el tiempo.</li>
+  <li>En ese mismo panel, toque <b>«Ponerlo como una app»</b>: El Rincón quedará en su pantalla como una aplicación más.</li>
+  <li>¿Prefiere prepararlo desde su propio móvil? En el panel, <b>«Pasar a otro móvil»</b> le da un enlace para mandárselo por WhatsApp.</li>
  </ol>
- <p class="pie">Todo se guarda solo en el móvil de su abuelo. No hay que registrarse ni dar datos. El Rincón nunca pide datos del banco.</p>
+ <p class="consejo"><b>Enséñele una sola cosa:</b> si le llega un mensaje raro, que lo copie y lo pegue en «¿Este mensaje es un timo?». En Android también puede abrir la foto del mensaje, tocar «Compartir» y elegir El Rincón. Y que, ante la duda, le llame a usted.</p>
+ <p class="nota">Todo se guarda solo en el móvil de su abuelo. No hay que registrarse ni dar datos. El Rincón nunca pide datos del banco.</p>
 </section>
 </body>
 </html>
