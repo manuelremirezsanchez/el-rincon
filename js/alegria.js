@@ -75,7 +75,7 @@ var vestirInicio=function(){
     cab.classList.add('con-foto');
     document.documentElement.classList.add('foto-arriba');
     cab.style.backgroundImage='linear-gradient(rgba(0,0,0,'+osc.split(',')[0]+'),rgba(0,0,0,'+osc.split(',')[1]+')),url("'+f.f+'")';
-    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">'+esc(f.lugar||'')+(f.autor?' · Foto: '+esc(f.autor)+(f.web?' ('+esc(f.web)+')':''):(f.web?' · Foto: '+esc(f.web):''))+'</small>');
+    if(!cab.querySelector('.foto-pie'))cab.insertAdjacentHTML('beforeend','<small class="foto-pie">'+esc([f.lugar,'Foto: '+(f.autor?f.autor+(f.web?' ('+f.web+')':''):(f.web||''))].filter(Boolean).join(' · '))+'</small>');
     return;
   }
   if(tema==='f')return; /* sin foto, el estilo papel no lleva dibujos de cielo */
