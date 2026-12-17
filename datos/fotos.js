@@ -18,7 +18,22 @@ RINCON.fotosInicio=[
   {f:'img/fondo/malaga.jpg', lugar:'Málaga', autor:'Willian Justen de Vasconcellos', web:'Unsplash'},
   {f:'img/fondo/calle-iglesia.jpg', autor:'Andrea Huls Pareja', web:'Unsplash'},
   {f:'img/fondo/plaza-soportales.jpg', autor:'José Antonio Otegui Auzmendi', web:'Pexels'},
-  {f:'img/fondo/rio.jpg', autor:'Juanma Martínez', web:'Pexels'}
+  {f:'img/fondo/rio.jpg', autor:'Juanma Martínez', web:'Pexels'},
+  /* 17/12/2026, segundo lote de Manuel (descartadas 3 repetidas: otra Plaza Mayor, otra Alhambra y otra vista de Madrid) */
+  {f:'img/fondo/calle-soleada.jpg', autor:'Alex Vasey', web:'Unsplash'},
+  {f:'img/fondo/madrid-palacio-real.jpg', lugar:'Madrid', autor:'Alexander Awerin', web:'Unsplash'},
+  {f:'img/fondo/alicante-castillo.jpg', lugar:'Alicante', autor:'Dean Milenkovic', web:'Unsplash'},
+  {f:'img/fondo/cala.jpg', autor:'Drew Dizzy Graham', web:'Unsplash'},
+  {f:'img/fondo/madrid-plaza-mayor.jpg', lugar:'Madrid', autor:'Eduardo Rodríguez', web:'Unsplash'},
+  {f:'img/fondo/barcelona.jpg', lugar:'Barcelona', autor:'Enes', web:'Unsplash'},
+  {f:'img/fondo/toledo.jpg', lugar:'Toledo', autor:'Greta Schölderle Møller', web:'Unsplash'},
+  {f:'img/fondo/sevilla-giralda.jpg', lugar:'Sevilla', autor:'Henrique Ferreira', web:'Unsplash'},
+  {f:'img/fondo/montanas.jpg', autor:'Javier Rincón', web:'Unsplash'},
+  {f:'img/fondo/sevilla-plaza-espana.jpg', lugar:'Sevilla', autor:'Joan Oger', web:'Unsplash'},
+  {f:'img/fondo/naranjos.jpg', autor:'Jonny James', web:'Unsplash'},
+  {f:'img/fondo/granada-alhambra.jpg', lugar:'Granada', autor:'Jorge Fernández Salas', web:'Unsplash'},
+  {f:'img/fondo/calle-estrecha.jpg', autor:'M R', web:'Unsplash'},
+  {f:'img/fondo/cudillero.jpg', lugar:'Cudillero (Asturias)', autor:'Miguel Ángel Sanz', web:'Unsplash'}
 ];
 /* Foto de la pantalla de bienvenida (la primera vez) */
 RINCON.fotoBienvenida={f:'img/fondo/manos.jpg', web:'Unsplash'};
