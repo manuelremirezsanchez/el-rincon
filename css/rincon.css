@@ -342,6 +342,7 @@ a.marcador{text-decoration:none}
 .radio-barra a{color:#fff;font-weight:700;text-decoration:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .radio-barra button{min-height:52px;background:#fff;color:#111;border:0;font-size:1em;padding:6px 14px}
 body:has(.radio-barra) main{padding-bottom:90px}
+body.con-radio main{padding-bottom:90px}
 .secciones{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
 .seccion{flex-direction:column;gap:6px;min-height:110px;background:var(--card);border-width:2px;border-color:var(--line);text-align:center}
 .seccion span{font-size:2em;line-height:1}
@@ -403,6 +404,7 @@ html.contraste .suave{color:#000}
 /* El botón de seguir siempre a la vista, pegado abajo */
 .pila.fija{position:sticky;bottom:0;z-index:6;background:var(--bg);margin:20px calc(-1*max(4vw,14px)) 0;padding:12px max(4vw,14px) calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 14px -10px #0003}
 body:has(.radio-barra) .pila.fija{bottom:70px}
+body.con-radio .pila.fija{bottom:70px}
 /* Dibujos que no tapan el texto */
 .btn .ico{flex:none}
 .movil .ico{font-size:1.6em;width:1.3em;text-align:center}

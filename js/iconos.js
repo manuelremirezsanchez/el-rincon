@@ -57,7 +57,9 @@ var EMOJI={'🔁':'repetir','🔄':'repetir','🔀':'repetir','📲':'mandar','�
   '📰':'noticias','📻':'radio','📡':'radio','🔶':'radio','💯':'radio','⚽':'balon','🌻':'flor','🌼':'flor','🎭':'musica','🎶':'musica','🎵':'musica','🎻':'musica','🎸':'musica','❓':'ayuda','🆘':'ayuda'};
 var NO_TOCAR='.s-movil,.parejas,.caras,.planta-grande,[data-m=iphone] .ico,script,style,svg';
 var SOLO_TEXTO={TEXTAREA:1,INPUT:1,OPTION:1,TITLE:1};
-var RE=/[\u{1F1E6}-\u{1F1FF}]{2}\s?|\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*\uFE0F?\s?/gu;
+/* Se construye con new RegExp para que un móvil antiguo que no lo entienda no rompa nada: se queda con los emojis */
+var RE,BANDERA;
+try{RE=new RegExp('[\\u{1F1E6}-\\u{1F1FF}]{2}\\s?|\\p{Extended_Pictographic}(?:\\uFE0F|\\u200D\\p{Extended_Pictographic})*\\uFE0F?\\s?','gu');BANDERA=new RegExp('^[\\u{1F1E6}-\\u{1F1FF}]','u')}catch(e){return}
 var dibujo=function(n){var s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','ico-btn');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('aria-hidden','true');s.setAttribute('focusable','false');s.innerHTML=DIB[n];return s};
 var limpiarTexto=function(t){
   var el=t.parentElement;if(!el||el.closest(NO_TOCAR))return;
@@ -66,7 +68,7 @@ var limpiarTexto=function(t){
   var frag=document.createDocumentFragment(),ult=0,m;
   while((m=RE.exec(v))){
     if(m.index>ult)frag.appendChild(document.createTextNode(v.slice(ult,m.index)));
-    var base=m[0].replace(/[\uFE0F\s]/g,'').split('\u200D')[0],n=/^[\u{1F1E6}-\u{1F1FF}]/u.test(base)?'sitio':EMOJI[base];
+    var base=m[0].replace(/[\uFE0F\s]/g,'').split('\u200D')[0],n=BANDERA.test(base)?'sitio':EMOJI[base];
     if(n)frag.appendChild(dibujo(n));
     ult=m.index+m[0].length;
   }

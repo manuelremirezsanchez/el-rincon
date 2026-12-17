@@ -90,6 +90,8 @@ var buscarEmisora=function(r,k){
 };
 var barraRadio=function(){
   var b=$('radio-barra');
+  /* Clase en <body> para móviles antiguos que no entienden body:has(.radio-barra) */
+  document.body.classList.toggle('con-radio',!!sonando);
   if(!sonando){if(b)b.remove();return}
   if(!b){b=document.createElement('div');b.id='radio-barra';b.className='radio-barra';document.body.appendChild(b)}
   b.innerHTML='<a href="#radio">📻 '+esc(sonando.t)+'</a><button type="button" id="radio-parar">⏹ Parar</button>';

@@ -381,7 +381,7 @@ P.llamar=function(){
   return {volver:'#inicio',html:
     '<h1>¿A quién llama?</h1>'+
     '<div class="llamadas">'+cfg.personas.map(function(p){
-      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'" aria-label="Llamar a '+esc(p.n)+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span>'+esc(p.n)+'<small class="numero">'+esc(bonito(p.t))+'</small></span></a>'+
+      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span><span class="sr">Llamar a </span>'+esc(p.n)+'<small class="numero">'+esc(bonito(p.t))+'</small></span></a>'+
         (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-whatsapp" xlink:href="#g-whatsapp"/></svg></span><small>WhatsApp</small></a>':'')+'</div>'}).join('')+
     '</div>'+
     '<a class="emergencia" href="tel:112"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};

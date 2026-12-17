@@ -74,6 +74,9 @@ Conclusión: hay demasiadas cosas a la vez y le pide aprender algo nuevo. La ayu
 ## Pruebas con mayores
 Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU móvil, sin explicarle nada, observando qué pulsa. Preguntarle también si alguna vez le han intentado engañar.
 
+## Repaso de errores (17/12/2026)
+Todas las pantallas en 7 aparatos imitados (iPhone SE, iPhone 15, Galaxy, Pixel, Android 320, iPad, ordenador), con letra «Muy grande», más caminos completos (alta, timo, clase, noticias, juegos) y axe en 48 pantallas y a mitad de partida: 0 fallos. Arreglado: emojis→dibujos con new RegExp en try (móviles antiguos), «Llamar a» y triunfo como texto escondido (`.sr`) en vez de aria-label, huecos de Adivina la palabra, contraste del aviso de pastilla (#b0441c), `body.con-radio` como reserva de `:has()` (en reglas separadas), alto de reserva de las cartas sin aspect-ratio. Solo hay Chrome en la nube: Safari y Firefox de verdad no se han probado.
+
 ## Forma de trabajar desde el 14/12/2026
 Manuel pidió varias veces «ignora el CLAUDE.md» para que mandaran sus mensajes y las skills: lo que pida en el momento manda sobre estos apuntes. Estos apuntes siguen sirviendo para saber cómo está hecha la web. Pruebas de pantallas: `node pruebas/pantallas.js` (con la web servida en el puerto 8765). Lo pendiente está en docs/para-manana.md.
 

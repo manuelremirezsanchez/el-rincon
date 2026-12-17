@@ -191,7 +191,7 @@ P.palabra=function(){
     '<p class="paso">Adivina la palabra · '+(A.i+1)+' de '+A.ps.length+'</p>'+
     '<div class="barra-progreso"><span style="width:'+Math.round(A.i/A.ps.length*100)+'%"></span></div>'+
     '<div class="adivina-cab">'+flor(6-fallos)+'<p class="pista"><small>Pista</small>'+esc(p[1])+'</p></div>'+
-    '<p class="huecos" aria-label="'+(acabada?esc(p[0]):'Palabra de '+letras.length+' letras')+'">'+letras.map(function(l){var v=acabada||A.usadas.indexOf(sinTilde(l))>=0;return '<span class="hueco'+(v?' vista':'')+(perdida&&A.usadas.indexOf(sinTilde(l))<0?' falta':'')+'">'+(v?esc(l):'')+'</span>'}).join('')+'</p>'+
+    '<p class="huecos"><span class="sr">'+(acabada?esc(p[0]):'Palabra de '+letras.length+' letras')+'</span>'+letras.map(function(l){var v=acabada||A.usadas.indexOf(sinTilde(l))>=0;return '<span aria-hidden="true" class="hueco'+(v?' vista':'')+(perdida&&A.usadas.indexOf(sinTilde(l))<0?' falta':'')+'">'+(v?esc(l):'')+'</span>'}).join('')+'</p>'+
     (acabada?
       '<div class="'+(hecha?'bien':'aviso')+' grande-res"><b>'+(hecha?'¡Muy bien!':'Casi…')+'</b> Era «'+esc(p[0].charAt(0)+p[0].slice(1).toLowerCase())+'».</div>'+
       '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">'+(ult?'Terminar':'Siguiente palabra')+'</button></div>':
@@ -291,7 +291,7 @@ P.brisca=function(){
     '<div class="b-rival"><span class="sr">El móvil tiene '+B.m.length+' cartas.</span>'+dorsos+'<small>'+(B.mazo.length?'Quedan '+B.mazo.length+' en el mazo':'Ya no quedan en el mazo')+'</small></div>'+
     '<div class="b-mesa">'+(mesa||'<p class="suave">La mesa</p>')+'</div>'+
     '<p class="b-msg" aria-live="polite">'+esc(B.msg)+'</p>'+
-    '<div class="b-mano" id="mano">'+B.y.map(function(c,i){return '<button type="button" class="b-boton" data-i="'+i+'" aria-label="'+esc(nombreCarta(c))+(esTri(c)?', triunfo':'')+'"'+(B.bloq||B.turno!=='y'?' disabled':'')+'>'+carta(c,esTri(c)?' es-tri':'')+'</button>'}).join('')+'</div>'+
+    '<div class="b-mano" id="mano">'+B.y.map(function(c,i){return '<button type="button" class="b-boton" data-i="'+i+'"'+(B.bloq||B.turno!=='y'?' disabled':'')+'>'+carta(c,esTri(c)?' es-tri':'')+(esTri(c)?'<span class="sr">, es triunfo</span>':'')+'</button>'}).join('')+'</div>'+
     '</div>'+
     '<details class="porque"><summary>¿Cómo se juega?</summary><p>Cada uno echa una carta. Se lleva la baza la más alta del palo que salió primero, o un triunfo. No hace falta seguir el palo.</p><p>Valen: As 11, Tres 10, Rey 4, Caballo 3, Sota 2. Las demás, nada. Gana quien pase de 60 puntos.</p></details>',
     luego:function(){
