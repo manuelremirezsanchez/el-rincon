@@ -1,4 +1,4 @@
-/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes, Adivina la palabra y Cuentas de la compra.
+/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes, Adivina la palabra, Cuentas de la compra y Brisca.
    También la planta que crece con las estrellas y lo que se desbloquea con ellas. */
 (function(){
 'use strict';
@@ -19,6 +19,7 @@ var siguientePlanta=function(n){for(var i=0;i<PLANTA.length;i++)if(PLANTA[i].min
 
 /* Los juegos y cuándo se abren (con estrellas, que se ganan jugando o aprendiendo) */
 var JUEGOS=[
+  {id:'brisca',  t:'Brisca',x:'Contra el móvil, como en el bar',ico:'🂡',g:'baraja',col:'ciruela',c:'#8e3b7a',abre:0},
   {id:'refranes',t:'Refranes',x:'Termine el refrán',ico:'💬',g:'refranes',col:'terra',c:'#c2410c',abre:0},
   {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',g:'jugar',col:'azul',c:'#2a6bc0',abre:0},
   {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',g:'engano',col:'miel',c:'#c8102e',abre:0},
@@ -208,6 +209,100 @@ P.palabra=function(){
     }};
 };
 window.addEventListener('hashchange',function(){if(adivina&&location.hash!=='#palabra')adivina.terminada=true});
+
+/* ---------- Brisca contra el móvil (17/12/2026) ----------
+   Reglas de dos jugadores: 40 cartas, 3 en la mano, triunfo boca arriba (es la última carta que se roba).
+   No hay que seguir el palo. Gana la baza la carta más alta del palo que salió, o un triunfo.
+   Puntos: As 11, Tres 10, Rey 4, Caballo 3, Sota 2. Gana quien pase de 60. El móvil juega sencillo. */
+var PALOS=['oros','copas','espadas','bastos'];
+var NUMS=[1,2,3,4,5,6,7,10,11,12];
+var ORDEN_B=[2,4,5,6,7,10,11,12,3,1]; /* de menos a más fuerte */
+var PUNTOS_B={1:11,3:10,12:4,11:3,10:2};
+var NOMBRE_B={1:'As',2:'Dos',3:'Tres',4:'Cuatro',5:'Cinco',6:'Seis',7:'Siete',10:'Sota',11:'Caballo',12:'Rey'};
+var pts=function(c){return PUNTOS_B[c.n]||0};
+var fuerza=function(c){return ORDEN_B.indexOf(c.n)};
+var nombreCarta=function(c){return (c.n===10?'la ':'el ')+NOMBRE_B[c.n].toLowerCase()+' de '+c.p};
+var DIBUJO_PALO={
+  oros:'<circle cx="20" cy="20" r="14" fill="#e0a722" stroke="#1f1b16" stroke-width="2.5"/><circle cx="20" cy="20" r="8" fill="none" stroke="#1f1b16" stroke-width="2"/><circle cx="20" cy="20" r="2.5" fill="#1f1b16"/>',
+  copas:'<path d="M9 7h22c0 9-4 14-11 15-7-1-11-6-11-15z" fill="#c8102e" stroke="#1f1b16" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 22v8M13 34h14" stroke="#1f1b16" stroke-width="3" stroke-linecap="round"/><path d="M15 31h10l1 3H14z" fill="#c8102e" stroke="#1f1b16" stroke-width="2" stroke-linejoin="round"/>',
+  espadas:'<path d="M20 3l3.5 5v19h-7V8z" fill="#7fb2e0" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/><path d="M11 27h18" stroke="#1d74bf" stroke-width="4" stroke-linecap="round"/><path d="M20 29v6" stroke="#1f1b16" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="37" r="2" fill="#1d74bf"/>',
+  bastos:'<path d="M15 36c-1-9 1-20 4-31 2-1 5-1 6 1-1 11-2 21-4 30z" fill="#4f9a3c" stroke="#1f1b16" stroke-width="2.2" stroke-linejoin="round"/><circle cx="20" cy="13" r="2" fill="#1f1b16"/><circle cx="19" cy="22" r="2" fill="#1f1b16"/><circle cx="18.5" cy="30" r="2" fill="#1f1b16"/>'
+};
+var palo=function(p){return '<svg class="cb-palo" viewBox="0 0 40 40" aria-hidden="true">'+DIBUJO_PALO[p]+'</svg>'};
+var carta=function(c,extra){return '<span class="carta-b palo-'+c.p+(extra||'')+'"><span class="cb-num">'+c.n+'</span>'+palo(c.p)+'<span class="cb-nom">'+NOMBRE_B[c.n]+'<br>de '+c.p+'</span></span>'};
+var B=null;
+var nuevaBrisca=function(){
+  var m=[];PALOS.forEach(function(p){NUMS.forEach(function(n){m.push({p:p,n:n})})});m=barajar(m);
+  var b={mazo:m,y:m.splice(0,3),m:m.splice(0,3),mesa:[],py:0,pm:0,turno:'y',bloq:false,msg:'Le toca a usted. Toque una carta para echarla.',id:Math.random()};
+  b.triunfo=b.mazo.shift();b.mazo.push(b.triunfo);
+  return b;
+};
+var esTri=function(c){return c.p===B.triunfo.p};
+/* ¿Gana la segunda carta a la primera? */
+var ganaSegunda=function(c1,c2){if(c1.p===c2.p)return fuerza(c2)>fuerza(c1);return esTri(c2)};
+var coste=function(c){return (esTri(c)?20:0)+pts(c)+fuerza(c)/100};
+var menor=function(l){return l.slice().sort(function(a,b){return coste(a)-coste(b)})[0]};
+var eligeMovil=function(){
+  var mano=B.m;
+  if(!B.mesa.length)return menor(mano);
+  var L=B.mesa[0].c,gan=mano.filter(function(c){return ganaSegunda(L,c)});
+  var mismo=gan.filter(function(c){return c.p===L.p&&!esTri(c)});
+  if(mismo.length)return menor(mismo);
+  if(gan.length&&pts(L)>=10)return menor(gan);
+  if(gan.length&&pts(L)>=3&&B.mazo.length<8)return menor(gan);
+  return menor(mano);
+};
+var pintaBrisca=function(){if(location.hash!=='#brisca'||!B)return;var v=P.brisca();R.app.innerHTML=v.html;v.luego()};
+var luegoB=function(f,ms){var id=B.id;setTimeout(function(){if(B&&B.id===id&&location.hash==='#brisca')f()},ms)};
+var echar=function(quien,c){var mano=B[quien];mano.splice(mano.indexOf(c),1);B.mesa.push({q:quien,c:c})};
+var juegaMovil=function(){
+  var c=eligeMovil();echar('m',c);
+  B.msg='El móvil echa '+nombreCarta(c)+'.';
+  if(B.mesa.length===1){B.turno='y';B.bloq=false;B.msg+=' Le toca a usted.'}
+  pintaBrisca();
+  if(B.mesa.length===2)luegoB(resolver,1100);
+};
+var resolver=function(){
+  var a=B.mesa[0],b=B.mesa[1],gana=ganaSegunda(a.c,b.c)?b.q:a.q,n=pts(a.c)+pts(b.c);
+  if(gana==='y')B.py+=n;else B.pm+=n;
+  B.msg=(gana==='y'?'¡Se la lleva usted!':'Se la lleva el móvil.')+(n?' '+n+' puntos.':' Sin puntos.');
+  B.ganaBaza=gana;pintaBrisca();
+  luegoB(function(){
+    B.mesa=[];B.ganaBaza=null;
+    if(B.mazo.length){var o=gana==='y'?'m':'y';B[gana].push(B.mazo.shift());B[o].push(B.mazo.shift())}
+    if(!B.y.length&&!B.m.length){
+      var t=B.py>60?'Ha ganado usted: '+B.py+' a '+B.pm+'.':B.pm>60?'Ha ganado el móvil: '+B.pm+' a '+B.py+'. ¡La próxima es suya!':'Empate a 60.';
+      B.terminada=true;terminar('brisca',B.py>60?1:0,1,t);return;
+    }
+    B.turno=gana;
+    if(gana==='m'){B.bloq=true;B.msg='Sale el móvil…';pintaBrisca();luegoB(juegaMovil,900)}
+    else{B.bloq=false;B.msg='Sale usted. Toque una carta.';pintaBrisca()}
+  },1900);
+};
+P.brisca=function(){
+  if(!B||B.terminada)B=nuevaBrisca();
+  var dorsos='';for(var i=0;i<B.m.length;i++)dorsos+='<span class="dorso-b"></span>';
+  var mesa=B.mesa.map(function(x){return '<div class="en-mesa"><small>'+(x.q==='y'?'Usted':'El móvil')+'</small>'+carta(x.c,B.ganaBaza&&B.ganaBaza===x.q?' gana':'')+'</div>'}).join('');
+  return {volver:'#jugar',html:
+    '<div class="brisca">'+
+    '<div class="b-arriba"><div class="b-tri">'+carta(B.triunfo,' mini')+'<p>Triunfo<b>'+B.triunfo.p+'</b></p></div>'+
+      '<div class="b-marcador"><p>Usted <b>'+B.py+'</b></p><p>Móvil <b>'+B.pm+'</b></p></div></div>'+
+    '<div class="b-rival"><span class="sr">El móvil tiene '+B.m.length+' cartas.</span>'+dorsos+'<small>'+(B.mazo.length?'Quedan '+B.mazo.length+' en el mazo':'Ya no quedan en el mazo')+'</small></div>'+
+    '<div class="b-mesa">'+(mesa||'<p class="suave">La mesa</p>')+'</div>'+
+    '<p class="b-msg" aria-live="polite">'+esc(B.msg)+'</p>'+
+    '<div class="b-mano" id="mano">'+B.y.map(function(c,i){return '<button type="button" class="b-boton" data-i="'+i+'" aria-label="'+esc(nombreCarta(c))+(esTri(c)?', triunfo':'')+'"'+(B.bloq||B.turno!=='y'?' disabled':'')+'>'+carta(c,esTri(c)?' es-tri':'')+'</button>'}).join('')+'</div>'+
+    '</div>'+
+    '<details class="porque"><summary>¿Cómo se juega?</summary><p>Cada uno echa una carta. Se lleva la baza la más alta del palo que salió primero, o un triunfo. No hace falta seguir el palo.</p><p>Valen: As 11, Tres 10, Rey 4, Caballo 3, Sota 2. Las demás, nada. Gana quien pase de 60 puntos.</p></details>',
+    luego:function(){
+      $('mano').onclick=function(e){
+        var bt=e.target.closest('[data-i]');if(!bt||B.bloq||B.turno!=='y')return;
+        var c=B.y[+bt.dataset.i];B.bloq=true;echar('y',c);
+        if(B.mesa.length===1){B.msg='Ha echado '+nombreCarta(c)+'. Piensa el móvil…';B.turno='m';pintaBrisca();luegoB(juegaMovil,900)}
+        else{B.msg='Ha echado '+nombreCarta(c)+'.';pintaBrisca();luegoB(resolver,700)}
+      };
+    }};
+};
+window.addEventListener('hashchange',function(){if(B&&location.hash!=='#brisca')B.terminada=true});
 
 /* ---------- Parejas ---------- */
 var DIBUJOS=['🍎','🌻','🐱','⚽','🎸','🚗','🏠','☕','🐟','🍇','🌙','🎂'];
