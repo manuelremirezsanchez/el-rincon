@@ -137,3 +137,54 @@ RINCON.sopa = [
  {t:'El huerto',ico:'🥕',p:['TOMATE','LECHUGA','PATATA','CEBOLLA','AJO','PIMIENTO','HABAS','COL']},
  {t:'Las fiestas',ico:'🎉',p:['BAILE','MUSICA','VERBENA','TOROS','PROCESION','COHETES','CHARANGA','FERIA']}
 ];
+
+/* Adivina la palabra (17/12/2026): [palabra, pista]. Palabras de siempre, sin trampas. */
+RINCON.palabras = [
+ ['UVAS','Se comen doce en Nochevieja'],
+ ['PAELLA','Arroz con cosas, en paellera, los domingos'],
+ ['BRISCA','Juego de cartas con triunfo'],
+ ['GAZPACHO','Sopa fría de tomate para el verano'],
+ ['BOTIJO','Mantiene el agua fresquita sin nevera'],
+ ['TURRÓN','Dulce de almendra de Navidad'],
+ ['CHURROS','Se mojan en chocolate'],
+ ['MERCADO','Donde se compra la fruta y el pescado'],
+ ['ABANICO','Da aire en verano'],
+ ['BUFANDA','Se pone en el cuello cuando hace frío'],
+ ['CAMPANA','Suena en la torre de la iglesia'],
+ ['VERBENA','Fiesta con baile en la plaza'],
+ ['ACEITUNA','Se toma con el aperitivo'],
+ ['BIGOTE','Pelo encima de la boca'],
+ ['DOMINÓ','Juego de fichas con puntos'],
+ ['CARTERO','Trae las cartas a casa'],
+ ['TORTILLA','De patatas, con o sin cebolla'],
+ ['GALLINA','Pone huevos en el corral'],
+ ['ALCALDE','Manda en el ayuntamiento'],
+ ['MOCHILA','Bolsa que se lleva a la espalda'],
+ ['ZAPATILLA','Calzado cómodo para estar en casa'],
+ ['PERIÓDICO','Trae las noticias en papel'],
+ ['GUITARRA','Instrumento de seis cuerdas'],
+ ['MANZANA','Fruta roja o verde'],
+ ['TIJERAS','Sirven para cortar papel o tela'],
+ ['PARAGUAS','Se abre cuando llueve'],
+ ['CASTAÑAS','Se asan en otoño'],
+ ['ROSQUILLA','Dulce redondo con un agujero'],
+ ['BALCÓN','Para asomarse a la calle'],
+ ['ESCOBA','Para barrer el suelo'],
+ ['PUCHERO','Cocido a fuego lento'],
+ ['HUERTO','Donde se plantan tomates y lechugas'],
+ ['RELOJ','Dice la hora'],
+ ['BICICLETA','Tiene dos ruedas y pedales'],
+ ['MARIPOSA','Insecto con alas de colores'],
+ ['SARDINA','Pescado pequeño que se asa en verano'],
+ ['ROMERÍA','Fiesta en el campo con la Virgen o el santo'],
+ ['PANADERO','Hace el pan cada mañana'],
+ ['ACORDEÓN','Instrumento que se abre y se cierra'],
+ ['MANTEL','Se pone en la mesa para comer']
+];
+
+/* Cuentas de la compra (17/12/2026): precios redondos y sencillos.
+   kilos: [cosa en plural, euros el kilo]. cosas: [cosa con «un/una», euros]. */
+RINCON.compra = {
+ kilos: [['naranjas',1.5],['tomates',2],['patatas',1],['manzanas',2.5],['plátanos',2],['peras',3],['cebollas',1.5],['cerezas',5],['uvas',3],['judías verdes',4]],
+ cosas: [['una barra de pan',1],['una docena de huevos',2.5],['un litro de leche',1],['un melón',3.5],['una lechuga',1],['un paquete de café',4],['una botella de aceite',8],['un queso',6],['una bolsa de magdalenas',2],['un periódico',2]]
+};

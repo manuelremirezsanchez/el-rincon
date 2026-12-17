@@ -5,7 +5,7 @@
    Uso: servir la web (python3 -m http.server 8765) y luego: node pruebas/pantallas.js */
 const {chromium}=require('playwright');
 const U='http://localhost:8765/index.html';
-const PANTALLAS=['bienvenida','inicio','mas','jugar','refranes','parejas','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','avisos-editar','alarma','lupa','planta','familia'];
+const PANTALLAS=['bienvenida','inicio','mas','jugar','refranes','parejas','palabra','cuentas','llamar','engano','aprender','noticias','radio','tiempo','recuerdos','avisos','avisos-editar','alarma','lupa','planta','familia'];
 const CFG={nombre:'Carmen',gustos:['llamar','jugar','aprender','engano'],personas:[{n:'Manuel',t:'600 112 233'},{n:'Lucía',t:'611 222 333'}],fs:26,tema:'f',movil:'android'};
 (async()=>{
   const b=await chromium.launch();let fallos=0;

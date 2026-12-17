@@ -206,3 +206,20 @@ body:has(.radio-barra) .sig-fijo{bottom:72px} /* que no lo tape la barra de la r
 /* Juegos de preguntas: al contestar, la buena en verde y las demás en rojo (17/12/2026, pedido por Manuel) */
 html[data-tema=f] .op.acierto{background:#cdeed5;border-color:#1d7a45;color:#0c4d27}
 html[data-tema=f] .op.fallo{background:#fbd9dd;border-color:#c8102e;color:#7a0d1e}
+
+/* Adivina la palabra (17/12/2026) */
+.adivina-cab{display:flex;align-items:center;gap:14px;margin:14px 0 6px}
+.flor{width:84px;height:84px;flex:none}
+.petalo{fill:var(--turquesa);stroke:var(--ink);stroke-width:2}
+.petalo.caido{fill:none;stroke:var(--line);stroke-dasharray:3 3}
+.centro-flor{fill:#f2b705;stroke:var(--ink);stroke-width:2}
+.pista{margin:0;font-family:var(--titulo);font-weight:800;font-size:1.15em;line-height:1.2}
+.pista small{display:block;font-family:inherit;font-size:.62em;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.huecos{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:18px 0 10px}
+.hueco{width:clamp(28px,9vw,44px);height:clamp(38px,12vw,54px);border-bottom:4px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;font-size:clamp(1.3em,6vw,1.8em)}
+.hueco.falta{color:#c8102e}
+.teclado{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin:10px 0 20px}
+.tecla{min-height:52px;padding:0;font:800 1.15em var(--titulo);background:var(--ficha);color:var(--ink);border:2px solid var(--ink);border-radius:10px;box-shadow:2px 2px 0 var(--ink)}
+.tecla.acierto{background:#cdeed5;border-color:#1d7a45;color:#0c4d27;box-shadow:none}
+.tecla.fallo{background:#fbd9dd;border-color:#c8102e;color:#7a0d1e;box-shadow:none;text-decoration:line-through}
+.tecla:disabled{opacity:1}

@@ -1,4 +1,4 @@
-/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras y Preguntas de antes.
+/* El Rincón — Juegos: Refranes, Parejas, ¿Engaño o no?, Sopa de letras, Preguntas de antes, Adivina la palabra y Cuentas de la compra.
    También la planta que crece con las estrellas y lo que se desbloquea con ellas. */
 (function(){
 'use strict';
@@ -23,7 +23,9 @@ var JUEGOS=[
   {id:'parejas', t:'Parejas', x:'Encuentre las dos iguales',ico:'🃏',g:'jugar',col:'azul',c:'#2a6bc0',abre:0},
   {id:'engano-juego',t:'¿Engaño o no?',x:'Adivine si es un engaño',ico:'🕵️',g:'engano',col:'miel',c:'#c8102e',abre:0},
   {id:'sopa',    t:'Sopa de letras',x:'Busque las palabras',ico:'🔤',g:'sopa',col:'verde',c:'#1f7a42',abre:10},
-  {id:'epoca',   t:'Preguntas de antes',x:'¿Se acuerda de…?',ico:'📻',g:'radio',col:'lavanda',c:'#6b4fb3',abre:20}
+  {id:'epoca',   t:'Preguntas de antes',x:'¿Se acuerda de…?',ico:'📻',g:'radio',col:'lavanda',c:'#6b4fb3',abre:20},
+  {id:'palabra', t:'Adivina la palabra',x:'Letra a letra, con una pista',ico:'🔤',g:'palabra',col:'turquesa',c:'#13827c',abre:15},
+  {id:'cuentas', t:'Cuentas de la compra',x:'¿Cuánto es todo?',ico:'🧺',g:'cesta',col:'naranja',c:'#c45f0e',abre:25}
 ];
 R.planta=planta;R.JUEGOS=JUEGOS;
 
@@ -146,8 +148,66 @@ P['engano-juego']=function(){
   }
   return pantallaPregunta('¿Engaño o no?');
 };
+/* Cuentas de la compra: 5 cuentas sencillas (multiplicar, sumar y la vuelta) */
+var euros=function(n){n=Math.round(n*100)/100;return (n%1?n.toFixed(2).replace('.',','):String(n))+' €'};
+var cuenta=function(tipo){
+  var C=D.compra||{kilos:[],cosas:[]},q,r,e;
+  if(tipo===0){var k=barajar(C.kilos)[0],n=2+Math.floor(Math.random()*3);
+    q='¿Cuánto cuestan '+n+' kilos de '+k[0]+', a '+euros(k[1])+' el kilo?';r=n*k[1];e=n+' × '+euros(k[1])+' = '+euros(r)+'.'}
+  else if(tipo===1){var c=barajar(C.cosas).slice(0,2);
+    q='Compra '+c[0][0]+' ('+euros(c[0][1])+') y '+c[1][0]+' ('+euros(c[1][1])+'). ¿Cuánto es todo?';r=c[0][1]+c[1][1];e=euros(c[0][1])+' + '+euros(c[1][1])+' = '+euros(r)+'.'}
+  else{var o=barajar(C.cosas.filter(function(x){return x[1]<10}))[0],b=o[1]<5?5:10;
+    q='Compra '+o[0]+' de '+euros(o[1])+' y paga con un billete de '+b+' €. ¿Cuánto le devuelven?';r=b-o[1];e=b+' € − '+euros(o[1])+' = '+euros(r)+'.'}
+  var malas=barajar([r+0.5,r-0.5,r+1,r-1,r+2].filter(function(x){return x>0})).slice(0,2);
+  var ops=barajar([r].concat(malas));
+  return {q:q,o:ops.map(euros),c:ops.indexOf(r),e:e};
+};
+P.cuentas=function(){
+  if(!ronda||ronda.juego!=='cuentas'||ronda.terminada)empezarRonda('cuentas',barajar([0,0,1,1,2]).map(cuenta));
+  return pantallaPregunta('Cuentas de la compra');
+};
+
 /* Al salir de una partida a medias se empieza de nuevo la próxima vez */
 window.addEventListener('hashchange',function(){if(ronda&&location.hash!=='#'+ronda.juego)ronda.terminada=true});
+
+/* ---------- Adivina la palabra: 3 palabras con pista; cada fallo quita un pétalo a la flor (6 pétalos) ---------- */
+var sinTilde=function(l){return l.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/N\u0303/g,'Ñ')};
+var TECLAS='ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'.split('');
+var adivina=null;
+var flor=function(quedan){
+  var o='';for(var i=0;i<6;i++){var a=i*60;o+='<ellipse cx="32" cy="16" rx="8" ry="13" transform="rotate('+a+' 32 32)" class="'+(i<quedan?'petalo':'petalo caido')+'"/>'}
+  return '<svg class="flor" viewBox="0 0 64 64" aria-hidden="true">'+o+'<circle cx="32" cy="32" r="8" class="centro-flor"/></svg>';
+};
+P.palabra=function(){
+  if(!adivina||adivina.terminada){adivina={ps:barajar(D.palabras||[]).slice(0,3),i:0,bien:0}}
+  var A=adivina,p=A.ps[A.i];
+  if(!A.usadas)A.usadas=[];
+  var letras=p[0].split(''),hecha=letras.every(function(l){return A.usadas.indexOf(sinTilde(l))>=0});
+  var fallos=A.usadas.filter(function(l){return letras.map(sinTilde).indexOf(l)<0}).length,perdida=fallos>=6;
+  var ult=A.i===A.ps.length-1,acabada=hecha||perdida;
+  return {volver:'#jugar',html:
+    '<p class="paso">Adivina la palabra · '+(A.i+1)+' de '+A.ps.length+'</p>'+
+    '<div class="barra-progreso"><span style="width:'+Math.round(A.i/A.ps.length*100)+'%"></span></div>'+
+    '<div class="adivina-cab">'+flor(6-fallos)+'<p class="pista"><small>Pista</small>'+esc(p[1])+'</p></div>'+
+    '<p class="huecos" aria-label="'+(acabada?esc(p[0]):'Palabra de '+letras.length+' letras')+'">'+letras.map(function(l){var v=acabada||A.usadas.indexOf(sinTilde(l))>=0;return '<span class="hueco'+(v?' vista':'')+(perdida&&A.usadas.indexOf(sinTilde(l))<0?' falta':'')+'">'+(v?esc(l):'')+'</span>'}).join('')+'</p>'+
+    (acabada?
+      '<div class="'+(hecha?'bien':'aviso')+' grande-res"><b>'+(hecha?'¡Muy bien!':'Casi…')+'</b> Era «'+esc(p[0].charAt(0)+p[0].slice(1).toLowerCase())+'».</div>'+
+      '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">'+(ult?'Terminar':'Siguiente palabra')+'</button></div>':
+      '<p class="suave centro">Toque una letra. '+(fallos?'Le quedan '+(6-fallos)+' pétalos.':'Tiene 6 pétalos: cada fallo quita uno.')+'</p>'+
+      '<div class="teclado" id="tec">'+TECLAS.map(function(l){var u=A.usadas.indexOf(l)>=0,esta=letras.map(sinTilde).indexOf(l)>=0;
+        return '<button type="button" class="tecla'+(u?(esta?' acierto':' fallo'):'')+'" data-l="'+l+'"'+(u?' disabled':'')+'>'+l+'</button>'}).join('')+'</div>'),
+    luego:function(){
+      if($('tec'))$('tec').onclick=function(e){var b=e.target.closest('[data-l]');if(!b||b.disabled)return;A.usadas.push(b.dataset.l);
+        /* Se repinta sin cambiar de pantalla (sin fundido ni subir arriba) */
+        var v=P.palabra();R.app.innerHTML=v.html;v.luego()};
+      if($('sig')){$('sig').onclick=function(){
+        if(hecha)A.bien++;
+        if(ult){A.terminada=true;terminar('palabra',A.bien,A.ps.length,'Ha acertado '+A.bien+' de '+A.ps.length+' palabras.');return}
+        A.i++;A.usadas=[];R.mostrar()};
+        $('sig').scrollIntoView({block:'center'})}
+    }};
+};
+window.addEventListener('hashchange',function(){if(adivina&&location.hash!=='#palabra')adivina.terminada=true});
 
 /* ---------- Parejas ---------- */
 var DIBUJOS=['🍎','🌻','🐱','⚽','🎸','🚗','🏠','☕','🐟','🍇','🌙','🎂'];
