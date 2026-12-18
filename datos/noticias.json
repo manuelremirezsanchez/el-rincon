@@ -1,194 +1,173 @@
 {
- "fecha": "2026-12-17",
- "fechaTexto": "Noticias del jueves 17 de diciembre",
+ "fecha": "2026-12-18",
+ "fechaTexto": "Noticias del viernes 18 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Precios récord, subidas de tipos y dudas por la coyuntura política frenan la compra de viviendas",
-   "x": "El frenazo del mercado inmobiliario se acentuó en octubre con un desplome del 22,4% en el volumen de transacciones.",
-   "link": "https://www.20minutos.es/nacional/los-precios-record-las-subidas-tipos-incertidumbre-por-coyuntura-politica-detras-caida-compra-viviendas_7074272_0.html",
+   "t": "La inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
+   "x": "\"Quienes están endeudados, especialmente los hipotecados, afrontarán una tendencia al alza en el coste de la financiación\", apuntan los expertos.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-respalda-nuevas-alzas-tipos-2027-que-encareceran-mas-las-hipotecas_7075053_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El euríbor se dará una pausa en la subida de tipos del BCE... tras el alza prevista para hoy",
-   "x": "Los mercados dan por hecho que el emisor elevará su tasa de referencia hasta el 2,75%, el tercer incremento en lo que va de año",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-se-calma-diciembre-avanza-una-pausa-subida-tipos-bce-tras-prevista-para-hoy_7074457_0.html",
+   "t": "Jon Echeverría y los conservadores",
+   "x": "Entrar en las Nuevas Generaciones del PP en el País Vasco era un acto heroico y revolucionario.",
+   "link": "https://www.20minutos.es/nacional/jon-echeverria-los-conservadores-7074885-3-html-inaki-ezkerra_7074885_3.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Primera reunión hoy para el traspaso de poderes: habrá cinco interlocutores y se hablará del \"estado de gasto\" de las cuentas",
-   "x": "Por el PP acudirán Marta Varela y Alma Ezcurra, y por el Gobierno en funciones, Félix Bolaños y Diego Rubio. Vox también asistirá con Montserrat Lluis como interlocutora.",
-   "link": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
+   "t": "La construcción de viviendas coge ritmo con un 18% más de pisos terminados aunque los protegidos no alcanzan los 6.000",
+   "x": "Entre julio y septiembre se iniciaron 32.175 viviendas libres, el mayor volumen para un tercer trimestre desde 2008.",
+   "link": "https://www.20minutos.es/nacional/construccion-viviendas-coge-ritmo-con-un-18-mas-pisos-terminados-aunque-los-protegidos-no-alcanzan-los-6-000_7074806_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los bancos no esperan al BCE y mejoran sus ofertas en España: rentabilidades superiores al 3% TAE",
-   "x": "Los expertos esperan para este jueves una nueva subida de los tipos de interés para intentar frenar la inflación del 4% en la eurozona.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-bancos-mejoran-sus-ofertas-espana-sin-esperar-reunion-bce-rentabilidades-superiores-3-tae_7073064_0.html",
+   "t": "Todo lo que se sabe sobre las semillas tóxicas en patés: marcas afectadas y qué hacer si tenemos uno en casa",
+   "x": "Se trata de patés de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu.",
+   "link": "https://www.20minutos.es/nacional/todo-que-se-sabe-sobre-las-semillas-toxicas-encontradas-marcas-pate-empresas-afectadas-que-hacer-si-tenemos-una-casa_7074678_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El precio de la electricidad dispara la factura de Metro y obliga a la Comunidad a inyectarle 23,5 millones",
-   "x": "El Consejo de Gobierno aprueba una aportación extraordinaria a la empresa pública, que calcula que pagará 92,5 millones de luz este año, casi 20 más que en 2025.",
-   "link": "https://www.20minutos.es/madrid/precio-electricidad-vuelve-disparar-factura-metro-madrid-obliga-comunidad-inyectarle-23-5-millones_7074415_0.html",
+   "t": "El jamón ibérico, más caro que nunca: así puedes ahorrar hasta un 50% si vas a comprarlo para Navidad",
+   "x": "El precio final de este apreciado producto depende, sobre todo, del tipo de crianza y la alimentación del animal.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/jamon-iberico-mas-caro-que-nunca-asi-puedes-ahorrar-hasta-un-50-si-vas-comprarlo-para-navidad_7073492_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Adiós a la FINUL: la misión que situó a España en la defensa internacional acaba su mandato en Líbano",
-   "x": "La ONU estudia este jueves alternativas para que la misión —la más numerosa a la que ha contribuido España, con casi 700 militares— mantenga un papel transitorio hasta finales de 2027 tras finalizar su misión el 31 de…",
-   "link": "https://www.20minutos.es/internacional/adios-finul-mision-que-puso-espana-mapa-defensa-internacional-acaba-mandato-libano-se-abre-reto-relevo_7074291_0.html",
+   "t": "La lucha de Joanna por vivir con su perra en un edificio que prohíbe las mascotas: \"Prefiero vender el piso\"",
+   "x": "Una comunidad de propietarios de Santa Pola mantiene desde 1977 un veto a los animales que ha llevado a varios vecinos a introducir a sus mascotas a escondidas en el inmueble.",
+   "link": "https://www.20minutos.es/nacional/lucha-joanna-por-vivir-con-su-perra-un-edificio-que-prohibe-las-mascotas-metka-es-parte-familia-prefiero-vender-piso_7075006_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial",
-   "x": "Desde la diabetes y la hipertensión hasta la obesidad o la alopecia, algunos medicamentos han encontrado nuevas aplicaciones gracias a hallazgos científicos y clínicos.",
-   "link": "https://www.20minutos.es/salud/ozempic-minoxidil-medicamentos-utilizan-algo-distinto-su-objetivo-inicial_7069404_0.html",
+   "t": "La ampliación de la L11 hasta Leganés echa a andar: creará una nueva estación en Poza del Agua",
+   "x": "La Consejería de Transportes inicia la redacción del proyecto que se vio obligada a cambiar por el veto del Ministerio de Defensa a conectar La Fortuna con Cuatro Vientos.",
+   "link": "https://www.20minutos.es/madrid/ampliacion-l11-hasta-leganes-echa-andar-creara-una-nueva-estacion-poza-agua-otra-conexion-con-metrosur_7075005_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El túnel de Castellana en Madrid permite transformar la antesala de Nuevo Norte con un gran parque y la reforma de San Cristóbal",
-   "x": "El Parque Castellana abrirá en primavera de 2027 con juegos infantiles y una gran fuente de chorros, mientras que ese mismo año comenzarán las obras para regenerar la Colonia San Cristóbal.",
-   "link": "https://www.20minutos.es/madrid/tunel-castellana-permite-transformar-antesala-nuevo-norte-con-un-gran-parque-reforma-colonia-san-cristobal_7074414_0.html",
+   "t": "La era en la que queremos poner nombre a todo, menos a nuestra relación",
+   "x": "Ghosting, gaslighting, orbiting, zombing. Y más. Si tienes la suerte de no saber lo que es esto, o es que vives alejado de forma sana y en el mejor sentido de las redes, y/o que nunca has experimentado eso.",
+   "link": "https://www.20minutos.es/salud/psicologia/era-que-queremos-poner-nombre-todo-menos-nuestra-relacion_7047099_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Ginevra, la hija de Meloni y fan del K-Pop, conquista a Corea del Sur con una carta en coreano y un dibujo",
-   "x": "Confió a su madre la tarea de entregar el regalo al mandatario surcoreano durante la cumbre del G20.",
-   "link": "https://www.20minutos.es/internacional/ginevra-hija-giorgia-meloni-fan-k-pop-conquista-corea-sur-con-una-carta-coreano-un-dibujo-para-su-presidente_7074223_0.html",
+   "t": "El Presupuesto de Ayuso para 2027 añade 22 enmiendas de la oposición: movilizarán 380.000 euros del total de 32.911 millones",
+   "x": "La Asamblea de Madrid debate las Cuentas de la Comunidad de Madrid que se aprobarán este viernes. Junto a las enmiendas aceptadas, el PP incorporará una propia antes de la votación final.",
+   "link": "https://www.20minutos.es/madrid/presupuesto-ayuso-para-2027-anade-22-enmiendas-oposicion-movilizaran-380-000-euros-total-32-911-millones_7074730_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El portero del Celta Ionut Radu publica una foto junto a los ladrones en el asalto a su casa: \"Vaya finde\"",
-   "x": "El guardameta comparte en redes un resumen de su fin de semana con una imagen captada por las cámaras de seguridad.",
-   "link": "https://www.20minutos.es/deportes/futbol/portero-celta-ionut-radu-publica-una-foto-junto-los-ladrones-asalto-con-violencia-su-casa-vaya-finde_7074078_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Guía para proteger a tus mayores de posibles fraudes",
-   "x": "",
-   "link": "https://www.20minutos.es/bc/guia-para-proteger-tus-mayores-posibles-fraudes_7069609_5.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "La casa natal de Cernuda abre sus puertas al centenario de la Generación del 27",
-   "x": "La inauguración coincide con los 99 años de la icónica fotografía en el Ateneo de Sevilla, aunque el proyecto de musealización todavía deberá esperar hasta primavera",
-   "link": "https://elpais.com/cultura/2026-12-16/la-casa-natal-de-cernuda-abre-sus-puertas-al-centenario-de-la-generacion-del-27.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "buenas",
-   "t": "El difícil camino del Mubea, la “memoria visual” del arte canario que abre sus puertas en Las Palmas",
-   "x": "El Cabildo inaugura el nuevo museo en un antiguo hospital del XVIII tras una odisea de más de una década. Manrique, Millares, Goya, Murillo o Giordano forman parte de la colección",
-   "link": "https://elpais.com/cultura/2026-12-16/el-dificil-camino-del-mubea-la-memoria-visual-del-arte-canario-que-abre-sus-puertas-las-palmas.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "deportes",
-   "t": "Rafael Louzán, sobre el Mundial 2030: \"España no puede llegar como un anfitrión más, la final debe jugarse aquí\"",
-   "x": "El presidente de la Federación insiste en que España \"debe ejercer el liderazgo que le corresponde\" en la organización del Mundial 2030.",
-   "link": "https://www.20minutos.es/deportes/futbol/rafael-louzan-sobre-mundial-2030-espana-no-puede-llegar-como-un-anfitrion-mas-final-debe-jugarse-aqui_7074257_0.html",
+   "t": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
+   "x": "El club blanco venció por 1-3 al Real Ávila y selló el pase a los octavos de Copa.",
+   "link": "https://www.20minutos.es/deportes/futbol/real-avila-real-madrid-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7074776_6.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El Atleti vence al Arosa con un recital y un 'póker' de goles de Arnau Ortiz y avanza a octavos de Copa del Rey",
-   "x": "Los de Simeone vencieron al Arosa por 0-5, con un póker de Arnau Ortiz y un tanto del Cuti Romero.",
-   "link": "https://www.20minutos.es/deportes/futbol/arosa-atletico-madrid-copa-rey-directo-goles-resultado-ultima-hora-los-dieciseisavos-final_7074307_6.html",
+   "t": "Roban en la casa de Jules Koundé, jugador del Barça: el vigilante detectó a dos ladrones en su domicilio",
+   "x": "El asalto se produjo sobre las 21.00 horas de este miércoles.",
+   "link": "https://www.20minutos.es/deportes/futbol/roban-casa-kounde-jugador-barca-vigilante-finca-detecto-dos-ladrones-su-domicilio_7074778_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Radu, portero del Celta, publica una foto junto a los ladrones en el violento asalto a su casa: \"Vaya finde\"",
-   "x": "El guardameta comparte en redes un resumen de su fin de semana con una imagen captada por las cámaras de seguridad.",
-   "link": "https://www.20minutos.es/deportes/futbol/portero-celta-ionut-radu-publica-una-foto-junto-los-ladrones-asalto-con-violencia-su-casa-vaya-finde_7074078_0.html",
+   "t": "Rafa Jódar, premiado por la ATP como mejor \"Irrupción del año\": \"Es un honor, fue una temporada increíble y estoy listo para 2027\"",
+   "x": "La ATP anunció este jueves 17 de diciembre el premio al tenista español.",
+   "link": "https://www.20minutos.es/deportes/tenis/rafa-jodar-premiado-por-atp-como-mejor-irrupcion-ano-es-un-honor-fue-una-temporada-increible-estoy-listo-para-2027_7075024_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Ilia Topuria intensifica su preparación para el próximo combate: \"Cada batalla se gana en la mente, antes de que suene la campana\"",
-   "x": "El luchador hispano-georgiano prepara su regreso al octágono con las armas más sofisticadas.",
-   "link": "https://www.20minutos.es/deportes/ilia-topuria-intensifica-su-preparacion-para-proximo-combate-cada-batalla-se-gana-mente-antes-que-suene-campana_7073710_0.html",
+   "t": "Tebas quiere que se venda cerveza en los estadios de España: \"Hombre claro, es una de las condiciones para tener el Mundial\"",
+   "x": "ef",
+   "link": "https://www.20minutos.es/deportes/futbol/javier-tebas-quiere-que-se-venda-cerveza-los-estadios-espana-hombre-claro-es-una-las-condiciones-para-tener-mundial_7074925_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Rick Macci: \"Alcaraz es el mejor ejemplo a seguir y el que más ha cambiado el juego en la historia\"",
-   "x": "El técnico americano analizó el juego del español en su perfil oficial de 'X'.",
-   "link": "https://www.20minutos.es/deportes/tenis/rick-macci-icono-tenis-carlos-alcaraz-es-mejor-ejemplo-seguir-jugador-que-mas-ha-cambiado-juego-historia_7073922_0.html",
+   "t": "Raúl Fernández, elegido como sustituto de Márquez en Ducati",
+   "x": "El piloto español será el compañero de Pedro Acosta la próxima temporada.",
+   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/raul-fernandez-sustituto-marc-marquez-ducati_7074902_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Huijsen, adiós al 2026 como mínimo: el Real Madrid pierde al defensor tras sufrir una lesión de rodilla",
-   "x": "El central sufrió un esguince en el ligamento lateral externo de su rodilla derecha, según informó el club blanco.",
-   "link": "https://www.20minutos.es/deportes/futbol/huijsen-adios-2026-como-minimo-real-madrid-pierde-defensor-tras-sufrir-una-lesion-rodilla_7074448_0.html",
+   "t": "Asencio recae de la fisura de tibia y vuelve a pasar por el quirófano",
+   "x": "La operación ha sido practicada por el doctor Manuel Leyes bajo la supervisión de los servicios médicos del conjunto blanco.",
+   "link": "https://www.20minutos.es/deportes/futbol/raul-asencio-recae-fisura-tibia-vuelve-pasar-por-quirofano_7074855_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Toque de atención de Mourinho a Endrick: \"Si su agente le da tranquilidad psicológica, a lo mejor jugaría más\"",
-   "x": "El técnico del Real Madrid fue preguntado en rueda de prensa por la situación actual del delantero brasileño.",
-   "link": "https://www.20minutos.es/deportes/futbol/toque-atencion-mourinho-endrick-si-su-agente-le-da-tranquilidad-psicologica-mejor-jugaria-mas_7074322_0.html",
+   "t": "Endrick pide salir del Real Madrid: \"Quiero tener minutos y jugar más\"",
+   "x": "El brasileño notificó tras el pase a octavos de Copa que su deseo es salir del club blanco.",
+   "link": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Rafael Louzán habla por primera vez de su sueldo como presidente de Novanet, cargo que ha dejado: \"No hay conflicto de intereses\"",
-   "x": "El máximo mandatario de la RFEF se defiende de las informaciones publicadas recientemente sobre la filial tecnológica de la federación.",
-   "link": "https://www.20minutos.es/deportes/futbol/rafael-louzan-habla-por-primera-vez-su-sueldo-como-presidente-novanet-cargo-que-ha-dejado-no-hay-conflicto-intereses_7074217_0.html",
+   "t": "El Getafe obra el milagro ante el Ajax: remontada final en Ámsterdam y clasificación en Conference League",
+   "x": "El conjunto español remontó en los minutos finales y accedió al 'play off' de la tercera competición europea.",
+   "link": "https://www.20minutos.es/deportes/futbol/getafe-obra-milagro-ante-ajax-remontada-final-amsterdam-clasificacion-conference-league_7075069_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "deportes",
+   "t": "Arnau Ortiz, el canterano fichado por Torres que se estrena como goleador del Atlético de Simeone con un póker",
+   "x": "El futbolista de 25 años marcó sus primeros cuatro tantos con el primer equipo en el partido de Copa del Rey contra el Arosa.",
+   "link": "https://www.20minutos.es/deportes/futbol/arnau-ortiz-canterano-fichado-por-torres-que-se-estrena-como-goleador-atletico-simeone-con-un-poker_7074612_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "cultura",
-   "t": "Las películas de Manolo Millares: cuando el gran artista de la abstracción contó sus inquietudes con una cámara",
-   "x": "El Reina Sofía rescata las piezas de cine del pintor al conmemorarse el centenario de su nacimiento",
-   "link": "https://elpais.com/cultura/2026-12-17/las-peliculas-de-manolo-millares-cuando-el-gran-artista-de-la-abstraccion-conto-sus-inquietudes-con-una-camara.html",
+   "t": "Le debemos tantos momentos gozosos, señor Spielberg",
+   "x": "El director, que cumple 80 años, ha firmado algunas de las películas más memorables de la historia del cine y sigue siendo un incansable creador de historias",
+   "link": "https://elpais.com/cultura/cine/2026-12-18/le-debemos-tantos-momentos-gozosos-senor-spielberg.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Hallados 40 libros en braille del Lyceum Club Femenino en un archivo de la ONCE",
-   "x": "Hasta ahora no se había localizado ninguno de los títulos que en los años treinta las socias copiaron para facilitar el acceso a la cultura de los ciegos.",
-   "link": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
+   "t": "‘Vengadores: Doomsday’: el multiverso destruyó la frescura superheroica",
+   "x": "Hace tiempo que Marvel está convencida de que el espectáculo está en la acumulación de superhéroes cuando el secreto para disfrutar de una historia está en la profundidad de los personajes",
+   "link": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "La carta de Lorca que da nuevos datos sobre sus últimos días: “Me voy a Granada a despedirme de mi familia”",
-   "x": "La Fundación Cajasol compra en subasta tres misivas del poeta y dos primeras ediciones de ‘Poema del cante jondo’ y ‘Romancero gitano’",
-   "link": "https://elpais.com/cultura/2026-12-16/la-carta-de-lorca-que-da-nuevos-datos-sobre-sus-ultimos-dias-me-voy-a-granada-a-despedirme-de-mi-familia.html",
+   "t": "‘Dune: parte 3’: farragoso cierre de la historia del mesías que se torció en el fascismo",
+   "x": "Una superproducción con un núcleo central plúmbeo, excesos de fantasía de corte elemental y los trucos de magia narrativa de los seriales",
+   "link": "https://elpais.com/cultura/cine/2026-12-18/dune-parte-3-farragoso-cierre-de-la-historia-del-mesias-que-se-torcio-en-el-fascismo.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Supersubmarina agota las entradas de su concierto de regreso en menos de dos horas",
-   "x": "“Nos resulta difícil asimilar semejante muestra de cariño”, dice la banda consciente de las quejas de quienes se han quedado sin billete para el evento del próximo 2 de marzo de 2027",
-   "link": "https://elpais.com/cultura/2026-12-16/supersubmarina-agota-las-entradas-de-su-concierto-de-regreso-en-menos-de-dos-horas.html",
+   "t": "Duelo por el adiós de DJ Livi, la pinchadiscos de IA de Spotify: “Jugué con esta relación parasocial que se generó”",
+   "x": "“Nadie me avisó”, reconoce la mexicana Olivia Quiroz Roa, que prestó su voz al asistente virtual de la plataforma hasta que fue sustituida por otras voces",
+   "link": "https://elpais.com/cultura/2026-12-18/duelo-por-la-muerte-de-dj-livi-la-pinchadiscos-de-ia-de-spotify-jugue-con-esta-relacion-parasocial-que-se-genero.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Valeria Luiselli, Alana S. Portero, Arturo Pérez Reverte y Jorge Volpi, entre los 15 autores que optan al II Premio Aena de Narrativa",
-   "x": "La lista de los cinco finalistas será anunciada a finales de enero. La gala del galardón, dotado con un millón de euros, será el 31 de marzo en Barcelona. Héctor Abad Faciolince preside el jurado",
-   "link": "https://elpais.com/cultura/2026-12-16/valeria-luiselli-alana-s-portero-arturo-perez-reverte-y-jorge-volpi-entre-los-15-autores-que-optan-al-ii-premio-aena-de-narrativa.html",
+   "t": "Michael Connelly, Joyce Carol Oates y Jo Nesbø: tres maestros de la novela negra en plena forma",
+   "x": "Ellos, creadores de algunas de las mejores sagas del género, vuelven con sus héroes protagonizando novelas excelentes. Ella pone al servicio de la ficción criminal su alma prolífica y oscura",
+   "link": "https://elpais.com/cultura/elemental/2026-12-18/michael-connelly-joyce-carol-oates-y-jo-nesbo-tres-maestros-de-la-novela-negra-en-plena-forma.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "El Seprona recupera una estela funeraria “excepcional” que guardaba un agricultor de Badajoz",
-   "x": "La inscripción, fechada en el siglo VI a. C., tuvo que ser estudiada por los expertos con fotografías ante la negativa de su propietario a entregarla",
-   "link": "https://elpais.com/cultura/2026-12-16/el-seprona-recupera-una-estela-funeraria-excepcional-que-guardaba-un-agricultor-de-badajoz.html",
+   "t": "‘Talento para matar’: sin noticias de Tom Ripley",
+   "x": "Este ‘thriller’ de Anton Corbijn funciona como homenaje a Patricia Highsmith, aunque no tanto como revisión de su célebre personaje",
+   "link": "https://elpais.com/cultura/cine/2026-12-18/talento-para-matar-sin-noticias-de-tom-ripley.html",
    "fuente": "El País Cultura"
   }
  ]

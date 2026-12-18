@@ -1,10 +1,24 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "radios": {
+  "rne": [
+   "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high"
+  ],
+  "ser": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASERAAC.aac",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER_SC"
+  ],
+  "dial": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIALAAC.aac",
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_SC"
+  ],
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
   ],
   "marca": [
+   "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
    "https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb"
   ]
  }
