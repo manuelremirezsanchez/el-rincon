@@ -1,68 +1,47 @@
 {
- "fecha": "2026-12-18",
- "fechaTexto": "Noticias del viernes 18 de diciembre",
+ "fecha": "2026-12-19",
+ "fechaTexto": "Noticias del sábado 19 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "La inflación empuja al BCE a nuevas alzas de tipos en 2027 que encarecerán más las hipotecas",
-   "x": "\"Quienes están endeudados, especialmente los hipotecados, afrontarán una tendencia al alza en el coste de la financiación\", apuntan los expertos.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-respalda-nuevas-alzas-tipos-2027-que-encareceran-mas-las-hipotecas_7075053_0.html",
+   "t": "La mujer de Óscar Freire teme por su vida: \"Entró en la vivienda, intentó estrangularla y fue contundente con un arma\"",
+   "x": "La abogada de la mujer del exciclista compareció ante los medios este pasado viernes 18 de diciembre.",
+   "link": "https://www.20minutos.es/deportes/mujer-oscar-freire-teme-por-su-vida-entro-vivienda-intento-estrangularla-fue-contundente-con-un-arma_7075453_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Jon Echeverría y los conservadores",
-   "x": "Entrar en las Nuevas Generaciones del PP en el País Vasco era un acto heroico y revolucionario.",
-   "link": "https://www.20minutos.es/nacional/jon-echeverria-los-conservadores-7074885-3-html-inaki-ezkerra_7074885_3.html",
+   "t": "Alertan de la presencia de semillas \"altamente tóxicas\" en lotes de pimienta y un plato de un supermercado",
+   "x": "La AESAN ha advertido de la posible presencia de 'Abrus precatorius' en productos de cuatro marcas de especias y en el 'Pollo a las 5 pimientas'.",
+   "link": "https://www.20minutos.es/salud/alertan-presencia-semillas-altamente-toxicas-lotes-pimienta-un-plato-que-vende-un-supermercado_7075472_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La construcción de viviendas coge ritmo con un 18% más de pisos terminados aunque los protegidos no alcanzan los 6.000",
-   "x": "Entre julio y septiembre se iniciaron 32.175 viviendas libres, el mayor volumen para un tercer trimestre desde 2008.",
-   "link": "https://www.20minutos.es/nacional/construccion-viviendas-coge-ritmo-con-un-18-mas-pisos-terminados-aunque-los-protegidos-no-alcanzan-los-6-000_7074806_0.html",
+   "t": "Euromillones deja un nuevo millonario en España y el bote sube a 38 millones",
+   "x": "Al no haber acertantes de primera categoría, se incrementa el bote que se pondrá en juego en el próximo sorteo.",
+   "link": "https://www.20minutos.es/nacional/euromillones-deja-un-nuevo-millonario-espana-bote-sube-38-millones-euros_7075588_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Todo lo que se sabe sobre las semillas tóxicas en patés: marcas afectadas y qué hacer si tenemos uno en casa",
-   "x": "Se trata de patés de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu.",
-   "link": "https://www.20minutos.es/nacional/todo-que-se-sabe-sobre-las-semillas-toxicas-encontradas-marcas-pate-empresas-afectadas-que-hacer-si-tenemos-una-casa_7074678_0.html",
+   "t": "Inma, ganadora de la Lotería de Navidad: \"Tardé tres meses en cobrar el Gordo y al final solo cambié el baño\"",
+   "x": "La vecina del municipio leonés ha vuelto a comprar una participación de la Lotería de Navidad que ha tenido que ser anulada por un error de imprenta.",
+   "link": "https://www.20minutos.es/nacional/inma-ganadora-loteria-navidad-villamanin-tarde-tres-meses-cobrar-gordo-final-solo-he-cambiado-bano_7075429_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El jamón ibérico, más caro que nunca: así puedes ahorrar hasta un 50% si vas a comprarlo para Navidad",
-   "x": "El precio final de este apreciado producto depende, sobre todo, del tipo de crianza y la alimentación del animal.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/jamon-iberico-mas-caro-que-nunca-asi-puedes-ahorrar-hasta-un-50-si-vas-comprarlo-para-navidad_7073492_0.html",
+   "t": "Lo que dice la ciencia sobre la estrella de Belén que guio a los Reyes Magos",
+   "x": "Richard Gunderman, catedrático de Medicina, Artes Liberales y Filantropía de la Universidad de Indiana, reflexiona sobre la historiciadd del fenómeno.",
+   "link": "https://www.20minutos.es/ciencia/dice-ciencia-sobre-estrella-belen-guio-reyes-magos-importa-representa_7075557_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La lucha de Joanna por vivir con su perra en un edificio que prohíbe las mascotas: \"Prefiero vender el piso\"",
-   "x": "Una comunidad de propietarios de Santa Pola mantiene desde 1977 un veto a los animales que ha llevado a varios vecinos a introducir a sus mascotas a escondidas en el inmueble.",
-   "link": "https://www.20minutos.es/nacional/lucha-joanna-por-vivir-con-su-perra-un-edificio-que-prohibe-las-mascotas-metka-es-parte-familia-prefiero-vender-piso_7075006_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "La ampliación de la L11 hasta Leganés echa a andar: creará una nueva estación en Poza del Agua",
-   "x": "La Consejería de Transportes inicia la redacción del proyecto que se vio obligada a cambiar por el veto del Ministerio de Defensa a conectar La Fortuna con Cuatro Vientos.",
-   "link": "https://www.20minutos.es/madrid/ampliacion-l11-hasta-leganes-echa-andar-creara-una-nueva-estacion-poza-agua-otra-conexion-con-metrosur_7075005_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "La era en la que queremos poner nombre a todo, menos a nuestra relación",
-   "x": "Ghosting, gaslighting, orbiting, zombing. Y más. Si tienes la suerte de no saber lo que es esto, o es que vives alejado de forma sana y en el mejor sentido de las redes, y/o que nunca has experimentado eso.",
-   "link": "https://www.20minutos.es/salud/psicologia/era-que-queremos-poner-nombre-todo-menos-nuestra-relacion_7047099_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "El Presupuesto de Ayuso para 2027 añade 22 enmiendas de la oposición: movilizarán 380.000 euros del total de 32.911 millones",
-   "x": "La Asamblea de Madrid debate las Cuentas de la Comunidad de Madrid que se aprobarán este viernes. Junto a las enmiendas aceptadas, el PP incorporará una propia antes de la votación final.",
-   "link": "https://www.20minutos.es/madrid/presupuesto-ayuso-para-2027-anade-22-enmiendas-oposicion-movilizaran-380-000-euros-total-32-911-millones_7074730_0.html",
+   "t": "Mercadona subirá el sueldo a sus trabajadores un 6,5% y le añadirá el aumento de la inflación de cierre de año",
+   "x": "A esta medida se sumará el pago de una retribución variable (1 o 2 primas por resultados) en marzo de 2027, según la antigüedad de cada trabajador, así como el abono de una gratificación extraordinaria",
+   "link": "https://www.20minutos.es/lainformacion/empresas/mercadona-subira-sueldo-sus-trabajadores-un-6-5-le-anadira-aumento-inflacion-cierre-ano_7074836_0.html",
    "fuente": "20minutos"
   },
   {
@@ -73,60 +52,109 @@
    "fuente": "20minutos"
   },
   {
-   "sec": "deportes",
-   "t": "Roban en la casa de Jules Koundé, jugador del Barça: el vigilante detectó a dos ladrones en su domicilio",
-   "x": "El asalto se produjo sobre las 21.00 horas de este miércoles.",
-   "link": "https://www.20minutos.es/deportes/futbol/roban-casa-kounde-jugador-barca-vigilante-finca-detecto-dos-ladrones-su-domicilio_7074778_0.html",
+   "sec": "espana",
+   "t": "Rosa Rodríguez confiesa cómo le cambió la vida tras ganar el bote de 'Pasapalabra': \"A mí me dio vida todo ese camino\"",
+   "x": "La docente ha escrito Palacios en el aire, libro en el que recoge las técnicas que le ayudaron a ganar el mayor bote de la historia del concurso de Antena 3.",
+   "link": "https://www.20minutos.es/television/rosa-rodriguez-confiesa-como-le-cambio-vida-tras-ganar-bote-pasapalabra-mi-me-dio-vida-todo-ese-camino_7075558_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Cinco situaciones cotidianas en las que un SUV híbrido marca la diferencia",
+   "x": "El nuevo Kia Seltos llega con un diseño renovado que combina un interior espacioso, equipamiento inteligente y diferentes prestaciones.",
+   "link": "https://www.20minutos.es/bc/cinco-situacioines-cotidianas-suv-hibrido-diferencia_7073294_5.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Los dos destinos españoles que 'The Sun' recomienda visitar y con los que British Airways estrena conexión: \"Son preciosos\"",
+   "x": "Una de las líneas se ha estrenado ya y estará vigente hasta abril, mientras que el otro se inaugura en mayo y durará hasta el fin de agosto.",
+   "link": "https://www.20minutos.es/viajes/destinos-espanoles-the-sun-recomienda-visitar-british-airways-estrena-conexion-son-preciosos_7075577_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "buenas",
+   "t": "Acompañamiento para combatir la soledad y mejorar el bienestar de las personas mayores",
+   "x": "Con su programa Siempre Acompañados, Fundación ”la Caixa” ayuda a personas mayores en situación de soledad no deseada.",
+   "link": "https://www.20minutos.es/branded-content/acompanamiento-soledad-personas-mayores_7073623_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Rafa Jódar, premiado por la ATP como mejor \"Irrupción del año\": \"Es un honor, fue una temporada increíble y estoy listo para 2027\"",
-   "x": "La ATP anunció este jueves 17 de diciembre el premio al tenista español.",
-   "link": "https://www.20minutos.es/deportes/tenis/rafa-jodar-premiado-por-atp-como-mejor-irrupcion-ano-es-un-honor-fue-una-temporada-increible-estoy-listo-para-2027_7075024_0.html",
-   "fuente": "20minutos"
+   "t": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
+   "x": "\"Entre las máquinas de cardio y las mancuernas, es Henry contra Henry. Su imponente físico es la mejor prueba de cuánto disfruta de este desafío\"",
+   "link": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Tebas quiere que se venda cerveza en los estadios de España: \"Hombre claro, es una de las condiciones para tener el Mundial\"",
-   "x": "ef",
-   "link": "https://www.20minutos.es/deportes/futbol/javier-tebas-quiere-que-se-venda-cerveza-los-estadios-espana-hombre-claro-es-una-las-condiciones-para-tener-mundial_7074925_0.html",
-   "fuente": "20minutos"
+   "t": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
+   "x": "Así lo anuncia la Sociedad Histórica de Naufragios de los Grandes Lagos",
+   "link": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Raúl Fernández, elegido como sustituto de Márquez en Ducati",
-   "x": "El piloto español será el compañero de Pedro Acosta la próxima temporada.",
-   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/raul-fernandez-sustituto-marc-marquez-ducati_7074902_0.html",
-   "fuente": "20minutos"
+   "t": "En 2010, la familia de Tamara ganó el Gordo de Navidad; 15 años después, sus inversiones no salieron bien",
+   "x": "Su padre y su abuelo sumaron unos 800.000 euros",
+   "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/18/2010-familia-tamara-gano-gordo-navidad-15-anos-despues-inversiones-salieron-bien-gastamos-ano-mi-padre-tuvo-volver-obra.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Asencio recae de la fisura de tibia y vuelve a pasar por el quirófano",
-   "x": "La operación ha sido practicada por el doctor Manuel Leyes bajo la supervisión de los servicios médicos del conjunto blanco.",
-   "link": "https://www.20minutos.es/deportes/futbol/raul-asencio-recae-fisura-tibia-vuelve-pasar-por-quirofano_7074855_0.html",
-   "fuente": "20minutos"
+   "t": "Susto en la Conference: Svedkauskas pierde el conocimiento tras un golpe",
+   "x": "En un balón dividido el portero Svedkauskas sufre un choque y al caer pierde el conocimiento",
+   "link": "https://www.marca.com/futbol/conference-league/2026/12/18/susto-conference-portero-internacional-svedkauskas-pierde-conocimiento-golpe.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Endrick pide salir del Real Madrid: \"Quiero tener minutos y jugar más\"",
-   "x": "El brasileño notificó tras el pase a octavos de Copa que su deseo es salir del club blanco.",
-   "link": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html",
-   "fuente": "20minutos"
+   "t": "Pedrosa elige su 'nueva profesión'",
+   "x": "El ya exprobador de KTM acepta el reto de MARCA de valorar opciones",
+   "link": "https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "El Getafe obra el milagro ante el Ajax: remontada final en Ámsterdam y clasificación en Conference League",
-   "x": "El conjunto español remontó en los minutos finales y accedió al 'play off' de la tercera competición europea.",
-   "link": "https://www.20minutos.es/deportes/futbol/getafe-obra-milagro-ante-ajax-remontada-final-amsterdam-clasificacion-conference-league_7075069_0.html",
-   "fuente": "20minutos"
+   "t": "Los ángeles de la guarda de Cristina Gutiérrez: \"Calleja me salvó ya en Kazajstán y ahora otra vez junto a Santana\"",
+   "x": "La burgalesa charla con MARCA respecto a sus aspiraciones en el Dakar 2027, donde quiere brillar ante los grandes de Toyota, Aston Martin y Ford",
+   "link": "https://www.marca.com/motor/dakar/2026/12/18/cristina-gutierrez-estaria-guay-decir-has-ganado-alonso-vez-vida.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Arnau Ortiz, el canterano fichado por Torres que se estrena como goleador del Atlético de Simeone con un póker",
-   "x": "El futbolista de 25 años marcó sus primeros cuatro tantos con el primer equipo en el partido de Copa del Rey contra el Arosa.",
-   "link": "https://www.20minutos.es/deportes/futbol/arnau-ortiz-canterano-fichado-por-torres-que-se-estrena-como-goleador-atletico-simeone-con-un-poker_7074612_0.html",
-   "fuente": "20minutos"
+   "t": "Raúl no quiere repetir la historia",
+   "x": "El técnico busca en Tenerife su primera victoria a domicilio y la quinta de los azules, tantas como lograron en toda la Liga regular 2023-24",
+   "link": "https://www.marca.com/futbol/oviedo/2026/12/18/raul-quiere-repetir-historia-oviedo-puntos-quedo-paso-primera.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "deportes",
+   "t": "Netflix hace de oro a la FIFA con el contrato deportivo más costoso de su historia: 4.000 millones por dos Mundiales",
+   "x": "Netflix será la plataforma exclusiva en Estados Unidos para ver la Copa Mundial de la FIFA 2030 y 2034. Todos los partidos estarán disponibles en inglés y español",
+   "link": "https://www.marca.com/futbol/mundial/2026/12/18/netflix-firma-mundial-futbol-contrato-deportivo-costoso-historia-4-000-millones.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "cultura",
+   "t": "Ignatius J. Reilly, “kilómetro cero de la comedia incómoda”, la lía en viñetas",
+   "x": "Albert Monteys adapta a la novela gráfica ‘La conjura de los necios’, la obra maldita de John Kennedy Toole: “Diseñar a su protagonista ha sido casi como dibujar a Superman o a Batman”",
+   "link": "https://elpais.com/cultura/2026-12-19/ignatius-j-reilly-kilometro-cero-de-la-comedia-incomoda-la-lia-en-vinetas.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Fervor y largas colas en Sevilla: los Cristos icónicos de Juan de Mesa se reúnen en una gran exposición",
+   "x": "La retrospectiva del genio del Barroco, que acoge 47 obras procedentes de 30 instituciones, acumula miles de visitantes en sus primeras semanas",
+   "link": "https://elpais.com/cultura/2026-12-19/fervor-y-largas-colas-en-sevilla-los-cristos-iconicos-de-juan-de-mesa-se-reunen-en-una-gran-exposicion.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Todo el mundo bajo sospecha",
+   "x": "En la Venecia tardomedieval se mezclaban las noticias con los relatos fantasiosos, las intrigas y chivatazos anónimos, no muy distinto a lo que sucede en nuestros tiempos",
+   "link": "https://elpais.com/cultura/2026-12-19/todo-el-mundo-bajo-sospecha.html",
+   "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
@@ -137,37 +165,16 @@
   },
   {
    "sec": "cultura",
-   "t": "‘Vengadores: Doomsday’: el multiverso destruyó la frescura superheroica",
-   "x": "Hace tiempo que Marvel está convencida de que el espectáculo está en la acumulación de superhéroes cuando el secreto para disfrutar de una historia está en la profundidad de los personajes",
-   "link": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
+   "t": "Dimite la directora de la entidad que canceló una obra sobre Lorca en Valladolid y cerró un espacio de arte moderno en Segovia",
+   "x": "Rebeca Arroyo, jefa de la Fundación Siglo y nombrada por Vox, ha presentado su cese por “motivos personales”",
+   "link": "https://elpais.com/cultura/2026-12-18/dimite-la-directora-de-la-entidad-que-cancelo-una-obra-sobre-lorca-en-valladolid-y-cerro-un-espacio-de-arte-moderno-en-segovia.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "‘Dune: parte 3’: farragoso cierre de la historia del mesías que se torció en el fascismo",
-   "x": "Una superproducción con un núcleo central plúmbeo, excesos de fantasía de corte elemental y los trucos de magia narrativa de los seriales",
-   "link": "https://elpais.com/cultura/cine/2026-12-18/dune-parte-3-farragoso-cierre-de-la-historia-del-mesias-que-se-torcio-en-el-fascismo.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Duelo por el adiós de DJ Livi, la pinchadiscos de IA de Spotify: “Jugué con esta relación parasocial que se generó”",
-   "x": "“Nadie me avisó”, reconoce la mexicana Olivia Quiroz Roa, que prestó su voz al asistente virtual de la plataforma hasta que fue sustituida por otras voces",
-   "link": "https://elpais.com/cultura/2026-12-18/duelo-por-la-muerte-de-dj-livi-la-pinchadiscos-de-ia-de-spotify-jugue-con-esta-relacion-parasocial-que-se-genero.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Michael Connelly, Joyce Carol Oates y Jo Nesbø: tres maestros de la novela negra en plena forma",
-   "x": "Ellos, creadores de algunas de las mejores sagas del género, vuelven con sus héroes protagonizando novelas excelentes. Ella pone al servicio de la ficción criminal su alma prolífica y oscura",
-   "link": "https://elpais.com/cultura/elemental/2026-12-18/michael-connelly-joyce-carol-oates-y-jo-nesbo-tres-maestros-de-la-novela-negra-en-plena-forma.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "‘Talento para matar’: sin noticias de Tom Ripley",
-   "x": "Este ‘thriller’ de Anton Corbijn funciona como homenaje a Patricia Highsmith, aunque no tanto como revisión de su célebre personaje",
-   "link": "https://elpais.com/cultura/cine/2026-12-18/talento-para-matar-sin-noticias-de-tom-ripley.html",
+   "t": "Steven Spielberg, de la A a la Z: ochenta años del mago del cine",
+   "x": "El cineasta que cambió la industria en los setenta con ‘Tiburón’ es uno de los gigantes del audiovisual gracias a su talento, su capacidad de sorprender y su meticuloso y constante trabajo",
+   "link": "https://elpais.com/cultura/cine/2026-12-18/steven-spielberg-de-la-a-a-la-z-ochenta-anos-del-mago-del-cine.html",
    "fuente": "El País Cultura"
   }
  ]
