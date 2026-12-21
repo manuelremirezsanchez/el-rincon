@@ -1,82 +1,82 @@
 {
- "fecha": "2026-12-20",
- "fechaTexto": "Noticias del domingo 20 de diciembre",
+ "fecha": "2026-12-21",
+ "fechaTexto": "Noticias del lunes 21 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "El Gobierno aprobará el lunes una prórroga del blindaje antiquiebra para empresas y estudiará ampliar el escudo social",
-   "x": "El Consejo de Ministros también quiere ampliar el escudo antiopas para sectores estratégicos, que decae el próximo 31 de diciembre.",
-   "link": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html",
+   "t": "La banca española anticipa un freno en la concesión de hipotecas ante las condiciones más estrictas y el rally de precios",
+   "x": "BBVA Research calcula que el encarecimiento de la financiación ha contribuido a contener las nuevas operaciones de crédito hasta un 1,1% este año.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-anticipa-moderacion-hipotecas_7075316_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y PGE",
-   "x": "Los líderes prometen la misma \"firmeza\" que con Pedro Sánchez y también apuntan a las infraestructuras.",
-   "link": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html",
+   "t": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
+   "x": "El club blanco venció al equipo gallego por 0-3, tras el doblete de Mbappé y el tanto de Bellingham.",
+   "link": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El fuerte viento dispara los avisos e intervenciones de los bomberos en Madrid",
-   "x": "El 112 ha gestionado 276 incidencias y los bomberos han realizado 90 intervenciones, principalmente por caídas de árboles y desprendimientos de elementos de edificios.",
-   "link": "https://www.20minutos.es/madrid/fuerte-viento-por-temporal-dispara-los-avisos-emergencia-las-intervenciones-los-bomberos-madrid_7075723_0.html",
+   "t": "Los profesores organizan cajas de resistencia, rifas 'merchandising' y colectas para mantener la huelga",
+   "x": "El colectivo de profesionales educativos organizan rifas, conciertos solidarios y ventas de productos sobre la 'marea verde' para disponer de fondos adicionales y apoyar financieramente a los docentes que secundan los…",
+   "link": "https://www.20minutos.es/madrid/los-profesores-organizan-cajas-resistencia-merchandising-rifas-para-soportar-los-dias-sin-sueldo-mantener-huelga-madrid_7074382_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones",
-   "x": "Es el cuarto país con más votantes del registro CERA y fue uno de los que más solicitudes registró antes de las elecciones, según Exteriores.",
-   "link": "https://www.20minutos.es/nacional/consulado-mexico-investigando-ley-nietos-recibio-solicitudes-nacionalidad-antes-elecciones-29n_7075420_0.html",
+   "t": "Descubre tu perfil de salud: ¿Qué dicen tus hábitos sobre cómo te cuidas?",
+   "x": "La alimentación, el ejercicio, el descanso y el bienestar emocional influyen en la salud. Te retamos a conocer qué aspectos de tu rutina puedes mejorar con este test.",
+   "link": "https://www.20minutos.es/salud/descubre-perfil-salud-dicen-tus-habitos-diarios-como-te-cuidas_7074344_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Raúl Oblaré, estudiante de física avanzada: \"Los jóvenes no odiarían las matemáticas si las entendiéramos más\"",
-   "x": "El físico valenciano, estudiante de la Universitat de València, reflexiona en una entrevista para '20minutos' sobre las aplicaciones de la física cuántica y la importancia de la investigación académica.",
-   "link": "https://www.20minutos.es/comunidad-valenciana/valencia/raul-oblare-estudiante-fisica-avanzada-los-jovenes-no-odiarian-las-matematicas-si-las-entendieramos-un-poco-mas_7073114_0.html",
+   "t": "La elección de la Mesa del Congreso pone a prueba el juego de estrategias de los partidos en el primer examen de la nueva legislatura",
+   "x": "PP y Vox se harán con cinco de los nueve puestos del órgano, mientras el PSOE aspira a contar con los cuatro restantes, aunque Frente Amplio también quiere una vacante.",
+   "link": "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Ya son nueve los productos con semillas tóxicas en pimientas a la venta en España: estos son los síntomas tras su consumo",
-   "x": "se recomienda a las personas que tengan en su domicilio productos afectados por esta alerta, se abstengan de consumirlos.",
-   "link": "https://www.20minutos.es/salud/amplian-nueve-productos-semillas-toxicas-pimientas-venta-espana-sintomas-tras-consumo_7075591_0.html",
+   "t": "Los oncólogos piden \"cautela\" con el test para detectar cáncer aprobado en EEUU por los falsos positivos",
+   "x": "Desde el CNIO y la SEOM llaman a la prudencia y recuerdan que la prueba \"no va a sustituir a los actuales programas de cribado\" porque antes tendría que \"demostrar que reducen la mortalidad por cáncer\".",
+   "link": "https://www.20minutos.es/salud/los-oncologos-espanoles-piden-cautela-con-test-para-detectar-cancer-aprobado-eeuu-mejorar-su-sensibilidad-por-los-falsos-positivos_7075321_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El Barça pasa por encima de la Real con un Raphinha imperial y cierra el año como líder indiscutible",
-   "x": "El equipo de Hansi Flick venció al combinado txuri-urdin, por 3-0, tras los goles de Raphinha (2) y Cancelo.",
-   "link": "https://www.20minutos.es/deportes/futbol/barcelona-real-sociedad-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075527_6.html",
+   "t": "El BOE confirma el cambio en las nóminas de los trabajadores a partir de enero de 2027: así afectará a tu sueldo",
+   "x": "Los trabajadores tendrán que afrontar una actualización de las cotizaciones a la Seguridad Social desde el 1 de enero.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/confirma-cambio-nominas-trabajadores-partir-enero-afectara-sueldo_7074185_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Unos encapuchados roban con violencia una joyería de un centro comercial de Barcelona",
-   "x": "Los ladrones han saqueado el establecimiento ante la mirada impotente del guardia de seguridad, que ha intentado frenarlos sin suerte.",
-   "link": "https://www.20minutos.es/cataluna/barcelona/encapuchados-roban-violencia-joyeria-centro-comercial-barcelona_7075774_0.html",
+   "t": "La mejora del aire en Madrid lleva a la UE a cerrar el expediente y evita una multa a España",
+   "x": "Bruselas archiva el expediente abierto por los incumplimientos de dióxido de nitrógeno registrados entre 2017 y 2018 en la capital.",
+   "link": "https://www.20minutos.es/madrid/limpieza-aire-madrid-los-ultimos-cinco-anos-lleva-ue-cerrar-expediente-por-contaminacion-evita-multa-espana_7075405_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Carlos Martínez gana 'La Voz 2026' y consigue la victoria para Mika",
-   "x": "El joven artista ha sido el más votado gracias a su interpretación de Somebody to Love, de Queen.",
-   "link": "https://www.20minutos.es/television/carlos-martinez-gana-voz-2026-consigue-victoria-para-mika_7075776_0.html",
+   "t": "¿Qué nos deparará el 2027? Julio Antonio, astrólogo de '20minutos', da las predicciones para los 12 signos del zodiaco",
+   "x": "Julio Antonio, astrólogo de 20minutos, nos desvela qué les deparará el nuevo año 2027 a los signos del zodiaco.",
+   "link": "https://www.20minutos.es/gente/que-deparara-2027-julio-antonio-astrologo-20minutos-adelanta-predicciones-12-signos-zodiaco_7075367_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "José Elías: \"No me siento querido en España, si pudiera pirarme del país\"",
-   "x": "El fundador del grupo La Sirena lamenta la falta de reconocimiento social que tienen los emprendedores en nuestro país.",
-   "link": "https://www.20minutos.es/gente/jose-elias-empresario-no-me-siento-querid-espana-pudiera-pirarme-este-pais-haria_7075746_0.html",
+   "t": "El comentado despiste de Javier Bardem con Penélope Cruz y sus hijos en los Forqué: \"Soy inaguantable\"",
+   "x": "El actor protagonizó ante los medios un divertido y espontáneo momento.",
+   "link": "https://www.20minutos.es/gente/comentado-despiste-javier-bardem-con-penelope-cruz-sus-hijos-los-forque-soy-inaguantable-muchas-ocasiones_7075910_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "buenas",
-   "t": "Descubren otro fragmento del Libro del Apocalipsis de la Biblia, que predice la Segunda Venida de Jesús",
-   "x": "Este hallazgo aporta nuevas pruebas de cómo este texto sagrado circuló durante los primeros siglos del cristianismo.",
-   "link": "https://www.20minutos.es/internacional/descubren-nuevo-fragmento-libro-apocalipsis-bibila-predice-segunda-venida-jesus_7075638_0.html",
+   "t": "Un cráneo de 7.000 años revela que los humanos arrancaban cabelleras y guardaban las cabezas de sus enemigos como trofeos",
+   "x": "El cuero cabelludo fue desprendido cuidadosamente, posiblemente de una sola pieza.",
+   "link": "https://www.20minutos.es/ciencia/craneo-anos-revela-humanos-arrancaban-cabelleras-guardaban-cabezas-enemigos-trofeos_7075925_0.html",
    "fuente": "20minutos"
   },
   {
@@ -88,52 +88,73 @@
   },
   {
    "sec": "deportes",
-   "t": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
-   "x": "Así lo anuncia la Sociedad Histórica de Naufragios de los Grandes Lagos",
-   "link": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html",
-   "fuente": "Marca"
+   "t": "Marcos Llorente, sobre los pitos de la afición del Celta: \"Supongo que serían gente de izquierdas\"",
+   "x": "El lateral rojiblanco compareció en zona mixta tras el triunfo del Atleti ante el Celta (0-2).",
+   "link": "https://www.20minutos.es/deportes/futbol/marcos-llorente-sobre-los-pitos-aficion-celta-balaidos-supongo-que-por-un-tema-politico-serian-gente-izquierdas_7075924_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "En 2010, la familia de Tamara ganó el Gordo de Navidad; 15 años después, sus inversiones no salieron bien",
-   "x": "Su padre y su abuelo sumaron unos 800.000 euros",
-   "link": "https://www.marca.com/loteria/loteria-navidad/2026/12/18/2010-familia-tamara-gano-gordo-navidad-15-anos-despues-inversiones-salieron-bien-gastamos-ano-mi-padre-tuvo-volver-obra.html",
-   "fuente": "Marca"
+   "t": "Mbappé, doblete y celebración en su cumpleaños: 17 goles en Liga y velas en Riazor",
+   "x": "El francés cumplió 28 años este 20 de diciembre y lo celebró anotando dos goles frente al Dépor.",
+   "link": "https://www.20minutos.es/deportes/futbol/mbappe-doblete-celebracion-grande-dia-su-cumpleanos-sumo-17-goles-liga-soplo-las-velas-riazor_7075947_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Susto en la Conference: Svedkauskas pierde el conocimiento tras un golpe",
-   "x": "En un balón dividido el portero Svedkauskas sufre un choque y al caer pierde el conocimiento",
-   "link": "https://www.marca.com/futbol/conference-league/2026/12/18/susto-conference-portero-internacional-svedkauskas-pierde-conocimiento-golpe.html",
-   "fuente": "Marca"
+   "t": "Arbeloa ironiza sobre los árbitros tras una nueva derrota: \"Son perfectos, no cometen errores\"",
+   "x": "El entrenador del Fulham analizó la derrota de este sábado ante los Leeds.",
+   "link": "https://www.20minutos.es/deportes/futbol/alvaro-arbeloa-ironiza-sobre-los-arbitros-tras-una-nueva-derrota-son-perfectos-no-cometen-errores-son-los-mejores_7075848_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Pedrosa elige su 'nueva profesión'",
-   "x": "El ya exprobador de KTM acepta el reto de MARCA de valorar opciones",
-   "link": "https://www.marca.com/motor/motogp/2026/12/18/pedrosa-moja-sobre-propuestas-futuro-jefe-equipo-comentarista-socio-marquez-lorenzo.html",
-   "fuente": "Marca"
+   "t": "El Manchester United, nuevo colista de la Premier League tras perder con el Arsenal",
+   "x": "El cuadro dirigido por Mauricio Pochettino es el último clasificado de la liga de fútbol inglesa, una tesitura que no sucedía a estas alturas de la temporada desde hace 90 años.",
+   "link": "https://www.20minutos.es/deportes/futbol/manchester-united-nuevo-colista-premier-league-tras-perder-con-arsenal_7075932_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Los ángeles de la guarda de Cristina Gutiérrez: \"Calleja me salvó ya en Kazajstán y ahora otra vez junto a Santana\"",
-   "x": "La burgalesa charla con MARCA respecto a sus aspiraciones en el Dakar 2027, donde quiere brillar ante los grandes de Toyota, Aston Martin y Ford",
-   "link": "https://www.marca.com/motor/dakar/2026/12/18/cristina-gutierrez-estaria-guay-decir-has-ganado-alonso-vez-vida.html",
-   "fuente": "Marca"
+   "t": "Sergio Scariolo, nuevo entrenador del Hapoel Tel Aviv",
+   "x": "El exentrenador del Real Madrid regresa de esta manera a la élite europea.",
+   "link": "https://www.20minutos.es/deportes/baloncesto/sergio-scariolo-nuevo-entrenador-hapoel-tel-aviv_7075855_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Raúl no quiere repetir la historia",
-   "x": "El técnico busca en Tenerife su primera victoria a domicilio y la quinta de los azules, tantas como lograron en toda la Liga regular 2023-24",
-   "link": "https://www.marca.com/futbol/oviedo/2026/12/18/raul-quiere-repetir-historia-oviedo-puntos-quedo-paso-primera.html",
-   "fuente": "Marca"
+   "t": "La brutal patada de Gerard Martín en la cara de Gorrotxategi que provocó su expulsión: el jugador fue trasladado al hospital",
+   "x": "El jugador del FC Barcelona golpeó involuntariamente la cara del futbolista vasco al intentar rematar un balón dentro del área durante la primera parte del partido.",
+   "link": "https://www.20minutos.es/deportes/futbol/brutal-patada-gerard-martin-cara-gorrotxategi-que-provoco-su-expulsion-jugador-fue-trasladado-hospital_7075786_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Netflix hace de oro a la FIFA con el contrato deportivo más costoso de su historia: 4.000 millones por dos Mundiales",
-   "x": "Netflix será la plataforma exclusiva en Estados Unidos para ver la Copa Mundial de la FIFA 2030 y 2034. Todos los partidos estarán disponibles en inglés y español",
-   "link": "https://www.marca.com/futbol/mundial/2026/12/18/netflix-firma-mundial-futbol-contrato-deportivo-costoso-historia-4-000-millones.html",
-   "fuente": "Marca"
+   "t": "Jota Jordi se sincera sobre su salida de 'El Chiringuito': \"Hay gente que puede estar decepcionada, pero no podía más\"",
+   "x": "El tertuliano catalán explicó el motivo por el que ha decidido salir del programa de Pedrerol.",
+   "link": "https://www.20minutos.es/deportes/futbol/jota-jordi-se-sincera-sobre-su-salida-chiringuito-hay-gente-que-puede-estar-decepcionada-pero-no-podia-mas_7075740_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "cultura",
+   "t": "La cantera de voces blancas que juega en las grandes ligas de la música clásica",
+   "x": "Los Pequeños Cantores de la ORCAM, dirigidos por Ana González, afrontan un exigente Honegger navideño antes de ponerse a las órdenes de Simon Rattle y regresar al Teatro Real con ‘La Gioconda’",
+   "link": "https://elpais.com/cultura/2026-12-21/la-cantera-de-voces-blancas-que-juega-en-las-grandes-ligas-de-la-musica-clasica.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Todo el mundo bajo sospecha",
+   "x": "En la Venecia tardomedieval se mezclaban las noticias con los relatos fantasiosos, las intrigas y chivatazos anónimos, no muy distinto a lo que sucede en nuestros tiempos",
+   "link": "https://elpais.com/cultura/2026-12-19/todo-el-mundo-bajo-sospecha.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "China suspende la proyección anticipada de ‘Dune: Parte tres’",
+   "x": "Varias proyecciones previas han sido canceladas después de que la diseñadora de vestuario dijera que se inspiró en una túnica del Dalái Lama",
+   "link": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
+   "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
@@ -151,30 +172,9 @@
   },
   {
    "sec": "cultura",
-   "t": "Todo el mundo bajo sospecha",
-   "x": "En la Venecia tardomedieval se mezclaban las noticias con los relatos fantasiosos, las intrigas y chivatazos anónimos, no muy distinto a lo que sucede en nuestros tiempos",
-   "link": "https://elpais.com/cultura/2026-12-19/todo-el-mundo-bajo-sospecha.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Le debemos tantos momentos gozosos, señor Spielberg",
-   "x": "El director, que cumple 80 años, ha firmado algunas de las películas más memorables de la historia del cine y sigue siendo un incansable creador de historias",
-   "link": "https://elpais.com/cultura/cine/2026-12-18/le-debemos-tantos-momentos-gozosos-senor-spielberg.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Deva Cassel, modelo y actriz: “Es duro crecer bajo las comparaciones constantes”",
-   "x": "La intérprete, de 22 años, hija de Mónica Bellucci y Vincent Cassel, estrena la película ‘Año Cero’ donde interpreta a la virgen María durante el primer año de la vida de Jesucristo",
-   "link": "https://elpais.com/cultura/2026-12-20/deva-cassel-modelo-y-actriz-es-duro-crecer-bajo-las-comparaciones-constantes.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Ignatius J. Reilly, “kilómetro cero de la comedia incómoda”, la lía en viñetas",
-   "x": "Albert Monteys adapta a la novela gráfica ‘La conjura de los necios’, la obra maldita de John Kennedy Toole: “Diseñar a su protagonista ha sido casi como dibujar a Superman o a Batman”",
-   "link": "https://elpais.com/cultura/2026-12-19/ignatius-j-reilly-kilometro-cero-de-la-comedia-incomoda-la-lia-en-vinetas.html",
+   "t": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
+   "x": "Los galardones de los productores confirman el buen año del audiovisual español. Raúl Arévalo y Carmen Machi ganan los premios de interpretación en televisión",
+   "link": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
    "fuente": "El País Cultura"
   }
  ]

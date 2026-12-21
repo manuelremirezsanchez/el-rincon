@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "radios": {
   "rne": [
    "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high"
@@ -16,6 +16,9 @@
   ],
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
+  ],
+  "cien": [
+   "https://cadena100-cope-rrcast.flumotion.com/cope/cadena100.mp3"
   ],
   "marca": [
    "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",
