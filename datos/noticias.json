@@ -1,90 +1,83 @@
 {
- "fecha": "2026-12-21",
- "fechaTexto": "Noticias del lunes 21 de diciembre",
+ "fecha": "2026-12-22",
+ "fechaTexto": "Noticias del martes 22 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "La banca española anticipa un freno en la concesión de hipotecas ante las condiciones más estrictas y el rally de precios",
-   "x": "BBVA Research calcula que el encarecimiento de la financiación ha contribuido a contener las nuevas operaciones de crédito hasta un 1,1% este año.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-anticipa-moderacion-hipotecas_7075316_0.html",
+   "t": "España amanece pendiente del Gordo: 2.870 millones en premios y un sorteo que estrena más de 100.000 bolas",
+   "x": "A pocas horas de que comience el Sorteo Extraordinario de Lotería de Navidad 2026, te contamos todas las novedades y cambios de este año.",
+   "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
-   "x": "El club blanco venció al equipo gallego por 0-3, tras el doblete de Mbappé y el tanto de Bellingham.",
-   "link": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
+   "t": "La Lotería de Navidad, desde dentro: te mostramos en directo todos los entresijos del sorteo, la cola, los disfrazados...",
+   "x": "En directo desde el Teatro Real: te mostramos todos los entresijos del Sorteo de El Gordo, la cola, los disfrazados, los preparativos...",
+   "link": "https://www.20minutos.es/loterias/loteria-navidad/directo-desde-teatro-real-te-mostramos-todos-los-entresijos-loteria-navidad-cola-los-disfrazados-los-preparativos_7076243_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los profesores organizan cajas de resistencia, rifas 'merchandising' y colectas para mantener la huelga",
-   "x": "El colectivo de profesionales educativos organizan rifas, conciertos solidarios y ventas de productos sobre la 'marea verde' para disponer de fondos adicionales y apoyar financieramente a los docentes que secundan los…",
-   "link": "https://www.20minutos.es/madrid/los-profesores-organizan-cajas-resistencia-merchandising-rifas-para-soportar-los-dias-sin-sueldo-mantener-huelga-madrid_7074382_0.html",
+   "t": "Anatomía de un Gordo menguante: el premio pierde un 20% de valor en una década por la inflación",
+   "x": "La no deflactación de los 328.000 euros ha ido erosionando la capacidad de compra del número ganador. Su cuantía lleva congelada desde 2011, la racha más larga en 90 años.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/anatomia-un-gordo-menguante-primer-premio-pierde-un-20-su-valor-10-anos-por-inflacion_7076393_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Descubre tu perfil de salud: ¿Qué dicen tus hábitos sobre cómo te cuidas?",
-   "x": "La alimentación, el ejercicio, el descanso y el bienestar emocional influyen en la salud. Te retamos a conocer qué aspectos de tu rutina puedes mejorar con este test.",
-   "link": "https://www.20minutos.es/salud/descubre-perfil-salud-dicen-tus-habitos-diarios-como-te-cuidas_7074344_0.html",
+   "t": "Cuánto se queda Hacienda de cada décimo premiado: cuáles tienen retención y cuáles no",
+   "x": "El sorteo extraordinario reparte este año hasta 2.870 millones de euros en premios entre los 205 millones de décimos emitidos.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-se-queda-hacienda-por-cada-decimo-premiado-loteria-navidad-que-premios-tienen-retencion-cuales-no_7071778_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La elección de la Mesa del Congreso pone a prueba el juego de estrategias de los partidos en el primer examen de la nueva legislatura",
-   "x": "PP y Vox se harán con cinco de los nueve puestos del órgano, mientras el PSOE aspira a contar con los cuatro restantes, aunque Frente Amplio también quiere una vacante.",
-   "link": "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html",
+   "t": "Los consejos de los expertos a los ganadores del Gordo: amortizar la hipoteca, invertir o darse \"caprichos\"",
+   "x": "Con la llegada del Sorteo Extraordinario de la Lotería de Navidad, surge la misma pregunta entre los afortunados: ¿Conviene gastar o invertir los 400.000 euros del primer premio?",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-consejos-los-expertos-los-ganadores-gordo-revisar-las-deudas-invertir-amortizar-hipoteca-guardar-para-caprichos_7076334_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los oncólogos piden \"cautela\" con el test para detectar cáncer aprobado en EEUU por los falsos positivos",
-   "x": "Desde el CNIO y la SEOM llaman a la prudencia y recuerdan que la prueba \"no va a sustituir a los actuales programas de cribado\" porque antes tendría que \"demostrar que reducen la mortalidad por cáncer\".",
-   "link": "https://www.20minutos.es/salud/los-oncologos-espanoles-piden-cautela-con-test-para-detectar-cancer-aprobado-eeuu-mejorar-su-sensibilidad-por-los-falsos-positivos_7075321_0.html",
+   "t": "Juana Rivas, el maquinista del Alvia, García Ortiz, los líderes del 'procès'... estos han sido los indultos más sonados de la era Sánchez",
+   "x": "En dos legislaturas el Ejecutivo de Pedro Sánchez ha aprobado 202 indultos.",
+   "link": "https://www.20minutos.es/nacional/juana-rivas-maquinista-alvia-garcia-ortiz-los-lideres-proces-estos-han-sido-los-indultos-mas-sonados-era-sanchez_7076103_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El BOE confirma el cambio en las nóminas de los trabajadores a partir de enero de 2027: así afectará a tu sueldo",
-   "x": "Los trabajadores tendrán que afrontar una actualización de las cotizaciones a la Seguridad Social desde el 1 de enero.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/confirma-cambio-nominas-trabajadores-partir-enero-afectara-sueldo_7074185_0.html",
+   "t": "El Starship de SpaceX alcanza la órbita y despliega 24 satélites en su decimosexto vuelo",
+   "x": "La nave completará unas 22 horas y media de vuelo antes de intentar regresar a la Tierra y ser atrapada por los brazos mecánicos de la plataforma de lanzamiento en Texas.",
+   "link": "https://www.20minutos.es/tecnologia/actualidad/starship-spacex-alcanza-orbita-despliega-24-satelites-su-decimosexto-vuelo-prueba_7076457_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La mejora del aire en Madrid lleva a la UE a cerrar el expediente y evita una multa a España",
-   "x": "Bruselas archiva el expediente abierto por los incumplimientos de dióxido de nitrógeno registrados entre 2017 y 2018 en la capital.",
-   "link": "https://www.20minutos.es/madrid/limpieza-aire-madrid-los-ultimos-cinco-anos-lleva-ue-cerrar-expediente-por-contaminacion-evita-multa-espana_7075405_0.html",
+   "t": "Page desvela su afición por los cruceros: \"Es pisar el barco y dormir bien\"",
+   "x": "El presidente de Castilla-La Mancha visitó el programa de Pablo Motos para presentar su nuevo libro, 'Luces de emergencia'.",
+   "link": "https://www.20minutos.es/television/emiliano-garcia-page-desvela-hormiguero-su-aficion-por-los-cruceros-es-pisar-barco-empezar-dormir-bien_7076430_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "¿Qué nos deparará el 2027? Julio Antonio, astrólogo de '20minutos', da las predicciones para los 12 signos del zodiaco",
-   "x": "Julio Antonio, astrólogo de 20minutos, nos desvela qué les deparará el nuevo año 2027 a los signos del zodiaco.",
-   "link": "https://www.20minutos.es/gente/que-deparara-2027-julio-antonio-astrologo-20minutos-adelanta-predicciones-12-signos-zodiaco_7075367_0.html",
+   "t": "¿Por qué me levanto con la tripa plana y acabo el día con la barriga hinchada?",
+   "x": "Distensión abdominal es el nombre que le damos a esa incómoda sensación de hinchazón.",
+   "link": "https://www.20minutos.es/salud/por-que-me-levanto-con-tripa-plana-acabo-dia-con-barriga-hinchada_7074434_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El comentado despiste de Javier Bardem con Penélope Cruz y sus hijos en los Forqué: \"Soy inaguantable\"",
-   "x": "El actor protagonizó ante los medios un divertido y espontáneo momento.",
-   "link": "https://www.20minutos.es/gente/comentado-despiste-javier-bardem-con-penelope-cruz-sus-hijos-los-forque-soy-inaguantable-muchas-ocasiones_7075910_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Un cráneo de 7.000 años revela que los humanos arrancaban cabelleras y guardaban las cabezas de sus enemigos como trofeos",
-   "x": "El cuero cabelludo fue desprendido cuidadosamente, posiblemente de una sola pieza.",
-   "link": "https://www.20minutos.es/ciencia/craneo-anos-revela-humanos-arrancaban-cabelleras-guardaban-cabezas-enemigos-trofeos_7075925_0.html",
+   "t": "El flashmob que llevó la luz de la Navidad a la calle: 70 artistas conectados por una energía especial",
+   "x": "La magia de la Navidad la creamos las personas. Y, para demostrarlo, Endesa organizó un flashmob frente a la estación Príncipe Pío de Madrid en el que más de 70 artistas lograron una conexión electrizante con el público.",
+   "link": "https://www.20minutos.es/branded-content/flashmob-navidad-endesa-2026_7075152_4.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
-   "x": "\"Entre las máquinas de cardio y las mancuernas, es Henry contra Henry. Su imponente físico es la mejor prueba de cuánto disfruta de este desafío\"",
-   "link": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html",
-   "fuente": "Marca"
+   "t": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
+   "x": "El club blanco venció al equipo gallego por 0-3, tras el doblete de Mbappé y el tanto de Bellingham.",
+   "link": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
@@ -123,58 +116,58 @@
   },
   {
    "sec": "deportes",
-   "t": "La brutal patada de Gerard Martín en la cara de Gorrotxategi que provocó su expulsión: el jugador fue trasladado al hospital",
-   "x": "El jugador del FC Barcelona golpeó involuntariamente la cara del futbolista vasco al intentar rematar un balón dentro del área durante la primera parte del partido.",
-   "link": "https://www.20minutos.es/deportes/futbol/brutal-patada-gerard-martin-cara-gorrotxategi-que-provoco-su-expulsion-jugador-fue-trasladado-hospital_7075786_0.html",
+   "t": "Fechas y horarios de los octavos de final de la Copa del Rey: el Atlético juega en plena noche de Reyes y el Real Madrid el 6 de enero",
+   "x": "Los dos grandes equipos de la capital española disputarán sus respectivos compromisos durante la festividad más esperada por los niños españoles.",
+   "link": "https://www.20minutos.es/deportes/futbol/fechas-horarios-los-octavos-final-copa-rey-atletico-juega-plena-noche-reyes-real-madrid-6-enero_7076407_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Jota Jordi se sincera sobre su salida de 'El Chiringuito': \"Hay gente que puede estar decepcionada, pero no podía más\"",
-   "x": "El tertuliano catalán explicó el motivo por el que ha decidido salir del programa de Pedrerol.",
-   "link": "https://www.20minutos.es/deportes/futbol/jota-jordi-se-sincera-sobre-su-salida-chiringuito-hay-gente-que-puede-estar-decepcionada-pero-no-podia-mas_7075740_0.html",
+   "t": "Kimi Antonelli se reúne con el papa León XIV y Giorgia Meloni tras conquistar el Mundial de Fórmula 1",
+   "x": "El piloto de Mercedes sostuvo una audiencia con el sumo pontífice católico y la primera ministra italiana una vez finalizada la temporada.",
+   "link": "https://www.20minutos.es/deportes/deportes_motor/formula-1/kimi-antonelli-se-reune-con-papa-leon-xiv-giorgia-meloni-tras-conquistar-mundial-formula-1_7076366_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "cultura",
-   "t": "La cantera de voces blancas que juega en las grandes ligas de la música clásica",
-   "x": "Los Pequeños Cantores de la ORCAM, dirigidos por Ana González, afrontan un exigente Honegger navideño antes de ponerse a las órdenes de Simon Rattle y regresar al Teatro Real con ‘La Gioconda’",
-   "link": "https://elpais.com/cultura/2026-12-21/la-cantera-de-voces-blancas-que-juega-en-las-grandes-ligas-de-la-musica-clasica.html",
+   "t": "El infinito Luis Escobar: mucho más que el marqués más berlanguiano",
+   "x": "El director escénico, guionista, cineasta, autor, empresario, escritor y actor es meticulosamente diseccionado en una exposición en Madrid",
+   "link": "https://elpais.com/cultura/2026-12-22/el-infinito-luis-escobar-mucho-mas-que-el-marques-mas-berlanguiano.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Todo el mundo bajo sospecha",
-   "x": "En la Venecia tardomedieval se mezclaban las noticias con los relatos fantasiosos, las intrigas y chivatazos anónimos, no muy distinto a lo que sucede en nuestros tiempos",
-   "link": "https://elpais.com/cultura/2026-12-19/todo-el-mundo-bajo-sospecha.html",
+   "t": "La “romería” china de Carla Simón",
+   "x": "La laureada cineasta española visita por primera vez China con una retrospectiva de su obra",
+   "link": "https://elpais.com/cultura/2026-12-22/la-romeria-china-de-carla-simon.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "China suspende la proyección anticipada de ‘Dune: Parte tres’",
-   "x": "Varias proyecciones previas han sido canceladas después de que la diseñadora de vestuario dijera que se inspiró en una túnica del Dalái Lama",
-   "link": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
+   "t": "La retirada indefinida de Roca Rey, una seria voltereta envuelta en opacidad",
+   "x": "El peruano es una primera figura y, junto a Morante, el torero que más interés despierta en las taquillas",
+   "link": "https://elpais.com/cultura/2026-12-21/la-retirada-indefinida-de-roca-rey-una-seria-voltereta-envuelta-en-opacidad.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Gregorio Prieto, el artista de la Generación del 27 a quien ‘La bola negra’ sacó de su letargo",
-   "x": "Las pinturas y fotografías de marineros y esculturas clásicas del creador manchego marcan una de las referencias visuales de la película, cuya repercusión ha propiciado un interés renovado por su obra, expuesta en su…",
-   "link": "https://elpais.com/cultura/2026-12-20/gregorio-prieto-el-artista-de-la-generacion-del-27-a-quien-la-bola-negra-saco-de-su-letargo.html",
+   "t": "La actriz Carmen Maura, premio Goya de Honor 2027: “Nunca pensé en que quería llegar a ningún lado”",
+   "x": "Con cinco décadas de carrera a sus espaldas y numerosos galardones, es una de las grandes intérpretes del cine español y una figura del cine europeo. Este año, además, está nominada por ‘Calle Málaga’, de Maryam Touzani",
+   "link": "https://elpais.com/cultura/cine/2026-12-21/la-actriz-carmen-maura-premio-goya-de-honor-2027-nunca-pense-en-que-queria-llegar-a-ningun-lado.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Hyperpop, la banda sonora de esta época acelerada",
-   "x": "De la experimentación de Sophie al ‘Brat Summer’ de Charli XCX, una escena nacida en internet que acabó siendo absorbida por la propia industria que cuestionaba",
-   "link": "https://elpais.com/cultura/2026-12-20/hyperpop-la-banda-sonora-de-esta-epoca-acelerada.html",
+   "t": "La Academia de Bellas Artes acoge al juglar más sabio",
+   "x": "El etnógrafo Joaquín Díaz ingresa en la real institución tras 60 años dedicado a recuperar las tradiciones populares",
+   "link": "https://elpais.com/cultura/2026-12-21/la-academia-de-bellas-artes-acoge-al-juglar-mas-sabio.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "‘La bola negra’, la serie ‘El castillo’ y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
-   "x": "Los galardones de los productores confirman el buen año del audiovisual español. Raúl Arévalo y Carmen Machi ganan los premios de interpretación en televisión",
-   "link": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
+   "t": "Roca Rey deja de torear por tiempo indefinido por un problema de corazón",
+   "x": "El torero peruano estaba fuera de las ferias de Fallas y San Isidro",
+   "link": "https://elpais.com/cultura/2026-12-21/roca-rey-deja-de-torear-por-tiempo-indefinido-por-un-problema-de-corazon.html",
    "fuente": "El País Cultura"
   }
  ]
