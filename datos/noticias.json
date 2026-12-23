@@ -1,132 +1,160 @@
 {
- "fecha": "2026-12-22",
- "fechaTexto": "Noticias del martes 22 de diciembre",
+ "fecha": "2026-12-23",
+ "fechaTexto": "Noticias del miércoles 23 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "España amanece pendiente del Gordo: 2.870 millones en premios y un sorteo que estrena más de 100.000 bolas",
-   "x": "A pocas horas de que comience el Sorteo Extraordinario de Lotería de Navidad 2026, te contamos todas las novedades y cambios de este año.",
-   "link": "https://www.20minutos.es/nacional/loteria-navidad-directo-cambios-sorteo-horario-gordo-ultimas-noticias_7071816_6.html",
+   "t": "Feijóo tira de contactos europeos para informarse ante la \"obstrucción\" de Moncloa: \"No han pasado ni un papel de Presupuestos\"",
+   "x": "En el PP consideran insuficiente la documentación remitida por el Gobierno, que reducen a 24 páginas y un Excel de información nueva, y reclaman conocer la posición española ante la negociación del presupuesto de la UE…",
+   "link": "https://www.20minutos.es/nacional/feijoo-tira-contactos-europeos-para-informarse-ante-obstruccion-moncloa-no-han-pasado-ni-un-papel-presupuestos_7076826_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La Lotería de Navidad, desde dentro: te mostramos en directo todos los entresijos del sorteo, la cola, los disfrazados...",
-   "x": "En directo desde el Teatro Real: te mostramos todos los entresijos del Sorteo de El Gordo, la cola, los disfrazados, los preparativos...",
-   "link": "https://www.20minutos.es/loterias/loteria-navidad/directo-desde-teatro-real-te-mostramos-todos-los-entresijos-loteria-navidad-cola-los-disfrazados-los-preparativos_7076243_0.html",
+   "t": "Sánchez acaba su mandato como el presidente que más decretos ley ha promulgado en la historia",
+   "x": "El presidente en funciones ha impulsado 208 iniciativas de este tipo en ocho años y medio mientras Felipe González promulgó 130 en catorce; Aznar, 127 en ocho; Zapatero, 108 en siete; Rajoy, 107 en siete;",
+   "link": "https://www.20minutos.es/nacional/sanchez-acabara-su-mandato-como-presidente-que-mas-decretos-ley-ha-promulgado-historia-democracia_7076829_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Anatomía de un Gordo menguante: el premio pierde un 20% de valor en una década por la inflación",
-   "x": "La no deflactación de los 328.000 euros ha ido erosionando la capacidad de compra del número ganador. Su cuantía lleva congelada desde 2011, la racha más larga en 90 años.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/anatomia-un-gordo-menguante-primer-premio-pierde-un-20-su-valor-10-anos-por-inflacion_7076393_0.html",
+   "t": "Clint Eastwood, el vaquero del nuevo Oeste que acabó con el \"cine para machos\"",
+   "x": "Eastwood protagonizó y dirigió Cry Macho (2021) pasados los 90 años, una película sobre la vejez y la redención.",
+   "link": "https://www.20minutos.es/internacional/clint-eastwood-vaquero-nuevo-oeste-que-acabo-con-cine-para-machos_7076960_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Cuánto se queda Hacienda de cada décimo premiado: cuáles tienen retención y cuáles no",
-   "x": "El sorteo extraordinario reparte este año hasta 2.870 millones de euros en premios entre los 205 millones de décimos emitidos.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-se-queda-hacienda-por-cada-decimo-premiado-loteria-navidad-que-premios-tienen-retencion-cuales-no_7071778_0.html",
+   "t": "La gripe del camello, el coronavirus de Oriente Medio que regresa y vuelve a preocupar a la OMS",
+   "x": "Los especialistas señalan a '20minutos' algunos puntos de \"incertidumbre\" como el vínculo de los casos identificados en el país asiático, pero también destacan que la alta letalidad se asocia a una baja transmisibilidad.",
+   "link": "https://www.20minutos.es/salud/gripe-camello-coronavirus-oriente-medio-que-regresa-vigila-oms-china-necesitamos-saber-cual-es-origen_7076234_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los consejos de los expertos a los ganadores del Gordo: amortizar la hipoteca, invertir o darse \"caprichos\"",
-   "x": "Con la llegada del Sorteo Extraordinario de la Lotería de Navidad, surge la misma pregunta entre los afortunados: ¿Conviene gastar o invertir los 400.000 euros del primer premio?",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-consejos-los-expertos-los-ganadores-gordo-revisar-las-deudas-invertir-amortizar-hipoteca-guardar-para-caprichos_7076334_0.html",
+   "t": "Así se debe llenar el carro de la compra para vivir más y mejor",
+   "x": "Unos pocos consejos en el supermercado pueden mejorar fácilmente tus hábitos y hacerlos mucho más saludables.",
+   "link": "https://www.20minutos.es/salud/nutricion/asi-se-debe-llenar-carro-compra-para-vivir-mas-mejor_7074787_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Juana Rivas, el maquinista del Alvia, García Ortiz, los líderes del 'procès'... estos han sido los indultos más sonados de la era Sánchez",
-   "x": "En dos legislaturas el Ejecutivo de Pedro Sánchez ha aprobado 202 indultos.",
-   "link": "https://www.20minutos.es/nacional/juana-rivas-maquinista-alvia-garcia-ortiz-los-lideres-proces-estos-han-sido-los-indultos-mas-sonados-era-sanchez_7076103_0.html",
+   "t": "Los alumnos de Madrid estrenan un aula virtual para preparar la PAU durante la huelga con IA y simulacros",
+   "x": "La Comunidad activa este miércoles su nuevo portal educativo para que los estudiantes de 2º de Bachillerato repasen temario en casa y se preparen de cara a la selectividad.",
+   "link": "https://www.20minutos.es/madrid/los-alumnos-madrid-estrenan-un-aula-virtual-para-repasar-pau-durante-huelga-con-asistente-ia-ejercicios-simulacros_7076685_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El Starship de SpaceX alcanza la órbita y despliega 24 satélites en su decimosexto vuelo",
-   "x": "La nave completará unas 22 horas y media de vuelo antes de intentar regresar a la Tierra y ser atrapada por los brazos mecánicos de la plataforma de lanzamiento en Texas.",
-   "link": "https://www.20minutos.es/tecnologia/actualidad/starship-spacex-alcanza-orbita-despliega-24-satelites-su-decimosexto-vuelo-prueba_7076457_0.html",
+   "t": "Adelante Andalucía y BNG constituyen un grupo parlamentario conjunto en el Congreso",
+   "x": "Ambas formaciones han optado por esta fórmula por considerar que es la que les ofrece más capacidad de intervención política en la Cámara Baja.",
+   "link": "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Page desvela su afición por los cruceros: \"Es pisar el barco y dormir bien\"",
-   "x": "El presidente de Castilla-La Mancha visitó el programa de Pablo Motos para presentar su nuevo libro, 'Luces de emergencia'.",
-   "link": "https://www.20minutos.es/television/emiliano-garcia-page-desvela-hormiguero-su-aficion-por-los-cruceros-es-pisar-barco-empezar-dormir-bien_7076430_0.html",
+   "t": "El año que cambió el mapa del aceite de oliva en España y en el mundo",
+   "x": "La compra de DEOLEO, la propietaria de Carbonell y Hojiblanca, por parte de las españolas DCOOP y Acesur, tras desembolsar 520 millones de euros fortalece el liderazgo español en la producción y comercialización de…",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ano-cambio-mapa-aceite-oliva-espana-mundo_7075521_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "¿Por qué me levanto con la tripa plana y acabo el día con la barriga hinchada?",
-   "x": "Distensión abdominal es el nombre que le damos a esa incómoda sensación de hinchazón.",
-   "link": "https://www.20minutos.es/salud/por-que-me-levanto-con-tripa-plana-acabo-dia-con-barriga-hinchada_7074434_0.html",
+   "t": "Desconvocada la huelga de los trabajadores de los filtros de seguridad de El Prat",
+   "x": "La protesta comenzó el pasado 4 de diciembre para denunciar la \"falta de personal\" y la \"sobrecarga de trabajo\" de la plantilla.",
+   "link": "https://www.20minutos.es/cataluna/barcelona/desconvocada-huelga-los-trabajadores-los-filtros-seguridad-prat_7076941_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El flashmob que llevó la luz de la Navidad a la calle: 70 artistas conectados por una energía especial",
-   "x": "La magia de la Navidad la creamos las personas. Y, para demostrarlo, Endesa organizó un flashmob frente a la estación Príncipe Pío de Madrid en el que más de 70 artistas lograron una conexión electrizante con el público.",
-   "link": "https://www.20minutos.es/branded-content/flashmob-navidad-endesa-2026_7075152_4.html",
+   "t": "La Lotería de Navidad desata la locura con siete quintos premios seguidos y un Gordo para Burgos",
+   "x": "El primer premio deja más de 800 millones en Aranda de Duero, donde se han vendido prácticamente 202 series del 11.076, dotado con cuatro millones de euros a la serie (400.000 euros al décimo).",
+   "link": "https://www.20minutos.es/loterias/loteria-navidad/loteria-navidad-desata-locura-con-un-sorteo-marcado-por-siete-quintos-premios-seguidos-inicio-un-gordo-para-burgos_7076741_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El Real Madrid golea al Dépor con un Mbappé demoledor y acaba el año a 8 puntos del Barça en Liga",
-   "x": "El club blanco venció al equipo gallego por 0-3, tras el doblete de Mbappé y el tanto de Bellingham.",
-   "link": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
-   "fuente": "20minutos"
+   "t": "Bellingham rompe a llorar en su regreso a casa",
+   "x": "El centrocampista recibe la máxima distinción civil de Dudley, su localidad natal, y dedica buena parte de su discurso a recordar a su familia y, especialmente, a su abuela",
+   "link": "https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Marcos Llorente, sobre los pitos de la afición del Celta: \"Supongo que serían gente de izquierdas\"",
-   "x": "El lateral rojiblanco compareció en zona mixta tras el triunfo del Atleti ante el Celta (0-2).",
-   "link": "https://www.20minutos.es/deportes/futbol/marcos-llorente-sobre-los-pitos-aficion-celta-balaidos-supongo-que-por-un-tema-politico-serian-gente-izquierdas_7075924_0.html",
-   "fuente": "20minutos"
+   "t": "¡Pepe Mel ya está en casa!",
+   "x": "El técnico abandona el hospital dando las gracias a todos los sanitarios",
+   "link": "https://www.marca.com/futbol/2026/12/22/pepe-mel-casa.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Mbappé, doblete y celebración en su cumpleaños: 17 goles en Liga y velas en Riazor",
-   "x": "El francés cumplió 28 años este 20 de diciembre y lo celebró anotando dos goles frente al Dépor.",
-   "link": "https://www.20minutos.es/deportes/futbol/mbappe-doblete-celebracion-grande-dia-su-cumpleanos-sumo-17-goles-liga-soplo-las-velas-riazor_7075947_0.html",
-   "fuente": "20minutos"
+   "t": "Rubén Cantero, el compañero de Lamine al que le ha tocado el segundo premio",
+   "x": "Ahora juega en el Hércules, pero pasó por el Juvenil A del Barcelona",
+   "link": "https://www.marca.com/futbol/2026/12/22/ruben-cantero-companero-lamine-le-tocado-segundo-premio-loteria.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Arbeloa ironiza sobre los árbitros tras una nueva derrota: \"Son perfectos, no cometen errores\"",
-   "x": "El entrenador del Fulham analizó la derrota de este sábado ante los Leeds.",
-   "link": "https://www.20minutos.es/deportes/futbol/alvaro-arbeloa-ironiza-sobre-los-arbitros-tras-una-nueva-derrota-son-perfectos-no-cometen-errores-son-los-mejores_7075848_0.html",
-   "fuente": "20minutos"
+   "t": "Le Normand, un 'tapado' en el mercado del Atlético",
+   "x": "El club contempla hacer caja con el central para poder acometer fichajes... mientras el Inter de Milán lo sitúa en su agenda",
+   "link": "https://www.marca.com/futbol/atletico/2026/12/22/le-normand-tapado-mercado-atletico.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "El Manchester United, nuevo colista de la Premier League tras perder con el Arsenal",
-   "x": "El cuadro dirigido por Mauricio Pochettino es el último clasificado de la liga de fútbol inglesa, una tesitura que no sucedía a estas alturas de la temporada desde hace 90 años.",
-   "link": "https://www.20minutos.es/deportes/futbol/manchester-united-nuevo-colista-premier-league-tras-perder-con-arsenal_7075932_0.html",
-   "fuente": "20minutos"
+   "t": "Dana White revela que Fedor Emelianenko rechazó 40 millones por pelear con Brock Lesnar",
+   "x": "El ex peleador ruso, considerado uno de los más grandes de todos los tiempos, llegó a reirse de la oferta realizada por la UFC",
+   "link": "https://www.marca.com/combates-ufc/2026/12/22/dana-white-revela-fedor-emelianenko-rechazo-40-millones-pelear-brock-lesnar.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Sergio Scariolo, nuevo entrenador del Hapoel Tel Aviv",
-   "x": "El exentrenador del Real Madrid regresa de esta manera a la élite europea.",
-   "link": "https://www.20minutos.es/deportes/baloncesto/sergio-scariolo-nuevo-entrenador-hapoel-tel-aviv_7075855_0.html",
-   "fuente": "20minutos"
+   "t": "Prados se rompe el cruzado de la rodilla derecha 15 meses después de sufrir la misma lesión en la izquierda",
+   "x": "Recibe el calor del vestuario y se fija en Galarreta, que salió adelante de tres roturas LCA",
+   "link": "https://www.marca.com/futbol/athletic/2026/12/22/prados-rompe-cruzado-rodilla-derecha-15-meses-despues-sufrir-lesion-izquierda.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Fechas y horarios de los octavos de final de la Copa del Rey: el Atlético juega en plena noche de Reyes y el Real Madrid el 6 de enero",
-   "x": "Los dos grandes equipos de la capital española disputarán sus respectivos compromisos durante la festividad más esperada por los niños españoles.",
-   "link": "https://www.20minutos.es/deportes/futbol/fechas-horarios-los-octavos-final-copa-rey-atletico-juega-plena-noche-reyes-real-madrid-6-enero_7076407_0.html",
-   "fuente": "20minutos"
+   "t": "La Diputación de Pontevedra propone que buena parte del Mundial 2030 se financie con el alquiler de Balaídos",
+   "x": "La propuesta será llevada al pleno del Ayuntamiento de Vigo",
+   "link": "https://www.marca.com/futbol/celta/2026/12/22/diputacion-pontevedra-propone-buena-parte-mundial-2030-financie-alquiler-balaidos.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Kimi Antonelli se reúne con el papa León XIV y Giorgia Meloni tras conquistar el Mundial de Fórmula 1",
-   "x": "El piloto de Mercedes sostuvo una audiencia con el sumo pontífice católico y la primera ministra italiana una vez finalizada la temporada.",
-   "link": "https://www.20minutos.es/deportes/deportes_motor/formula-1/kimi-antonelli-se-reune-con-papa-leon-xiv-giorgia-meloni-tras-conquistar-mundial-formula-1_7076366_0.html",
-   "fuente": "20minutos"
+   "t": "Javier Tintó: \"Si el Madrid llega a seis puntos del Barça al Clásico, gana la Liga\"",
+   "x": "'El Corrillo' es el tiempo de opinión de Directo MARCA",
+   "link": "https://www.marca.com/radio/2026/12/22/javier-tinto-madrid-llega-seis-puntos-barca-clasico-gana-liga.html",
+   "fuente": "Marca"
+  },
+  {
+   "sec": "cultura",
+   "t": "Cuando el verde se vuelve gris: una exposición donde los colores se transforman",
+   "x": "El Museo Universidad de Navarra reúne obras modernas y contemporáneas que invitan a entender el color como un fenómeno que muta ante nuestros ojos",
+   "link": "https://elpais.com/cultura/2026-12-23/cuando-el-verde-se-vuelve-gris-una-exposicion-donde-los-colores-se-transforman.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Míriam Bonastre Tur, o cómo tener millones de lectores en todo el mundo desde un pueblo de 21.000 habitantes",
+   "x": "La dibujante del cómic infantil superventas ‘Hooky’, que arrasó en internet y posteriormente en papel, repite el proceso con su nueva novela gráfica, ‘Marionetta’, dirigida a un público juvenil",
+   "link": "https://elpais.com/cultura/2026-12-23/miriam-bonastre-tur-o-como-tener-millones-de-lectores-en-todo-el-mundo-desde-un-pueblo-de-21000-habitantes.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "La retirada indefinida de Roca Rey, una seria voltereta envuelta en opacidad",
+   "x": "El peruano es una primera figura y, junto a Morante, el torero que más interés despierta en las taquillas",
+   "link": "https://elpais.com/cultura/2026-12-21/la-retirada-indefinida-de-roca-rey-una-seria-voltereta-envuelta-en-opacidad.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "La invitación a “narrar Barcelona” que desató una tempestad transatlántica",
+   "x": "El Ayuntamiento defiende como “política cultural” la elección de Piedad Bonnett para la residencia ante las críticas por opacidad y desigualdad con la literatura catalana",
+   "link": "https://elpais.com/cultura/2026-12-22/la-invitacion-a-narrar-barcelona-que-desato-una-tempestad-transatlantica.html",
+   "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
@@ -140,34 +168,6 @@
    "t": "La “romería” china de Carla Simón",
    "x": "La laureada cineasta española visita por primera vez China con una retrospectiva de su obra",
    "link": "https://elpais.com/cultura/2026-12-22/la-romeria-china-de-carla-simon.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "La retirada indefinida de Roca Rey, una seria voltereta envuelta en opacidad",
-   "x": "El peruano es una primera figura y, junto a Morante, el torero que más interés despierta en las taquillas",
-   "link": "https://elpais.com/cultura/2026-12-21/la-retirada-indefinida-de-roca-rey-una-seria-voltereta-envuelta-en-opacidad.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "La actriz Carmen Maura, premio Goya de Honor 2027: “Nunca pensé en que quería llegar a ningún lado”",
-   "x": "Con cinco décadas de carrera a sus espaldas y numerosos galardones, es una de las grandes intérpretes del cine español y una figura del cine europeo. Este año, además, está nominada por ‘Calle Málaga’, de Maryam Touzani",
-   "link": "https://elpais.com/cultura/cine/2026-12-21/la-actriz-carmen-maura-premio-goya-de-honor-2027-nunca-pense-en-que-queria-llegar-a-ningun-lado.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "La Academia de Bellas Artes acoge al juglar más sabio",
-   "x": "El etnógrafo Joaquín Díaz ingresa en la real institución tras 60 años dedicado a recuperar las tradiciones populares",
-   "link": "https://elpais.com/cultura/2026-12-21/la-academia-de-bellas-artes-acoge-al-juglar-mas-sabio.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Roca Rey deja de torear por tiempo indefinido por un problema de corazón",
-   "x": "El torero peruano estaba fuera de las ferias de Fallas y San Isidro",
-   "link": "https://elpais.com/cultura/2026-12-21/roca-rey-deja-de-torear-por-tiempo-indefinido-por-un-problema-de-corazon.html",
    "fuente": "El País Cultura"
   }
  ]
