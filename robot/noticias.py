@@ -142,7 +142,8 @@ def es_local(url):
 
 # Palabras que pueden ir en el nombre de una emisora nacional sin delatar una ciudad
 GENERICAS = {'radio', 'cadena', 'directo', 'vivo', 'en', 'online', 'stream', 'espana', 'nacional', 'oficial', 'emisora',
-             'live', 'fm', 'am', 'de', 'la', 'el', 'y', 'mp3', 'aac', 'high', 'low', 'main', 'rne', 'rtve', 'spain', 'es'}
+             'live', 'fm', 'am', 'de', 'la', 'el', 'y', 'mp3', 'aac', 'high', 'low', 'main', 'rne', 'rtve', 'spain', 'es',
+             'ocaac', 'oc'}  # así llama Onda Cero a su emisora nacional
 
 def nombre_raro(icy, permitidas):
     """La palabra del nombre (icy-name) que sobra: una ciudad o algo que no es el nombre de la cadena.

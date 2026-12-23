@@ -24,12 +24,12 @@ RINCON.preguntasVida = [
    público, y guarda en datos/radios.json solo las que suenan y no son de una ciudad. La web prueba primero
    esas comprobadas y, si no hay, estas. «buscar» es el nombre exacto con el que se busca en el listado. */
 RINCON.radios = [
- {id:'rne',    t:'Radio Nacional', buscar:'Radio Nacional|RNE Radio Nacional|RNE',  c:'#c8102e', ico:'📻', urls:['https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high','https://crtve-rne1.cast.addradio.de/crtve/rne1/main/mp3/high']},
+ {id:'rne',    t:'Radio Nacional', buscar:'Radio Nacional|RNE Radio Nacional|RNE',  c:'#c8102e', ico:'📻', urls:['https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high']},
  {id:'ser',    t:'Cadena SER',     buscar:'Cadena SER',            c:'#1e3a8a', ico:'🎙️', urls:['https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3','https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASERAAC.aac','https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER_SC']},
- {id:'cope',   t:'COPE',           buscar:'COPE',                  c:'#0369a1', ico:'📡', urls:['https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3','https://flucast31-h-cloud.flumotion.com/cope/net1.mp3','https://flucast-b02-01.flumotion.com/cope/net1.mp3']},
- {id:'ondacero',t:'Onda Cero',     buscar:'Onda Cero',             c:'#ea580c', ico:'🔶', urls:['https://atres-live.ondacero.es/live/ondacero/audio/master.mp3','https://ondacero.live.atresmedia.com/ondacero.mp3']},
+ {id:'cope',   t:'COPE',           buscar:'COPE',                  c:'#0369a1', ico:'📡', urls:['https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3','https://flucast31-h-cloud.flumotion.com/cope/net1.mp3']},
+ {id:'ondacero',t:'Onda Cero',     buscar:'Onda Cero',             c:'#ea580c', ico:'🔶', urls:['https://radio-atres-live.ondacero.es/api/livestream-redirect/OCAAC.aac','https://playerservices.streamtheworld.com/api/livestream-redirect/OCAAC.aac']},
  {id:'dial',   t:'Cadena Dial',    buscar:'Cadena Dial',           c:'#be185d', ico:'🎶', urls:['https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3','https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIALAAC.aac','https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_SC']},
- {id:'clasica',t:'Radio Clásica',  buscar:'Radio Clasica|RNE Radio Clasica', c:'#6b21a8', ico:'🎻', urls:['https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high','https://crtve-rnecla.cast.addradio.de/crtve/rnecla/main/mp3/high']},
- {id:'cien',   t:'Cadena 100',     buscar:'Cadena 100',            c:'#15803d', ico:'💯', urls:['https://cadena100-cope-rrcast.flumotion.com/cope/cadena100.mp3','https://flucast31-h-cloud.flumotion.com/cope/cadena100.mp3','https://flucast-b02-01.flumotion.com/cope/cadena100.mp3']},
+ {id:'clasica',t:'Radio Clásica',  buscar:'Radio Clasica|RNE Radio Clasica', c:'#6b21a8', ico:'🎻', urls:['https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high']},
+ {id:'cien',   t:'Cadena 100',     buscar:'Cadena 100',            c:'#15803d', ico:'💯', urls:['https://cadena100-cope-rrcast.flumotion.com/cope/cadena100.mp3','https://flucast31-h-cloud.flumotion.com/cope/cadena100.mp3']},
  {id:'marca',  t:'Radio Marca',    buscar:'Radio Marca',           c:'#b91c1c', ico:'⚽', urls:['https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC','https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb']}
 ];

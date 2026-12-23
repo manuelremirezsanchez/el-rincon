@@ -161,6 +161,15 @@ html[data-tema=f]{
 html[data-tema=f][data-sec=azul]{--o:var(--azul);--oc:var(--azul-c)}
 html[data-tema=f][data-sec=ciruela]{--o:var(--ciruela);--oc:var(--ciruela-c)}
 html[data-tema=f][data-sec=miel]{--o:var(--miel);--oc:var(--miel-c)}
+html[data-tema=f][data-sec=terra]{--o:var(--terra);--oc:var(--terra-c)}
+html[data-tema=f][data-sec=verde]{--o:var(--verde);--oc:var(--verde-c)}
+html[data-tema=f][data-sec=naranja]{--o:var(--naranja);--oc:var(--naranja-c)}
+html[data-tema=f][data-sec=turquesa]{--o:var(--turquesa);--oc:var(--turquesa-c)}
+html[data-tema=f][data-sec=lavanda]{--o:var(--lavanda);--oc:var(--lavanda-c)}
+html[data-tema=f][data-sec=rosa]{--o:var(--rosa);--oc:var(--rosa-c)}
+html[data-tema=f][data-sec=pizarra]{--o:var(--pizarra);--oc:var(--pizarra-c)}
+/* Una franja del color de la sección bajo la barra de arriba: se sabe dónde se está sin leer */
+[data-tema=f][data-sec] .top{border-bottom:5px solid var(--o)}
 [data-tema=f][data-sec] .barra-progreso span{background:var(--o)}
 [data-tema=f][data-sec] .hoy-tarjeta{background:var(--oc);border-color:var(--ink);box-shadow:0 4px 0 var(--ink)}
 [data-tema=f][data-sec] .paso{color:var(--ink);font-weight:700}
@@ -216,8 +225,8 @@ html[data-tema=f] .op.fallo{background:#fbd9dd;border-color:#c8102e;color:#7a0d1
 .centro-flor{fill:#f2b705;stroke:var(--ink);stroke-width:2}
 .pista{margin:0;font-family:var(--titulo);font-weight:800;font-size:1.15em;line-height:1.2}
 .pista small{display:block;font-family:inherit;font-size:.62em;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
-.huecos{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:18px 0 10px}
-.hueco{width:clamp(28px,9vw,44px);height:clamp(38px,12vw,54px);border-bottom:4px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;font-size:clamp(1.3em,6vw,1.8em)}
+.huecos{display:flex;justify-content:center;gap:6px;margin:18px 0 10px}
+.hueco{flex:1 1 0;min-width:0;max-width:44px;height:clamp(38px,12vw,54px);border-bottom:4px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--titulo);font-weight:900;font-size:min(1.5em,calc(80vw / var(--n,8)))}
 .hueco.falta{color:#c8102e}
 .teclado{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px;margin:10px 0 20px}
 .tecla{min-height:52px;padding:0;font:800 1.15em var(--titulo);background:var(--ficha);color:var(--ink);border:2px solid var(--ink);border-radius:10px;box-shadow:2px 2px 0 var(--ink)}
@@ -247,10 +256,10 @@ html[data-tema=f] .b-boton{padding:0;border:0;background:none;box-shadow:none;mi
 .b-boton:disabled{opacity:1}
 .b-boton:disabled .carta-b{filter:saturate(.75)}
 .carta-b{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:100%;max-width:120px;aspect-ratio:2/3;margin:0 auto;padding:6px 4px;background:#fffdf7;color:var(--ink);border:3px solid var(--ink);border-radius:12px;box-shadow:3px 3px 0 var(--ink)}
-.en-mesa .carta-b{width:86px}
+.en-mesa .carta-b{width:96px}
 .carta-b .cb-num{align-self:flex-start;font-family:var(--titulo);font-weight:900;font-size:1.5em;line-height:1;padding-left:4px}
 .carta-b .cb-palo{width:58%;height:auto;flex:none}
-.carta-b .cb-nom{font-size:.68em;font-weight:700;line-height:1.1;text-align:center}
+.carta-b .cb-nom{white-space:nowrap;margin:0 -4px;font-size:min(.68em,4.1vw,17px);font-weight:700;line-height:1.1;text-align:center}
 .carta-b.mini{width:44px;margin:0;padding:3px 2px;border-width:2px;border-radius:8px;box-shadow:2px 2px 0 var(--ink)}
 .carta-b.mini .cb-num{font-size:.9em}.carta-b.mini .cb-nom{display:none}.carta-b.mini .cb-palo{width:70%}
 .carta-b.es-tri{background:#fff3c4}
@@ -283,3 +292,62 @@ html[data-tema=f] .d-boton.elegida{outline:4px solid #1d7a45;outline-offset:2px}
 
 /* Móviles antiguos sin aspect-ratio: las cartas de la brisca guardan su alto */
 @supports not (aspect-ratio:2/3){.carta-b{min-height:150px}.en-mesa .carta-b{min-height:128px}.carta-b.mini{min-height:64px}}
+
+/* ================= Repaso a fondo (23/12/2026) ================= */
+.ico-btn.junto{margin-right:0}
+/* Avisos y notas: caja entera con borde, sin la franja de un lado */
+[data-tema=f] .aviso,[data-tema=f] .bien,[data-tema=f] .nota-ayuda,[data-tema=f] .ia-opinion{border:2px solid;border-radius:14px;padding:12px 16px}
+[data-tema=f] .aviso{background:#fbe1e4;border-color:#b3261e}
+[data-tema=f] .bien{background:#dff2e2;border-color:#1d7a45}
+[data-tema=f] .nota-ayuda{background:#fdf0c8;border-color:var(--miel)}
+[data-tema=f] .ia-opinion{background:#e9e4f8;border-color:var(--lavanda)}
+/* Desplegables («¿Cómo se juega?», «Leer los pasos escritos»…): aire a los lados y una flecha que dice que se abren */
+[data-tema=f] details.porque:not(.por-que) summary{padding:10px 18px;gap:12px;line-height:1.2;list-style:none}
+[data-tema=f] details.porque summary::-webkit-details-marker{display:none}
+[data-tema=f] details.porque summary .ico-btn{margin:0}
+[data-tema=f] details.porque summary::after{content:"";width:.5em;height:.5em;flex:none;margin:-.25em 4px 0 auto;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(45deg)}
+[data-tema=f] details.porque[open] summary::after{transform:rotate(-135deg);margin-top:.25em}
+/* Marcador de estrellas: en Jugar es un botón que lleva a la planta; en Clases, solo informa */
+[data-tema=f] div.marcador{background:none;border:0}
+[data-tema=f] a.marcador{min-height:56px;padding:8px 18px;border:2px solid var(--ink);border-radius:16px;margin:12px 0 18px}
+[data-tema=f] a.marcador span{margin-left:auto;background:none;border:0;padding:0;font-size:1em;color:inherit;display:inline-flex;align-items:center;gap:6px}
+/* Parejas: el dorso vuelve a ser azul, para distinguir de un vistazo la carta tapada de la destapada */
+html[data-tema=f] .carta{background:var(--azul);color:#fff;font-size:clamp(34px,11.5vw,72px)}
+html[data-tema=f] .carta .dorso{opacity:.9}
+html[data-tema=f] .carta.vista{background:#fffdf7;color:var(--ink)}
+html[data-tema=f] .carta.hecha{background:#cdeed5;border-color:#1d7a45}
+html[data-tema=f] .carta .cara{border:0;border-radius:0;width:auto;height:auto}
+/* Radio: cada emisora es una ficha del color de su sección */
+html[data-tema=f] .radio{background:var(--oc);color:var(--ink)}
+html[data-tema=f] .radio .bola{width:52px;height:52px;font-size:1em}
+html[data-tema=f] .radio .bola .ico-btn{width:30px;height:30px;margin:0}
+html[data-tema=f] .radio.on{outline:0;background:var(--ink);color:var(--bg)}
+/* Quitar: el segundo toque, en rojo */
+html[data-tema=f] .peligro{background:#b3261e;color:#fff;border-color:var(--ink)}
+/* Me están llamando */
+.no-haga{list-style:none;margin:16px 0;padding:0;border:2px solid #b3261e;border-radius:16px;background:#fbe1e4}
+.no-haga li{padding:12px 16px;line-height:1.3}
+.no-haga li+li{border-top:2px solid #e7b1b6}
+/* Móviles pequeños, letra muy grande y nombres largos: nada se corta */
+[data-tema=f] .llamada-fila .llamada{min-width:0}
+[data-tema=f] .llamada .dato{min-width:0;flex:1}
+[data-tema=f] .llamada .nom{display:block;line-height:1.1;overflow-wrap:anywhere;font-size:min(1em,calc(66vw / var(--l,6)))}
+@media (min-width:640px){[data-tema=f] .llamada .nom{font-size:min(1em,calc(270px / var(--l,6)))}}
+[data-tema=f] .llamada .numero{font-size:min(.72em,5.6vw)}
+[data-tema=f] .tj b{font-size:min(1.05em,8vw)}
+[data-tema=f] a.marcador{flex-wrap:nowrap;white-space:nowrap;font-size:min(1em,7.6vw);gap:10px}
+[data-tema=f] .sig-fijo .grande-btn{font-size:min(1.12em,7vw);padding-left:10px;padding-right:10px}
+[data-tema=f] .lupa-espera .btn{height:auto;flex:none}
+[data-tema=f] .lupa-espera{overflow:auto}
+[data-tema=f] .saludo-previo{background:var(--ficha);border:2px solid var(--ink)}
+[data-tema=f] .refran-dia.hoy-tarjeta{background:var(--ficha);border:1.5px dashed var(--mute);box-shadow:none}
+[data-tema=f] .btn.ayuda017{justify-content:flex-start}
+.b-arriba{font-size:min(1em,7.2vw)}
+.b-mano{width:100%;max-width:440px;margin:0 auto}
+@media (max-width:350px){
+  [data-tema=f] .llamada-fila{gap:8px}
+  [data-tema=f] .llamada{gap:8px;padding:10px}
+  [data-tema=f] .llamada .inicial,[data-tema=f] .llamada img.inicial{width:42px;height:42px}
+  [data-tema=f] .wa-mini{min-width:76px}
+  .b-marcador p{min-width:52px;padding:4px 5px}
+}

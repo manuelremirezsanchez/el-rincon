@@ -1,0 +1,5 @@
+/* Letras guardadas en la propia web (carpeta fuentes, licencia libre OFL): se ven sin internet y no se piden a Google */
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(../fuentes/atkinson-normal-400.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(../fuentes/atkinson-normal-700.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:700 900;font-display:swap;src:url(../fuentes/fraunces-normal-700_900.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:600 700;font-display:swap;src:url(../fuentes/fraunces-italic-600_700.woff2) format("woff2")}

@@ -47,6 +47,13 @@ var DIB={
   balon:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5l3.6 2.6-1.4 4.2H9.8l-1.4-4.2z"/><path d="M12 3.5v4M15.6 10.1l4-1.4M14.2 14.3l2.4 3.6M9.8 14.3l-2.4 3.6M8.4 10.1l-4-1.4"/>',
   flor:'<circle cx="12" cy="9" r="2.4"/><path d="M12 6.6c0-3 3.6-3 3.6-.6S13.4 8.4 12 6.6zM12 6.6c0-3-3.6-3-3.6-.6S10.6 8.4 12 6.6zM14.4 9c3 0 3 3.6.6 3.6S12.6 10.4 14.4 9zM9.6 9c-3 0-3 3.6-.6 3.6S11.4 10.4 9.6 9z"/><path d="M12 11.4V21M12 17c-2.5-.3-4-1.8-4.5-4M12 18c2.5-.3 4-1.8 4.5-4"/>',
   musica:'<path d="M9 18V5.5l11-2v12.5"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
+  letra:'<path d="M3 19L8.5 5 14 19M5 14.5h7"/><path d="M15.5 19l3-8 3 8M16.7 16h3.6"/>',
+  pasos:'<path d="M4 6.5l1.5 1.5L8 5M4 12.5l1.5 1.5L8 11M4 18.5l1.5 1.5L8 17M12 6.5h9M12 12.5h9M12 18.5h9"/>',
+  carta:'<rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.500 7"/>',
+  tarta:'<path d="M4 20h16M5 20v-7h14v7M5 16c2 1.500 3 1.500 4.700 0s3-1.500 4.600 0 2.700 1.500 4.700 0M12 13V9"/><path d="M12 4.500v1.500"/>',
+  enlace:'<path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/>',
+  ojo:'<path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="2.800"/>',
+  caja:'<rect x="4" y="4" width="16" height="16" rx="3"/>',
   bateria:'<rect x="3" y="7.5" width="16" height="9" rx="2"/><path d="M21.5 10.5v3M6.5 10.5v3M10 10.5v3"/>'
 };
 var EMOJI={'🔁':'repetir','🔄':'repetir','🔀':'repetir','📲':'mandar','🔍':'buscar','🔎':'buscar','🕵':'buscar','📷':'foto','📸':'foto','📱':'movil','📋':'copiar',
@@ -54,7 +61,8 @@ var EMOJI={'🔁':'repetir','🔄':'repetir','🔀':'repetir','📲':'mandar','�
   '🖨':'imprimir','🔦':'luz','🔆':'luz','💊':'pastilla','🩺':'cita','📅':'cita','⏰':'alarma','✏':'apuntar',
   '✍':'apuntar','📖':'leer','💬':'mensaje','🖼':'imagen','🔋':'bateria','🎤':'microfono','🎙':'microfono','⏸':'pausa','🎲':'dado',
   '👥':'gente','🤝':'gente','👪':'gente','🙋':'mano','👋':'mano','⭐':'estrella','🌟':'estrella','🔒':'candado','📶':'senal','🚨':'alerta','⚠':'alerta',
-  '📰':'noticias','📻':'radio','📡':'radio','🔶':'radio','💯':'radio','⚽':'balon','🌻':'flor','🌼':'flor','🎭':'musica','🎶':'musica','🎵':'musica','🎻':'musica','🎸':'musica','❓':'ayuda','🆘':'ayuda'};
+  '📰':'noticias','📻':'radio','📡':'radio','🔶':'radio','💯':'radio','⚽':'balon','🌻':'flor','🌼':'flor','🎭':'musica','🎶':'musica','🎵':'musica','🎻':'musica','🎸':'musica','❓':'ayuda','🆘':'ayuda',
+  '🔠':'letra','🧭':'pasos','💌':'carta','🎂':'tarta','🔗':'enlace','👀':'ojo','⬜':'caja'};
 var NO_TOCAR='.s-movil,.parejas,.caras,.planta-grande,[data-m=iphone] .ico,script,style,svg';
 var SOLO_TEXTO={TEXTAREA:1,INPUT:1,OPTION:1,TITLE:1};
 /* Se construye con new RegExp para que un móvil antiguo que no lo entienda no rompa nada: se queda con los emojis */
@@ -71,6 +79,8 @@ var limpiarTexto=function(t){
     var base=m[0].replace(/[\uFE0F\s]/g,'').split('\u200D')[0],n=BANDERA.test(base)?'sitio':EMOJI[base];
     if(n)frag.appendChild(dibujo(n));
     ult=m.index+m[0].length;
+    /* Dibujo solo, o con un punto detrás: sin hueco a la derecha */
+    if(n&&(!v.trim().slice(m[0].trim().length)||/^([.,;:)»]|$)/.test(v.slice(ult))))frag.lastChild.setAttribute('class','ico-btn junto');
   }
   if(ult<v.length)frag.appendChild(document.createTextNode(v.slice(ult)));
   t.parentNode.replaceChild(frag,t);

@@ -77,6 +77,18 @@ Después de cada cambio importante, la pruebo con mi abuelo u otro mayor: en SU 
 ## Repaso de errores (17/12/2026)
 Todas las pantallas en 7 aparatos imitados (iPhone SE, iPhone 15, Galaxy, Pixel, Android 320, iPad, ordenador), con letra «Muy grande», más caminos completos (alta, timo, clase, noticias, juegos) y axe en 48 pantallas y a mitad de partida: 0 fallos. Arreglado: emojis→dibujos con new RegExp en try (móviles antiguos), «Llamar a» y triunfo como texto escondido (`.sr`) en vez de aria-label, huecos de Adivina la palabra, contraste del aviso de pastilla (#b0441c), `body.con-radio` como reserva de `:has()` (en reglas separadas), alto de reserva de las cartas sin aspect-ratio. Solo hay Chrome en la nube: Safari y Firefox de verdad no se han probado.
 
+## Repaso a fondo (23/12/2026)
+- **pruebas/pantallas.js estaba rota**: se quedaba en la bienvenida y decía «todo bien» sin mirar las demás. Ahora recarga cada vez, comprueba que está en la pantalla que toca, mide también 320 px con letra «Muy grande» y avisa si un texto se sale de su botón. Los 4 tamaños van a la vez.
+- **Letras propias**: carpeta fuentes/ + css/letras.css (Atkinson y Fraunces, licencia libre). Ya no se piden a Google; funcionan sin internet.
+- **Color de sección en todas las pantallas**: `SEC_DE` + el color de cada juego (`colorDe`), con una franja bajo la barra de arriba. Sin sección (inicio, Más cosas, familia): línea fina.
+- **Antirroce**: un segundo toque a menos de 0,3 s no cuenta (js/rincon.js; no afecta a `.teclado` ni al móvil de juguete). Los guiones de prueba tienen que esperar 340 ms entre toques.
+- **Quitar algo pide confirmar** (`R.seguro(boton)`: el botón pasa a «¿Seguro? Sí, quitar» 6 s).
+- **#telefono «Me están llamando»** (desde ¿Es un timo?): qué no hacer si le meten prisa por teléfono, llamar a su persona y 017.
+- **Escuchar** lee ahora también el 112, el 017 y los botones que son enlaces, sin la inicial del círculo ni lo plegado (`LEE`, `textoDe`).
+- Nombres largos en Llamar: la letra se ajusta sola (`--l` = letras de la palabra más larga).
+- Sin franjas de color a un lado en los avisos: caja entera con borde. Dorso azul en Parejas.
+- Radios (registro del robot del 22/12): suenan 7 de 8. Onda Cero tenía la dirección muerta; puesta la nueva (OCAAC), falta ver en el registro del robot si suena.
+
 ## Forma de trabajar desde el 14/12/2026
 Manuel pidió varias veces «ignora el CLAUDE.md» para que mandaran sus mensajes y las skills: lo que pida en el momento manda sobre estos apuntes. Estos apuntes siguen sirviendo para saber cómo está hecha la web. Pruebas de pantallas: `node pruebas/pantallas.js` (con la web servida en el puerto 8765). Lo pendiente está en docs/para-manana.md.
 

@@ -94,15 +94,27 @@ var decir=function(texto){
   }catch(e){}
 };
 if(!hayVoz)$('escuchar').hidden=true;
+var LEE='h1,h2,p,li,label,summary,.globo,a.tj,a.llamada,a.juego,a.emergencia,a.aviso-inicio,a.btn:not(.familia),button:not(.familia):not(.nodo)';
+/* Texto de una pieza sin lo decorativo (la inicial del círculo, los dibujos), con una pausa antes de la letra pequeña y de los botones */
+var textoDe=function(el){
+  if(el.getAttribute('aria-label'))return el.getAttribute('aria-label');
+  var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),t='',n,antes=null;
+  while((n=w.nextNode())){
+    var de=n.parentElement;if(!n.nodeValue.trim()&&!t||de.closest('[aria-hidden=true],[hidden]'))continue;
+    var trozo=de.closest('small,button,a,p,h2');t+=(trozo!==antes&&trozo&&trozo!==el&&t.trim()?'. ':'')+n.nodeValue;antes=trozo;
+  }
+  return t.replace(/\s+/g,' ').trim();
+};
 var leerPantalla=function(){
-  /* Lee lo que hay en la pantalla: el título, los textos y lo que dice cada botón */
+  /* Lee lo que hay en la pantalla: el título, los textos y lo que dice cada botón. Lo que está plegado no se lee */
   var partes=[];
-  app.querySelectorAll('h1,h2,p,li,label,a.tj,a.llamada,.globo,button:not(.familia):not(.nodo)').forEach(function(el){
-    if(el.closest('[hidden]'))return;
-    var t=(el.getAttribute('aria-label')||el.innerText||'').trim();
-    if(t)partes.push(t.replace(/\n+/g,'. '));
+  app.querySelectorAll(LEE).forEach(function(el){
+    var dentro=el.parentElement.closest(LEE),plegado=el.closest('details:not([open])');
+    if(el.closest('[hidden]')||(dentro&&app.contains(dentro))||(plegado&&el.tagName!=='SUMMARY'))return;
+    var t=textoDe(el);
+    if(t)partes.push(t);
   });
-  decir(partes.join('. '));
+  decir(partes.join('. ').replace(/([.!?…:])\s*\./g,'$1'));
 };
 /* Hasta que lo usen la primera vez, el botón de Escuchar va resaltado (quieto, sin latir) */
 if(hayVoz&&!st.get('escuchado',false))$('escuchar').classList.add('invita');
@@ -283,7 +295,7 @@ P.personas=function(){
     luego:function(){
       pinta();
       $('lista').oninput=function(e){var el=e.target;if(el.dataset.i==null)return;b.personas[+el.dataset.i][el.dataset.k]=el.value;guardarBorrador(b)};
-      $('lista').onclick=function(e){var q=e.target.closest('[data-quitar]');if(!q)return;b.personas.splice(+q.dataset.quitar,1);guardarBorrador(b);pinta()};
+      $('lista').onclick=function(e){var q=e.target.closest('[data-quitar]');if(!q||!seguro(q))return;b.personas.splice(+q.dataset.quitar,1);guardarBorrador(b);pinta()};
       $('mas').onclick=function(){b.personas.push({n:'',t:''});guardarBorrador(b);pinta();$('n'+(b.personas.length-1)).focus()};
       $('seguir').onclick=function(){
         var malos=[];
@@ -381,7 +393,7 @@ P.llamar=function(){
   return {volver:'#inicio',html:
     '<h1>¿A quién llama?</h1>'+
     '<div class="llamadas">'+cfg.personas.map(function(p){
-      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span><span class="sr">Llamar a </span>'+esc(p.n)+'<small class="numero">'+esc(bonito(p.t))+'</small></span></a>'+
+      return '<div class="llamada-fila"><a class="llamada" href="'+esc(enlaceLlamada(p.t))+'">'+(p.foto?'<img class="inicial foto" src="'+p.foto+'" alt="">':'<span class="inicial" aria-hidden="true">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+'<span class="dato"><span class="sr">Llamar a </span><span class="nom" style="--l:'+Math.max.apply(null,p.n.split(/\s+/).map(function(x){return x.length}))+'">'+esc(p.n)+'</span><small class="numero">'+esc(bonito(p.t))+'</small></span></a>'+
         (movil(p.t)?'<a class="wa-mini" target="_blank" rel="noopener" href="'+esc(R.whatsapp('',p.t))+'" aria-label="Escribir a '+esc(p.n)+' por WhatsApp"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-whatsapp" xlink:href="#g-whatsapp"/></svg></span><small>WhatsApp</small></a>':'')+'</div>'}).join('')+
     '</div>'+
     '<a class="emergencia" href="tel:112"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span><b>Emergencias: 112</b><small>Solo si es urgente de verdad</small></span></a>'};
@@ -407,6 +419,8 @@ P.engano=function(){
     '<label for="r">¿Quién se lo manda? <span class="suave">(si lo sabe)</span></label>'+
     '<input id="r" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Correo o teléfono" value="'+esc(ultimo.remitente)+'">'+
     '<div class="pila"><button type="button" class="pri ancho grande-btn" id="mirar">🔍 Comprobar</button></div>'+
+    '<p class="suave" style="margin-top:24px">¿No es un mensaje? ¿Le llaman por teléfono?</p>'+
+    '<a class="btn ancho" href="#telefono">📞 Me están llamando</a>'+
     '<p class="suave" style="margin-top:24px">¿Tiene una foto del mensaje?</p>'+
     '<label class="btn ancho" id="foto-l">📷 Usar una foto<input type="file" accept="image/*" id="foto" hidden></label>'+
     '<p class="suave">El mensaje no se envía a ningún sitio.</p>',
@@ -439,6 +453,19 @@ P.engano=function(){
         location.hash='#resultado';
       };
     }};
+};
+/* «Me están llamando»: qué hacer si la llamada es rara (hoy muchos timos son por teléfono) */
+P.telefono=function(){
+  var p=((cfg&&cfg.personas)||[])[0];
+  return {volver:'#engano',html:
+    '<h1>Si le meten prisa, cuelgue</h1>'+
+    '<p>Colgar no es de mala educación.</p>'+
+    '<ul class="no-haga"><li><b>No diga</b> claves ni códigos.</li><li><b>No abra</b> el banco en el móvil mientras habla.</li><li><b>No mande</b> dinero ni ponga programas que le pidan.</li></ul>'+
+    '<p>Ni el banco ni la policía piden eso por teléfono.</p>'+
+    '<h2>Después de colgar</h2>'+
+    '<div class="pila">'+(p?'<a class="llamada" href="'+esc(enlaceLlamada(p.t))+'"><span class="inicial" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Llamar a '+esc(p.n)+'</span></a>':'')+
+    '<a class="btn ancho ayuda017" href="tel:017"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-llamar" xlink:href="#g-llamar"/></svg></span><span>Llamar al 017<small>Ayuda gratis contra engaños</small></span></a></div>'+
+    '<p class="suave">Si es su banco, llame usted al número de detrás de su tarjeta.</p>'};
 };
 /* Segunda opinión con inteligencia artificial (opcional, solo si hay portero en datos/ia.js) */
 var IA_MAX_DIA=5;
@@ -697,14 +724,31 @@ P.bien=function(){
 };
 
 /* ---------- Navegación ---------- */
-var SEC_DE={noticias:'ciruela',noticia:'ciruela',engano:'miel',resultado:'miel',aprender:'azul','aprender-movil':'azul',pregunta:'azul',leccion:'azul',bien:'azul'};
+var SEC_DE={noticias:'ciruela',noticia:'ciruela',engano:'miel',resultado:'miel',aprender:'azul','aprender-movil':'azul',pregunta:'azul',leccion:'azul',bien:'azul',jugar:'terra',planta:'verde',llamar:'verde',radio:'naranja',tiempo:'turquesa',recuerdos:'lavanda',libro:'lavanda',avisos:'rosa','avisos-editar':'rosa',alarma:'rosa',lupa:'pizarra',telefono:'miel'};
+var colorDe=function(id){if(SEC_DE[id])return SEC_DE[id];var j=(R.JUEGOS||[]).filter(function(x){return x.id===id})[0];return j&&j.col};
+/* Antirroce: a quien le tiembla la mano a veces toca dos veces seguidas. El segundo toque, si llega casi a la vez, no cuenta.
+   No afecta a escribir, al teclado de los juegos ni al móvil de juguete. */
+var ultimoToque=-1e9;
+window.addEventListener('click',function(e){
+  var b=e.isTrusted&&e.target.closest&&e.target.closest('button,a,summary');
+  if(!b||b.closest('.teclado,.s-movil'))return;
+  if(e.timeStamp-ultimoToque<300){e.preventDefault();e.stopImmediatePropagation();return}
+  ultimoToque=e.timeStamp;
+},true);
+/* Quitar algo pide un segundo toque: el botón pasa a «Sí, quitar» unos segundos */
+var seguro=function(b){
+  if(b.dataset.seguro)return true;
+  var antes=b.innerHTML,et=b.getAttribute('aria-label');b.dataset.seguro='1';b.removeAttribute('aria-label');b.textContent='¿Seguro? Sí, quitar';b.classList.add('peligro');
+  setTimeout(function(){delete b.dataset.seguro;b.innerHTML=antes;if(et)b.setAttribute('aria-label',et);b.classList.remove('peligro')},6000);
+  return false;
+};
 var mostrar=function(){
   callar();
   var id=location.hash.slice(1).split(/[=?&]/)[0]||'inicio';
   if(!P[id])id='inicio';
   ponerTema();
   /* Cada pantalla de dentro lleva el color de su ficha del inicio (css/papel.css, «Pantallas de dentro») */
-  if(SEC_DE[id])document.documentElement.dataset.sec=SEC_DE[id];else delete document.documentElement.dataset.sec;
+  if(colorDe(id))document.documentElement.dataset.sec=colorDe(id);else delete document.documentElement.dataset.sec;
   if(id==='inicio')esAyudante=false;
   var v=P[id]();
   if(!v)return; /* la pantalla ha mandado a otra */
@@ -727,7 +771,7 @@ window.addEventListener('hashchange',mostrar);
 })();
 
 /* Lo que comparten las otras partes de El Rincón (juegos, prácticas, día a día, familia) */
-window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mostrar:mostrar,
+window.R={P:P,st:st,esc:esc,$:$,app:app,icono:icono,decir:decir,callar:callar,mostrar:mostrar,seguro:seguro,
   cfg:function(){return cfg},guardar:guardar,ganar:ganar,marcarDia:marcarDia,racha:rachaGeneral,
   hoyK:hoyK,ayerK:ayerK,enlaceLlamada:enlaceLlamada,soloNumeros:soloNumeros,bonito:bonito,
   SECCIONES:SECCIONES,ORDEN:ORDEN,EXTRAS:EXTRAS,progreso:progreso,abrirLeccion:abrirLeccion,

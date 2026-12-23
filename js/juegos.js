@@ -38,7 +38,7 @@ P.jugar=function(){
   var n=estrellas(),r=D.refranes||[],hoy=r[diaDelAno()%r.length]||['',''];
   return {volver:'#inicio',html:
     '<h1>Jugar</h1>'+
-    (n>0?'<a class="marcador" href="#planta"><span>'+planta(n).e+' Su planta</span><span>⭐ '+n+'</span>'+'</a>':'')+
+    (n>0?'<a class="btn ancho marcador" href="#planta">🌻 Su planta <span>⭐ '+n+'</span></a>':'')+
     /* Solo se ven los juegos que ya puede abrir: los cerrados confundían (salen solos al ganar estrellas) */
     '<div class="juegos">'+JUEGOS.filter(function(j){return n>=j.abre}).map(function(j){
       return '<a class="juego" style="--c:'+j.c+';--o:var(--'+j.col+');--oc:var(--'+j.col+'-c)" href="#'+j.id+'"><span class="bola" aria-hidden="true"><svg class="glifo" viewBox="0 0 24 24"><use href="#g-'+j.g+'" xlink:href="#g-'+j.g+'"/></svg></span><span><b>'+esc(j.t)+'</b><small>'+esc(j.x)+'</small></span></a>';
@@ -151,7 +151,7 @@ P['engano-juego']=function(){
   return pantallaPregunta('¿Engaño o no?');
 };
 /* Cuentas de la compra: 5 cuentas sencillas (multiplicar, sumar y la vuelta) */
-var euros=function(n){n=Math.round(n*100)/100;return (n%1?n.toFixed(2).replace('.',','):String(n))+' €'};
+var euros=function(n){n=Math.round(n*100)/100;return (n%1?n.toFixed(2).replace('.',','):String(n))+'\u00a0€'};
 var cuenta=function(tipo){
   var C=D.compra||{kilos:[],cosas:[]},q,r,e;
   if(tipo===0){var k=barajar(C.kilos)[0],n=2+Math.floor(Math.random()*3);
@@ -159,7 +159,7 @@ var cuenta=function(tipo){
   else if(tipo===1){var c=barajar(C.cosas).slice(0,2);
     q='Compra '+c[0][0]+' ('+euros(c[0][1])+') y '+c[1][0]+' ('+euros(c[1][1])+'). ¿Cuánto es todo?';r=c[0][1]+c[1][1];e=euros(c[0][1])+' + '+euros(c[1][1])+' = '+euros(r)+'.'}
   else{var o=barajar(C.cosas.filter(function(x){return x[1]<10}))[0],b=o[1]<5?5:10;
-    q='Compra '+o[0]+' de '+euros(o[1])+' y paga con un billete de '+b+' €. ¿Cuánto le devuelven?';r=b-o[1];e=b+' € − '+euros(o[1])+' = '+euros(r)+'.'}
+    q='Compra '+o[0]+' de '+euros(o[1])+' y paga con un billete de '+b+'\u00a0€. ¿Cuánto le devuelven?';r=b-o[1];e=b+'\u00a0€ − '+euros(o[1])+' = '+euros(r)+'.'}
   var malas=barajar([r+0.5,r-0.5,r+1,r-1,r+2].filter(function(x){return x>0})).slice(0,2);
   var ops=barajar([r].concat(malas));
   return {q:q,o:ops.map(euros),c:ops.indexOf(r),e:e};
@@ -191,7 +191,7 @@ P.palabra=function(){
     '<p class="paso">Adivina la palabra · '+(A.i+1)+' de '+A.ps.length+'</p>'+
     '<div class="barra-progreso"><span style="width:'+Math.round(A.i/A.ps.length*100)+'%"></span></div>'+
     '<div class="adivina-cab">'+flor(6-fallos)+'<p class="pista"><small>Pista</small>'+esc(p[1])+'</p></div>'+
-    '<p class="huecos"><span class="sr">'+(acabada?esc(p[0]):'Palabra de '+letras.length+' letras')+'</span>'+letras.map(function(l){var v=acabada||A.usadas.indexOf(sinTilde(l))>=0;return '<span aria-hidden="true" class="hueco'+(v?' vista':'')+(perdida&&A.usadas.indexOf(sinTilde(l))<0?' falta':'')+'">'+(v?esc(l):'')+'</span>'}).join('')+'</p>'+
+    '<p class="huecos" style="--n:'+letras.length+'"><span class="sr">'+(acabada?esc(p[0]):'Palabra de '+letras.length+' letras')+'</span>'+letras.map(function(l){var v=acabada||A.usadas.indexOf(sinTilde(l))>=0;return '<span aria-hidden="true" class="hueco'+(v?' vista':'')+(perdida&&A.usadas.indexOf(sinTilde(l))<0?' falta':'')+'">'+(v?esc(l):'')+'</span>'}).join('')+'</p>'+
     (acabada?
       '<div class="'+(hecha?'bien':'aviso')+' grande-res"><b>'+(hecha?'¡Muy bien!':'Casi…')+'</b> Era «'+esc(p[0].charAt(0)+p[0].slice(1).toLowerCase())+'».</div>'+
       '<div class="pila"><button type="button" class="pri ancho grande-btn" id="sig">'+(ult?'Terminar':'Siguiente palabra')+'</button></div>':
@@ -310,12 +310,12 @@ window.addEventListener('hashchange',function(){if(B&&location.hash!=='#brisca')
    Si no puede poner, roba del pozo; si está vacío, pasa. Gana quien se quede sin fichas;
    si se cierra (nadie puede), gana quien sume menos puntos. El móvil suelta primero las fichas que más suman. */
 var PUNTOS_PIPS={0:[],1:[[1,1]],2:[[0,0],[2,2]],3:[[0,0],[1,1],[2,2]],4:[[0,0],[2,0],[0,2],[2,2]],5:[[0,0],[2,0],[1,1],[0,2],[2,2]],6:[[0,0],[0,1],[0,2],[2,0],[2,1],[2,2]]};
-var mitad=function(n,ox,oy){return PUNTOS_PIPS[n].map(function(q){return '<circle cx="'+(ox+4+q[0]*6)+'" cy="'+(oy+4+q[1]*6)+'" r="1.9"/>'}).join('')};
+var mitad=function(n,ox,oy){return PUNTOS_PIPS[n].map(function(q){return '<circle cx="'+(ox+5+q[0]*5)+'" cy="'+(oy+5+q[1]*5)+'" r="1.8"/>'}).join('')};
 var ficha=function(f,horiz,extra){
   var a=f[0],b=f[1];
   return horiz?
-    '<svg class="ficha horiz'+(extra||'')+'" viewBox="0 0 40 20" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="38" height="18" rx="3"/><path d="M20 3v14"/>'+mitad(a,2,2)+mitad(b,22,2)+'</svg>':
-    '<svg class="ficha'+(extra||'')+'" viewBox="0 0 20 40" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="18" height="38" rx="3"/><path d="M3 20h14"/>'+mitad(a,2,2)+mitad(b,2,22)+'</svg>';
+    '<svg class="ficha horiz'+(extra||'')+'" viewBox="0 0 40 20" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="38" height="18" rx="3"/><path d="M20 3v14"/>'+mitad(a,.5,0)+mitad(b,19.5,0)+'</svg>':
+    '<svg class="ficha'+(extra||'')+'" viewBox="0 0 20 40" role="img" aria-label="'+a+' y '+b+'"><rect x="1" y="1" width="18" height="38" rx="3"/><path d="M3 20h14"/>'+mitad(a,0,.5)+mitad(b,0,19.5)+'</svg>';
 };
 var NUM_NOMBRE=['blanca','uno','dos','tres','cuatro','cinco','seis'];
 var nombreFicha=function(f){return f[0]===f[1]?(f[0]===0?'la blanca doble':'el '+NUM_NOMBRE[f[0]]+' doble'):'la ficha de '+NUM_NOMBRE[f[0]]+' y '+NUM_NOMBRE[f[1]]};

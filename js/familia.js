@@ -103,23 +103,23 @@ P['familia-fotos']=function(){
   if(!c.personas.length)return {volver:'#familia',html:'<h1>Fotos de su gente</h1><p>Primero apunte a su gente de confianza.</p><div class="pila"><a class="btn pri ancho" href="#cambiar-personas">Apuntar a su gente</a></div>'};
   return {volver:'#familia',html:'<h1>Fotos de su gente</h1><p>Con una foto, reconocerá a quién llama sin tener que leer.</p>'+
     '<div class="pila">'+c.personas.map(function(p,i){return '<div class="foto-fila">'+(p.foto?'<img src="'+p.foto+'" alt="" class="cara">':'<span class="cara inicial">'+esc(p.n.charAt(0).toUpperCase())+'</span>')+
-      '<span class="foto-nombre"><b>'+esc(p.n)+'</b></span><label class="btn mini">📷 '+(p.foto?'Cambiar':'Poner foto')+'<input type="file" accept="image/*" data-i="'+i+'" hidden></label>'+(p.foto?'<button type="button" class="btn mini" data-quitar="'+i+'">✕</button>':'')+'</div>'}).join('')+'</div>'+
+      '<span class="foto-nombre"><b>'+esc(p.n)+'</b></span><label class="btn mini">📷 '+(p.foto?'Cambiar':'Poner foto')+'<input type="file" accept="image/*" data-i="'+i+'" hidden></label>'+(p.foto?'<button type="button" class="btn mini" data-quitar="'+i+'">Quitar</button>':'')+'</div>'}).join('')+'</div>'+
     '<p class="suave">Las fotos se quedan solo en este móvil.</p><div class="pila"><a class="btn pri ancho" href="#familia">✓ Listo</a></div>',
     luego:function(){
       app.onchange=function(e){var inp=e.target.closest('input[type=file]');if(!inp||!inp.files[0])return;reducirFoto(inp.files[0],function(d){if(d){guardarCfg(function(c){c.personas[+inp.dataset.i].foto=d});R.mostrar()}})};
-      app.onclick=function(e){var q=e.target.closest('[data-quitar]');if(q){guardarCfg(function(c){delete c.personas[+q.dataset.quitar].foto});R.mostrar()}};
+      app.onclick=function(e){var q=e.target.closest('[data-quitar]');if(q&&R.seguro(q)){guardarCfg(function(c){delete c.personas[+q.dataset.quitar].foto});R.mostrar()}};
     }};
 };
 P['familia-cumples']=function(){
   var c=cfg(),l=c.cumples||[];
   return {volver:'#familia',html:'<h1>Cumpleaños de la familia</h1><p>El día antes y el mismo día saldrá un aviso en el inicio para que felicite.</p>'+
-    (l.length?'<ul class="lista-grande">'+l.map(function(x,i){return '<li class="aviso-fila"><span>🎂 '+esc(x.f)+' · '+esc(x.n)+'</span><button type="button" class="btn mini" data-quitar="'+i+'">✕</button></li>'}).join('')+'</ul>':'')+
+    (l.length?'<ul class="lista-grande">'+l.map(function(x,i){return '<li class="aviso-fila"><span>🎂 '+esc(x.f)+' · '+esc(x.n)+'</span><button type="button" class="btn mini" aria-label="Quitar '+esc(x.n)+'" data-quitar="'+i+'">Quitar</button></li>'}).join('')+'</ul>':'')+
     '<h2>Añadir un cumpleaños</h2><label for="cn">Nombre</label><input id="cn" maxlength="30" placeholder="Por ejemplo: Lucía" autocapitalize="words">'+
     '<div class="dos"><span><label for="cd">Día</label><input id="cd" type="number" min="1" max="31" inputmode="numeric" placeholder="15"></span><span><label for="cm">Mes</label><select id="cm">'+
       ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'].map(function(m,i){return '<option value="'+(i+1)+'">'+m+'</option>'}).join('')+'</select></span></div>'+
     '<div id="cmsg" aria-live="polite"></div><div class="pila"><button type="button" class="pri ancho" id="ok">＋ Añadir</button><a class="btn ancho" href="#familia">✓ Listo</a></div>',
     luego:function(){
-      app.onclick=function(e){var q=e.target.closest('[data-quitar]');if(q){guardarCfg(function(c){c.cumples.splice(+q.dataset.quitar,1)});R.mostrar()}};
+      app.onclick=function(e){var q=e.target.closest('[data-quitar]');if(q&&R.seguro(q)){guardarCfg(function(c){c.cumples.splice(+q.dataset.quitar,1)});R.mostrar()}};
       $('ok').onclick=function(){var n=$('cn').value.trim(),d=+$('cd').value,m=+$('cm').value;
         if(!n||!(d>=1&&d<=31)){$('cmsg').innerHTML='<p class="aviso">Escriba el nombre y el día.</p>';return}
         guardarCfg(function(c){c.cumples=c.cumples||[];c.cumples.push({n:n,f:('0'+d).slice(-2)+'/'+('0'+m).slice(-2)})});R.mostrar()};
@@ -184,7 +184,7 @@ P['familia-uso']=function(){
     (Object.keys(atasco).length?'<h2>Donde puede que se líe</h2><p class="suave">Pantallas en las que estuvo más de minuto y medio:</p><ul class="lista-grande">'+Object.keys(atasco).map(function(n){return '<li>'+esc(n)+' ('+atasco[n]+')</li>'}).join('')+'</ul>':'')+
     (ult.length?'<details class="porque"><summary>Lo último que ha abierto</summary><ul>'+ult.map(function(r){var d=new Date(r.t);return '<li>'+d.toLocaleDateString('es-ES',{day:'numeric',month:'short'})+' '+d.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})+' · '+esc(NOMBRES[r.h]||r.h)+(r.s?' ('+(r.s<60?r.s+' s':Math.round(r.s/60)+' min')+')':'')+'</li>'}).join('')+'</ul></details>':'')+
     '<div class="pila"><button type="button" class="btn ancho suave-btn" id="borrar">Borrar este historial</button></div>',
-    luego:function(){$('borrar').onclick=function(){st.set('registro',[]);R.mostrar()}}};
+    luego:function(){$('borrar').onclick=function(){if(!R.seguro(this))return;st.set('registro',[]);R.mostrar()}}};
 };
 
 /* ¿Toca recordar la copia de seguridad? Si ya hay cosas que perder y hace más de un mes (o nunca) */

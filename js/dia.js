@@ -118,7 +118,7 @@ P.radio=function(){
   return {volver:'#inicio',html:'<h1>La radio</h1>'+
     (sonando?'<div class="hoy-tarjeta"><p class="paso">Está sonando</p><h2>'+sonando.ico+' '+esc(sonando.t)+'</h2><button type="button" class="pri ancho grande-btn" id="parar">⏹ Parar la radio</button></div>':'<p>Toque una emisora para escucharla. Suba el volumen con los botones del lado del móvil.</p>')+
     '<div id="radio-msg" aria-live="polite"></div>'+
-    '<div class="radios">'+lista.map(function(r){return '<button type="button" class="radio'+(sonando&&sonando.id===r.id?' on':'')+'" style="--c:'+r.c+'" data-r="'+r.id+'"><span aria-hidden="true">'+r.ico+'</span>'+esc(r.t)+'</button>'}).join('')+'</div>'+
+    '<div class="radios">'+lista.map(function(r){return '<button type="button" class="radio'+(sonando&&sonando.id===r.id?' on':'')+'" style="--c:'+r.c+'" data-r="'+r.id+'"><span class="bola" aria-hidden="true">'+r.ico+'</span>'+esc(r.t)+'</button>'}).join('')+'</div>'+
     '<p class="suave centro">La radio sigue sonando aunque vaya a otra parte de El Rincón.</p>',
     luego:function(){
       if($('parar'))$('parar').onclick=pararRadio;
@@ -267,11 +267,11 @@ P['avisos-editar']=function(){
   var l=avisos();
   return {volver:'#avisos',html:'<h1>Apuntar avisos</h1><p>Pastillas de cada día y citas con el médico.</p>'+
     (l.length?'<ul class="lista-grande">'+l.map(function(a){return '<li class="aviso-fila"><span>'+(a.tipo==='cita'?'🩺 '+fechaBonita(a.fecha)+' ':'💊 ')+esc(a.hora||'')+' · '+esc(a.t)+'</span>'+
-      '<span class="aviso-botones"><a class="btn mini" href="#alarma" data-alarma="'+a.id+'">⏰ Que suene</a><button type="button" class="btn mini" data-quitar="'+a.id+'" aria-label="Quitar '+esc(a.t)+'">✕</button></span></li>'}).join('')+'</ul>'+
+      '<span class="aviso-botones"><a class="btn mini" href="#alarma" data-alarma="'+a.id+'">⏰ Que suene</a><button type="button" class="btn mini" data-quitar="'+a.id+'" aria-label="Quitar '+esc(a.t)+'">Quitar</button></span></li>'}).join('')+'</ul>'+
       '<p class="suave">«⏰ Que suene» le ayuda a poner la alarma en el reloj del móvil, para que suene aunque El Rincón esté cerrado.</p>':'')+
     '<h2>Apuntar uno nuevo</h2>'+
     '<div class="dos"><button type="button" class="btn" data-tipo="pastilla" aria-pressed="true">💊 Pastilla</button><button type="button" class="btn" data-tipo="cita" aria-pressed="false">🩺 Cita</button></div>'+
-    '<label for="av-t">¿Qué es?</label><input id="av-t" placeholder="Por ejemplo: Pastilla de la tensión" autocomplete="off">'+
+    '<label for="av-t">¿Qué es?</label><input id="av-t" placeholder="Pastilla del azúcar" autocomplete="off">'+
     '<div id="av-fecha-c" hidden><label for="av-f">¿Qué día?</label><input id="av-f" type="date" min="'+hoyISO()+'"></div>'+
     '<label for="av-h">¿A qué hora?</label><input id="av-h" type="time" value="09:00">'+
     '<div id="av-msg" aria-live="polite"></div>'+
@@ -280,10 +280,10 @@ P['avisos-editar']=function(){
       var tipo='pastilla';
       app.onclick=function(e){
         var tb=e.target.closest('[data-tipo]');
-        if(tb){tipo=tb.dataset.tipo;app.querySelectorAll('[data-tipo]').forEach(function(x){x.setAttribute('aria-pressed',x===tb)});$('av-fecha-c').hidden=tipo!=='cita';$('av-t').placeholder=tipo==='cita'?'Por ejemplo: Médico de cabecera':'Por ejemplo: Pastilla de la tensión';return}
+        if(tb){tipo=tb.dataset.tipo;app.querySelectorAll('[data-tipo]').forEach(function(x){x.setAttribute('aria-pressed',x===tb)});$('av-fecha-c').hidden=tipo!=='cita';$('av-t').placeholder=tipo==='cita'?'Médico de cabecera':'Pastilla del azúcar';return}
         var al=e.target.closest('[data-alarma]');if(al){alarmaDe=al.dataset.alarma;return}
         var q=e.target.closest('[data-quitar]');
-        if(q){st.set('avisos',avisos().filter(function(a){return a.id!==q.dataset.quitar}));R.mostrar()}
+        if(q&&R.seguro(q)){st.set('avisos',avisos().filter(function(a){return a.id!==q.dataset.quitar}));R.mostrar()}
       };
       $('av-guardar').onclick=function(){
         var t=$('av-t').value.trim(),h=$('av-h').value,f=$('av-f').value;
