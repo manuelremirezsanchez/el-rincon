@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "radios": {
   "rne": [
    "https://dispatcher.rndfnk.com/crtve/rne1/main/mp3/high"
@@ -8,6 +8,9 @@
    "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER.mp3",
    "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASERAAC.aac",
    "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASER_SC"
+  ],
+  "cope": [
+   "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3"
   ],
   "ondacero": [
    "https://radio-atres-live.ondacero.es/api/livestream-redirect/OCAAC.aac",
@@ -20,9 +23,6 @@
   ],
   "clasica": [
    "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high"
-  ],
-  "cien": [
-   "https://cadena100-cope-rrcast.flumotion.com/cope/cadena100.mp3"
   ],
   "marca": [
    "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC",

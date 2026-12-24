@@ -1,7 +1,35 @@
 {
- "fecha": "2026-12-23",
- "fechaTexto": "Noticias del miércoles 23 de diciembre",
+ "fecha": "2026-12-24",
+ "fechaTexto": "Noticias del jueves 24 de diciembre",
  "noticias": [
+  {
+   "sec": "espana",
+   "t": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento de la Cámara baja",
+   "x": "La nueva presidenta de la Cámara Baja, que había ya abogado por eliminar los pinganillos para traducir lenguas cooficales, se estrena en su nuevo cargo defendiendo el español como \"lengua común\".",
+   "link": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Quién es quién en la nueva Mesa: tres mujeres en los puestos más importantes",
+   "x": "Así queda la mesa de la Cámara Baja: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes.",
+   "link": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "El Senado abre la legislatura con la reelección de Rollán, que reivindica un mandato con \"imparcialidad y máximo respeto\"",
+   "x": "María Jesús Montero y Enrique García-Máiquez (Vox) ocuparán las vicepresidencias de la Cámara Alta, donde PP y Vox tendrán mayoría en la Mesa.",
+   "link": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Pedroche da más pistas de su vestido de las Campanadas: \"Si yo tuviera los medios de Zendaya sería mejor\"",
+   "x": "La presentadora aseguró en el programa de Pablo Motos que la tienen que ayudar al menos cuatro personas para ponérselo y desveló que este año no pasará frío.",
+   "link": "https://www.20minutos.es/television/cristina-pedroche-da-hormiguero-nuevas-pistas-su-vestido-para-las-campanadas-nunca-nadie-ha-hecho-algo-asi_7077395_0.html",
+   "fuente": "20minutos"
+  },
   {
    "sec": "espana",
    "t": "Feijóo tira de contactos europeos para informarse ante la \"obstrucción\" de Moncloa: \"No han pasado ni un papel de Presupuestos\"",
@@ -11,163 +39,156 @@
   },
   {
    "sec": "espana",
-   "t": "Sánchez acaba su mandato como el presidente que más decretos ley ha promulgado en la historia",
-   "x": "El presidente en funciones ha impulsado 208 iniciativas de este tipo en ocho años y medio mientras Felipe González promulgó 130 en catorce; Aznar, 127 en ocho; Zapatero, 108 en siete; Rajoy, 107 en siete;",
-   "link": "https://www.20minutos.es/nacional/sanchez-acabara-su-mandato-como-presidente-que-mas-decretos-ley-ha-promulgado-historia-democracia_7076829_0.html",
+   "t": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
+   "x": "Ese calendario permitiría al líder popular llegar a tiempo al Consejo Europeo del día 21, en el que los Veintisiete abordarán los presupuestos comunitarios para los próximos siete años.",
+   "link": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Clint Eastwood, el vaquero del nuevo Oeste que acabó con el \"cine para machos\"",
-   "x": "Eastwood protagonizó y dirigió Cry Macho (2021) pasados los 90 años, una película sobre la vejez y la redención.",
-   "link": "https://www.20minutos.es/internacional/clint-eastwood-vaquero-nuevo-oeste-que-acabo-con-cine-para-machos_7076960_0.html",
+   "t": "'Campos & Rosa' se va de vacaciones y hace un repaso del año en el mundo del corazón",
+   "x": "Claudia Campos y Rosa Ballarín despiden el 2026 en compañía de Isra Álvarez con un repaso a la actualidad de la prensa del corazón y a las grandes protagonistas de estos doce meses.",
+   "link": "https://www.20minutos.es/gente/campos-rosa-se-va-vacaciones-navidad-hace-un-repaso-ano-mundo-corazon_7077309_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La gripe del camello, el coronavirus de Oriente Medio que regresa y vuelve a preocupar a la OMS",
-   "x": "Los especialistas señalan a '20minutos' algunos puntos de \"incertidumbre\" como el vínculo de los casos identificados en el país asiático, pero también destacan que la alta letalidad se asocia a una baja transmisibilidad.",
-   "link": "https://www.20minutos.es/salud/gripe-camello-coronavirus-oriente-medio-que-regresa-vigila-oms-china-necesitamos-saber-cual-es-origen_7076234_0.html",
+   "t": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
+   "x": "Este miércoles la Comunidad de Madrid ha constituido su órgano de interlocución con los sindicatos tras las elecciones con la presencia de CGT, CC OO, STEM, ANPE, CSIF y UGT.",
+   "link": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Así se debe llenar el carro de la compra para vivir más y mejor",
-   "x": "Unos pocos consejos en el supermercado pueden mejorar fácilmente tus hábitos y hacerlos mucho más saludables.",
-   "link": "https://www.20minutos.es/salud/nutricion/asi-se-debe-llenar-carro-compra-para-vivir-mas-mejor_7074787_0.html",
+   "t": "Tesla vende su primer Cybercab sin volante ni pedales a un particular: \"Se entregó por sí mismo\"",
+   "x": "Al precio de compra del vehículo hay que añadir una suscripción mensual obligatoria para utilizar su sistema de conducción, sin el cual, no circula.",
+   "link": "https://www.20minutos.es/tecnologia/tesla-vende-su-primer-cybercab-sin-volante-ni-pedales-un-particular-se-entrego-por-si-mismo-naturalmente_7077405_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los alumnos de Madrid estrenan un aula virtual para preparar la PAU durante la huelga con IA y simulacros",
-   "x": "La Comunidad activa este miércoles su nuevo portal educativo para que los estudiantes de 2º de Bachillerato repasen temario en casa y se preparen de cara a la selectividad.",
-   "link": "https://www.20minutos.es/madrid/los-alumnos-madrid-estrenan-un-aula-virtual-para-repasar-pau-durante-huelga-con-asistente-ia-ejercicios-simulacros_7076685_0.html",
+   "t": "El alegato de Juan del Val por la sanidad pública después de la experiencia con su padre en un hospital",
+   "x": "El escritor denuncia en 'El Hormiguero' la falta de medios en el Gregorio Marañón de Madrid.",
+   "link": "https://www.20minutos.es/television/alegato-juan-val-por-sanidad-publica-tras-experiencia-con-su-padre-un-hospital-tu-que-puedes-cuenta-que-ves_7077002_0.html",
    "fuente": "20minutos"
   },
   {
-   "sec": "espana",
-   "t": "Adelante Andalucía y BNG constituyen un grupo parlamentario conjunto en el Congreso",
-   "x": "Ambas formaciones han optado por esta fórmula por considerar que es la que les ofrece más capacidad de intervención política en la Cámara Baja.",
-   "link": "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html",
+   "sec": "buenas",
+   "t": "Una niña encuentra un diente de mamut de hace 700.000 años",
+   "x": "Encontró la pieza mientras paseaba con su madre, y según la BBC, la menor quiere quedárselo y colocarlo como adorno en su estantería.",
+   "link": "https://www.20minutos.es/internacional/una-nina-encuentra-un-diente-mamut-hace-700-000-anos_7077294_0.html",
    "fuente": "20minutos"
   },
   {
-   "sec": "espana",
-   "t": "El año que cambió el mapa del aceite de oliva en España y en el mundo",
-   "x": "La compra de DEOLEO, la propietaria de Carbonell y Hojiblanca, por parte de las españolas DCOOP y Acesur, tras desembolsar 520 millones de euros fortalece el liderazgo español en la producción y comercialización de…",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ano-cambio-mapa-aceite-oliva-espana-mundo_7075521_0.html",
-   "fuente": "20minutos"
+   "sec": "buenas",
+   "t": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
+   "x": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
+   "link": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
+   "fuente": "El País"
   },
   {
-   "sec": "espana",
-   "t": "Desconvocada la huelga de los trabajadores de los filtros de seguridad de El Prat",
-   "x": "La protesta comenzó el pasado 4 de diciembre para denunciar la \"falta de personal\" y la \"sobrecarga de trabajo\" de la plantilla.",
-   "link": "https://www.20minutos.es/cataluna/barcelona/desconvocada-huelga-los-trabajadores-los-filtros-seguridad-prat_7076941_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "La Lotería de Navidad desata la locura con siete quintos premios seguidos y un Gordo para Burgos",
-   "x": "El primer premio deja más de 800 millones en Aranda de Duero, donde se han vendido prácticamente 202 series del 11.076, dotado con cuatro millones de euros a la serie (400.000 euros al décimo).",
-   "link": "https://www.20minutos.es/loterias/loteria-navidad/loteria-navidad-desata-locura-con-un-sorteo-marcado-por-siete-quintos-premios-seguidos-inicio-un-gordo-para-burgos_7076741_0.html",
-   "fuente": "20minutos"
+   "sec": "buenas",
+   "t": "Al norte de la villa de Santa Claus, el pueblo sami mantiene sus tradiciones en un paisaje helado",
+   "x": "Una visita a Laponia es aún más fascinante si desde Rovaniemi se viaja hasta Inari e Ivalo, regiones donde vive el único pueblo indígena reconocido por la UE",
+   "link": "https://elpais.com/elviajero/2026-12-24/al-norte-de-la-villa-de-santa-claus-el-pueblo-sami-mantiene-sus-tradiciones-en-un-paisaje-helado.html",
+   "fuente": "El País"
   },
   {
    "sec": "deportes",
-   "t": "Bellingham rompe a llorar en su regreso a casa",
-   "x": "El centrocampista recibe la máxima distinción civil de Dudley, su localidad natal, y dedica buena parte de su discurso a recordar a su familia y, especialmente, a su abuela",
-   "link": "https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html",
+   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+   "x": "El medio asegura que están cerca de lograr cosas importantes",
+   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "¡Pepe Mel ya está en casa!",
-   "x": "El técnico abandona el hospital dando las gracias a todos los sanitarios",
-   "link": "https://www.marca.com/futbol/2026/12/22/pepe-mel-casa.html",
+   "t": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
+   "x": "",
+   "link": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Rubén Cantero, el compañero de Lamine al que le ha tocado el segundo premio",
-   "x": "Ahora juega en el Hércules, pero pasó por el Juvenil A del Barcelona",
-   "link": "https://www.marca.com/futbol/2026/12/22/ruben-cantero-companero-lamine-le-tocado-segundo-premio-loteria.html",
+   "t": "Nacional y Millonarios se pelean por un nuevo fichaje clave para 2027",
+   "x": "Johan Rojas es el objetivo del Verdolaga y el Embajador para el centro del campo",
+   "link": "https://www.marca.com/co/2026/12/23/nacional-millonarios-pelean-nuevo-fichaje-clave-2027.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Le Normand, un 'tapado' en el mercado del Atlético",
-   "x": "El club contempla hacer caja con el central para poder acometer fichajes... mientras el Inter de Milán lo sitúa en su agenda",
-   "link": "https://www.marca.com/futbol/atletico/2026/12/22/le-normand-tapado-mercado-atletico.html",
+   "t": "Tremenda pelea entre un árbitro y un jugador",
+   "x": "",
+   "link": "https://www.marca.com/futbol/2026/12/23/tremenda-pelea-arbitro-jugador-irak-video.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Dana White revela que Fedor Emelianenko rechazó 40 millones por pelear con Brock Lesnar",
-   "x": "El ex peleador ruso, considerado uno de los más grandes de todos los tiempos, llegó a reirse de la oferta realizada por la UFC",
-   "link": "https://www.marca.com/combates-ufc/2026/12/22/dana-white-revela-fedor-emelianenko-rechazo-40-millones-pelear-brock-lesnar.html",
+   "t": "Kilian Jornet, tras su operación de rodilla: \"Sé que tengo 40 años, pero veo margen de mejora\"",
+   "x": "El ultracorredor desvela en un vídeo cómo han sido estas semanas tras pasar por el quirófano para solucionar la lesión que lastró su temporada",
+   "link": "https://www.marca.com/deportes-aventura/2026/12/23/kilian-jornet-operacion-rodilla-40-anos-veo-margen-mejora.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Prados se rompe el cruzado de la rodilla derecha 15 meses después de sufrir la misma lesión en la izquierda",
-   "x": "Recibe el calor del vestuario y se fija en Galarreta, que salió adelante de tres roturas LCA",
-   "link": "https://www.marca.com/futbol/athletic/2026/12/22/prados-rompe-cruzado-rodilla-derecha-15-meses-despues-sufrir-lesion-izquierda.html",
+   "t": "Así va la carrera por la Bota de Oro",
+   "x": "El brasileño lidera la primera clasificación oficial de la ESM con 24 goles y 48 puntos, mientras que el francés es tercero y Haaland ocupa la séptima posición",
+   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/raphinha-golpea-primero-carrera-bota-oro-aventaja-14-puntos-mbappe.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "La Diputación de Pontevedra propone que buena parte del Mundial 2030 se financie con el alquiler de Balaídos",
-   "x": "La propuesta será llevada al pleno del Ayuntamiento de Vigo",
-   "link": "https://www.marca.com/futbol/celta/2026/12/22/diputacion-pontevedra-propone-buena-parte-mundial-2030-financie-alquiler-balaidos.html",
+   "t": "El aviso sobre el papel de Vinicius en el Real Madrid: \"No puede ser considerado por Mourinho un futbolista de rotación\"",
+   "x": "El futuro del brasileño y la gestión de la plantilla del Real Madrid centran el debate en La Tribu",
+   "link": "https://www.marca.com/radio/2026/12/23/aviso-sobre-papel-vinicius-real-madrid-considerado-mourinho-futbolista-rotacion.html",
    "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Javier Tintó: \"Si el Madrid llega a seis puntos del Barça al Clásico, gana la Liga\"",
-   "x": "'El Corrillo' es el tiempo de opinión de Directo MARCA",
-   "link": "https://www.marca.com/radio/2026/12/22/javier-tinto-madrid-llega-seis-puntos-barca-clasico-gana-liga.html",
+   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
+   "x": "Pese a las críticas por los nuevos motores, el seguimiento en directo aumenta un 6%, con una cita menos disputada, y en el global llega a los 830 millones",
+   "link": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
    "fuente": "Marca"
   },
   {
    "sec": "cultura",
-   "t": "Cuando el verde se vuelve gris: una exposición donde los colores se transforman",
-   "x": "El Museo Universidad de Navarra reúne obras modernas y contemporáneas que invitan a entender el color como un fenómeno que muta ante nuestros ojos",
-   "link": "https://elpais.com/cultura/2026-12-23/cuando-el-verde-se-vuelve-gris-una-exposicion-donde-los-colores-se-transforman.html",
+   "t": "‘You Can See Everything’: el hipnotismo de los farsantes",
+   "x": "La película de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes es un perturbador y brillante juego de espejos sobre la mentira y la manipulación",
+   "link": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Míriam Bonastre Tur, o cómo tener millones de lectores en todo el mundo desde un pueblo de 21.000 habitantes",
-   "x": "La dibujante del cómic infantil superventas ‘Hooky’, que arrasó en internet y posteriormente en papel, repite el proceso con su nueva novela gráfica, ‘Marionetta’, dirigida a un público juvenil",
-   "link": "https://elpais.com/cultura/2026-12-23/miriam-bonastre-tur-o-como-tener-millones-de-lectores-en-todo-el-mundo-desde-un-pueblo-de-21000-habitantes.html",
+   "t": "‘Jumanji: mundo abierto’: aventuras mascadas para treintañeros de 12 años",
+   "x": "El renacimiento de las películas surge por la fuerza de la nostalgia y por las necesidades económicas de la industria: esta saga es el ejemplo perfecto",
+   "link": "https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "La retirada indefinida de Roca Rey, una seria voltereta envuelta en opacidad",
-   "x": "El peruano es una primera figura y, junto a Morante, el torero que más interés despierta en las taquillas",
-   "link": "https://elpais.com/cultura/2026-12-21/la-retirada-indefinida-de-roca-rey-una-seria-voltereta-envuelta-en-opacidad.html",
+   "t": "Clint Eastwood, el filósofo pistolero, el cineasta que superó a sus maestros",
+   "x": "Cuando un grande se va, deja un vacío inexplicable, una sensación de zozobra. Vacío. No son películas o personajes, ficciones, recuerdos, memorias... Es la vida misma y su fin",
+   "link": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-el-filosofo-pistolero-el-cineasta-que-supero-a-sus-maestros.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "La invitación a “narrar Barcelona” que desató una tempestad transatlántica",
-   "x": "El Ayuntamiento defiende como “política cultural” la elección de Piedad Bonnett para la residencia ante las críticas por opacidad y desigualdad con la literatura catalana",
-   "link": "https://elpais.com/cultura/2026-12-22/la-invitacion-a-narrar-barcelona-que-desato-una-tempestad-transatlantica.html",
+   "t": "Con Clint Eastwood y un puñado de pesetas por Madrid",
+   "x": "El productor español recuerda cuando acompañó al actor en un rodaje en los sesenta y un posterior reencuentro tras el Oscar a ‘Belle Époque’",
+   "link": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "El infinito Luis Escobar: mucho más que el marqués más berlanguiano",
-   "x": "El director escénico, guionista, cineasta, autor, empresario, escritor y actor es meticulosamente diseccionado en una exposición en Madrid",
-   "link": "https://elpais.com/cultura/2026-12-22/el-infinito-luis-escobar-mucho-mas-que-el-marques-mas-berlanguiano.html",
+   "t": "Quince grandes películas de Clint Eastwood y dónde verlas",
+   "x": "El cineasta transitó de la violencia al drama y acumuló una filmografía con obras maestras como actor y/o director como ‘Sin perdón’, ‘Mystic River’, ‘Los puentes de Madison’, ‘Million Dollar Baby’, ‘Cartas desde Iwo…",
+   "link": "https://elpais.com/cultura/cine/2026-12-23/quince-grandes-peliculas-de-clint-eastwood-y-donde-verlas.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "La “romería” china de Carla Simón",
-   "x": "La laureada cineasta española visita por primera vez China con una retrospectiva de su obra",
-   "link": "https://elpais.com/cultura/2026-12-22/la-romeria-china-de-carla-simon.html",
+   "t": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
+   "x": "Visitantes del decorado de cine recuperado y restaurado donde se rodó ‘El bueno, el feo y el malo’ pasean por las tumbas vacías recordando a Clint Eastwood",
+   "link": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html",
    "fuente": "El País Cultura"
   }
  ]
