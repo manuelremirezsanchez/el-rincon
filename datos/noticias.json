@@ -1,96 +1,75 @@
 {
- "fecha": "2026-12-24",
- "fechaTexto": "Noticias del jueves 24 de diciembre",
+ "fecha": "2026-12-25",
+ "fechaTexto": "Noticias del viernes 25 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento de la Cámara baja",
-   "x": "La nueva presidenta de la Cámara Baja, que había ya abogado por eliminar los pinganillos para traducir lenguas cooficales, se estrena en su nuevo cargo defendiendo el español como \"lengua común\".",
-   "link": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+   "t": "Un Belén de más de 200 piezas, el Mundial y fotos de Adamuz, Urda y Ceuta: la escenografía del discurso",
+   "x": "El monarca ha vuelto a dar su tradicional discurso de Navidad de pie, como ya hizo el año pasado por primera vez, y en el Palacio Real de Madrid.",
+   "link": "https://www.20minutos.es/nacional/un-belen-mas-200-piezas-mundial-fotos-adamuz-urda-ceuta-escenografia-discurso-navidad-rey_7077586_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Quién es quién en la nueva Mesa: tres mujeres en los puestos más importantes",
-   "x": "Así queda la mesa de la Cámara Baja: Álvarez de Toledo presidenta con Millán, Armengol, Simancas y Olano de vicepresidentes.",
-   "link": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+   "t": "El Rey nos pide pasar página… Hagámosle caso",
+   "x": "Felipe VI ha llamado a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\" en su tradicional discurso de Nochebuena.",
+   "link": "https://www.20minutos.es/nacional/rey-nos-pide-pasar-pagina-hagamosle-caso_7077663_3.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El Senado abre la legislatura con la reelección de Rollán, que reivindica un mandato con \"imparcialidad y máximo respeto\"",
-   "x": "María Jesús Montero y Enrique García-Máiquez (Vox) ocuparán las vicepresidencias de la Cámara Alta, donde PP y Vox tendrán mayoría en la Mesa.",
-   "link": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html",
+   "t": "Adelante Andalucía no irá a la ronda de consultas con el Rey al ser una \"fuerza andalucista y republicana\"",
+   "x": "Para la formación, según ha indicado en una nota, \"una auténtica democracia debe elegir democráticamente al Jefe o Jefa del Estado, no por herencia, hecho que no ocurre en España\"",
+   "link": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Pedroche da más pistas de su vestido de las Campanadas: \"Si yo tuviera los medios de Zendaya sería mejor\"",
-   "x": "La presentadora aseguró en el programa de Pablo Motos que la tienen que ayudar al menos cuatro personas para ponérselo y desveló que este año no pasará frío.",
-   "link": "https://www.20minutos.es/television/cristina-pedroche-da-hormiguero-nuevas-pistas-su-vestido-para-las-campanadas-nunca-nadie-ha-hecho-algo-asi_7077395_0.html",
+   "t": "El edificio de Joanna y Miroslaw mantiene el veto a la perrita Metka: \"Nos vamos, no hay otra opción\"",
+   "x": "La comunidad de propietarios de Santa Pola alega que carece de competencias para autorizar excepciones a la prohibición de tener mascotas y se reserva la posibilidad de emprender acciones legales.",
+   "link": "https://www.20minutos.es/nacional/junta-edificio-joanna-miroslaw-mantiene-veto-perrita-metka-nos-mudamos-este-lunes-no-tenemos-otra-opcion_7077342_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Feijóo tira de contactos europeos para informarse ante la \"obstrucción\" de Moncloa: \"No han pasado ni un papel de Presupuestos\"",
-   "x": "En el PP consideran insuficiente la documentación remitida por el Gobierno, que reducen a 24 páginas y un Excel de información nueva, y reclaman conocer la posición española ante la negociación del presupuesto de la UE…",
-   "link": "https://www.20minutos.es/nacional/feijoo-tira-contactos-europeos-para-informarse-ante-obstruccion-moncloa-no-han-pasado-ni-un-papel-presupuestos_7076826_0.html",
+   "t": "La lluvia y la nieve regresan el domingo tras una Navidad casi primaveral",
+   "x": "Las temperaturas descenderán de forma generalizada la próxima semana, con heladas en amplias zonas del interior peninsular.",
+   "link": "https://www.20minutos.es/nacional/lluvia-nieve-regresan-domingo-tras-una-navidad-casi-primaveral-una-dana-podria-dejar-fuertes-precipitaciones_7077643_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Feijóo calcula que su investidura podría celebrarse la semana del 11 de enero",
-   "x": "Ese calendario permitiría al líder popular llegar a tiempo al Consejo Europeo del día 21, en el que los Veintisiete abordarán los presupuestos comunitarios para los próximos siete años.",
-   "link": "https://www.20minutos.es/nacional/feijoo-calcula-que-su-investidura-podria-ser-semana-11-enero_7077157_0.html",
+   "t": "La hermana de Christa Pike revela detalles sobre su salud tras fallar la inyección letal: \"La carne se ha disuelto hasta casi el hueso\"",
+   "x": "Alicia Willis ha especificado datos escalofriantes sobre las consecuencias físicas del intento de ejecución de su hermana, asegurando que \"su sufrimiento nunca terminará\".",
+   "link": "https://www.20minutos.es/internacional/hermana-christa-pike-revela-detalles-sobre-su-salud-tras-fallar-inyeccion-letal-carne-se-ha-disuelto-hasta-casi-hueso_7077485_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "'Campos & Rosa' se va de vacaciones y hace un repaso del año en el mundo del corazón",
-   "x": "Claudia Campos y Rosa Ballarín despiden el 2026 en compañía de Isra Álvarez con un repaso a la actualidad de la prensa del corazón y a las grandes protagonistas de estos doce meses.",
-   "link": "https://www.20minutos.es/gente/campos-rosa-se-va-vacaciones-navidad-hace-un-repaso-ano-mundo-corazon_7077309_0.html",
+   "t": "Cristina Pedroche se une al sangrado libre, una práctica que no necesita tampones, compresas ni copa",
+   "x": "La presentadora ha desvelado en varias ocasiones como está afrontando su salud menstrual tras dejar de usar productos de higiene desechables o la copa.",
+   "link": "https://www.20minutos.es/mujer/estar-bien/cristina-pedroche-sangrado-libre-practica-menstrual-no-necesita-tampones-compresas-copa_7077461_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Los sindicatos rechazan que la Mesa Sectorial aborde la huelga de profesores en Madrid y avisan de bloqueo",
-   "x": "Este miércoles la Comunidad de Madrid ha constituido su órgano de interlocución con los sindicatos tras las elecciones con la presencia de CGT, CC OO, STEM, ANPE, CSIF y UGT.",
-   "link": "https://www.20minutos.es/madrid/los-sindicatos-rechazan-que-mesa-sectorial-aborde-huelga-profesores-avisan-bloqueo-si-zarzalejo-no-negocia-con-comite_7077312_0.html",
+   "t": "Sanidad amplía la alerta por semillas tóxicas y retira del mercado más de 80 productos de pimienta",
+   "x": "La directora de la Aesan ha querido transmitir un mensaje de \"confianza\", pero recomienda acudir al centro de salud en caso de haber consumido alguno de estos productos y presentar síntomas compatibles.",
+   "link": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Tesla vende su primer Cybercab sin volante ni pedales a un particular: \"Se entregó por sí mismo\"",
-   "x": "Al precio de compra del vehículo hay que añadir una suscripción mensual obligatoria para utilizar su sistema de conducción, sin el cual, no circula.",
-   "link": "https://www.20minutos.es/tecnologia/tesla-vende-su-primer-cybercab-sin-volante-ni-pedales-un-particular-se-entrego-por-si-mismo-naturalmente_7077405_0.html",
+   "t": "De ganar 10.000 euros al mes a quedarse sin hogar: la dura historia de la 'influencer' Mackenzie Marsh",
+   "x": "La creadora de contenido ha contado cómo el cambio de los algoritmos y la pérdida de acuerdos con marcas acabaron con sus ingresos y la llevaron a una complicada situación económica.",
+   "link": "https://www.20minutos.es/gente/ganar-10-000-euros-mes-viajar-por-mundo-quedarse-sin-hogar-dura-historia-influencer-mackenzie-marsh_7077548_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El alegato de Juan del Val por la sanidad pública después de la experiencia con su padre en un hospital",
-   "x": "El escritor denuncia en 'El Hormiguero' la falta de medios en el Gregorio Marañón de Madrid.",
-   "link": "https://www.20minutos.es/television/alegato-juan-val-por-sanidad-publica-tras-experiencia-con-su-padre-un-hospital-tu-que-puedes-cuenta-que-ves_7077002_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Una niña encuentra un diente de mamut de hace 700.000 años",
-   "x": "Encontró la pieza mientras paseaba con su madre, y según la BBC, la menor quiere quedárselo y colocarlo como adorno en su estantería.",
-   "link": "https://www.20minutos.es/internacional/una-nina-encuentra-un-diente-mamut-hace-700-000-anos_7077294_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
-   "x": "Un estudio internacional desvela que los pobladores de la zona, ahora un yacimiento Patrimonio de la Humanidad, apenas la abandonaban hace 5.000 años, ni siquiera para intercambiar ganado",
-   "link": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
-   "fuente": "El País"
-  },
-  {
-   "sec": "buenas",
-   "t": "Al norte de la villa de Santa Claus, el pueblo sami mantiene sus tradiciones en un paisaje helado",
-   "x": "Una visita a Laponia es aún más fascinante si desde Rovaniemi se viaja hasta Inari e Ivalo, regiones donde vive el único pueblo indígena reconocido por la UE",
-   "link": "https://elpais.com/elviajero/2026-12-24/al-norte-de-la-villa-de-santa-claus-el-pueblo-sami-mantiene-sus-tradiciones-en-un-paisaje-helado.html",
+   "t": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
+   "x": "Texto completo del mensaje pronunciado por el Rey desde el Palacio Real de Madrid",
+   "link": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html",
    "fuente": "El País"
   },
   {
@@ -144,23 +123,23 @@
   },
   {
    "sec": "deportes",
-   "t": "La F1 bate sus records de asistencia y audiencia gobal en 2026, con Madring y Barcelona entre los mejores",
-   "x": "Pese a las críticas por los nuevos motores, el seguimiento en directo aumenta un 6%, con una cita menos disputada, y en el global llega a los 830 millones",
-   "link": "https://www.marca.com/motor/formula1/2026/12/23/f1-bate-records-asistencia-audiencia-gobal-2026-madring-barcelona-mejores.html",
+   "t": "Así ha felicitado el Barça las fiestas a todos los culés",
+   "x": "",
+   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
    "fuente": "Marca"
   },
   {
    "sec": "cultura",
-   "t": "‘You Can See Everything’: el hipnotismo de los farsantes",
-   "x": "La película de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes es un perturbador y brillante juego de espejos sobre la mentira y la manipulación",
-   "link": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
+   "t": "Rosario Peiró: “Hay que repensar a Picasso con una lectura directa y valiente, pero a través de su obra”",
+   "x": "La nueva directora del Museo Picasso de Barcelona defiende que deben ser ambiciosos para recuperar las visitas de los ciudadanos, que representan solo el 11% frente a los turistas",
+   "link": "https://elpais.com/cultura/2026-12-25/rosario-peiro-hay-que-repensar-a-picasso-con-una-lectura-directa-y-valiente-pero-a-traves-de-su-obra.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "‘Jumanji: mundo abierto’: aventuras mascadas para treintañeros de 12 años",
-   "x": "El renacimiento de las películas surge por la fuerza de la nostalgia y por las necesidades económicas de la industria: esta saga es el ejemplo perfecto",
-   "link": "https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html",
+   "t": "Hallado un asentamiento romano fortificado en una sierra de Granada",
+   "x": "El recinto amurallado estuvo habitado entre los siglos V y X hasta que Abderramán II desplazó su población a la alcazaba de Huéscar",
+   "link": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html",
    "fuente": "El País Cultura"
   },
   {
@@ -179,16 +158,16 @@
   },
   {
    "sec": "cultura",
-   "t": "Quince grandes películas de Clint Eastwood y dónde verlas",
-   "x": "El cineasta transitó de la violencia al drama y acumuló una filmografía con obras maestras como actor y/o director como ‘Sin perdón’, ‘Mystic River’, ‘Los puentes de Madison’, ‘Million Dollar Baby’, ‘Cartas desde Iwo…",
-   "link": "https://elpais.com/cultura/cine/2026-12-23/quince-grandes-peliculas-de-clint-eastwood-y-donde-verlas.html",
+   "t": "Mia Couto, escritor: “En vez de reivindicar el pasado, hay que cambiar el presente”",
+   "x": "El mozambiqueño ha publicado en español ‘El río de la ceguera’, una novela en la que explora la huella del colonialismo y el valor de la tradición oral, a partir de una disputa entre alemanes y portugueses al inicio de…",
+   "link": "https://elpais.com/planeta-futuro/2026-12-25/mia-couto-escritor-en-vez-de-reivindicar-el-pasado-hay-que-cambiar-el-presente.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Aquí no yace el Bueno: la última lápida en el cementerio burgalés de Sad Hill",
-   "x": "Visitantes del decorado de cine recuperado y restaurado donde se rodó ‘El bueno, el feo y el malo’ pasean por las tumbas vacías recordando a Clint Eastwood",
-   "link": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html",
+   "t": "‘You Can See Everything’: el hipnotismo de los farsantes",
+   "x": "La película de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes es un perturbador y brillante juego de espejos sobre la mentira y la manipulación",
+   "link": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
    "fuente": "El País Cultura"
   }
  ]
