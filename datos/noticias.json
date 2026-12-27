@@ -1,33 +1,19 @@
 {
- "fecha": "2026-12-26",
- "fechaTexto": "Noticias del sábado 26 de diciembre",
+ "fecha": "2026-12-27",
+ "fechaTexto": "Noticias del domingo 27 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "El Rey nos pide pasar página… Hagámosle caso",
-   "x": "Felipe VI ha llamado a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado y dividido\" en su tradicional discurso de Nochebuena.",
-   "link": "https://www.20minutos.es/nacional/rey-nos-pide-pasar-pagina-hagamosle-caso_7077663_3.html",
+   "t": "Repunte de la gripe en varias comunidades: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
+   "x": "En comunidades como Andalucía y la Comunidad Valenciana se han publicado órdenes que recomiendan el uso de mascarilla.",
+   "link": "https://www.20minutos.es/nacional/repunte-gripe-varias-comunidades-plena-navidad-suben-las-hospitalizaciones-se-recomienda-recuperar-uso-mascarilla_7077900_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Desvelan el secreto de la longevidad del intérprete",
-   "x": "El actor y director presumía de la constancia que llevaba a apostar por la comida orgánica y el ejercicio físico.",
-   "link": "https://www.20minutos.es/salud/nutricion/secreto-longevidad-clint-eastwood-brotes-alfalfa-yogur-exoticos_6233857_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "Ikea también informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes",
-   "x": "El acceso se produjo en un proveedor externo que gestiona las opiniones sobre sus productos y afectó a compras de 2024 o años anteriores",
-   "link": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "Nuevo seísmo en Granada, tres días después del que se sintió en seis provincias",
-   "x": "El movimiento sísmico, de magnitud 2, ha tenido su epicentro en Padul, mientras que este viernes también se ha registrado otro temblor en el golfo de Cádiz.",
-   "link": "https://www.20minutos.es/andalucia/granada/un-nuevo-terremoto-sacude-granada-tres-dias-despues-seismo-que-se-sintio-seis-provincias_7077747_0.html",
+   "t": "La edad de jubilación alcanza los 67 años en 2027 y culmina la reforma de Zapatero, que partió de 65",
+   "x": "La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-alcanza-los-67-anos-2027-culmina-reforma-zapatero-que-partio-los-65_7077854_0.html",
    "fuente": "20minutos"
   },
   {
@@ -39,58 +25,58 @@
   },
   {
    "sec": "espana",
-   "t": "Consumo amplía la lista de productos afectados por las semillas tóxicas: retira un aceite picante del mercado",
-   "x": "La retirada de este producto se enmarca en la alerta lanzada por Consumo hace 11 días por la presencia de semillas tóxicas en pimientas rosas y exóticas, o productos que pudieran contener este ingrediente.",
-   "link": "https://www.20minutos.es/salud/consumo-retira-un-aceite-picante-mercado-amplia-lista-productos-afectados-por-las-semillas-toxicas_7077763_0.html",
+   "t": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
+   "x": "El Banco de España prevé una inflación del 3,23% en 2027, con lo que los precios seguirán subiendo, pero no con la misma intensidad que en 2026.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Crítica de 'Harry Potter': bendita nostalgia, qué mal has envejecido",
-   "x": "El regreso a Hogwarts honra el legado de la saga y, a la vez, lo refresca y expande para hechizarte de nuevo, al menos si consigues acallar a Rowling.",
-   "link": "https://www.20minutos.es/cinemania/series/critica-harry-potter-piedra-filosofal-hbo-max-serie_7074689_0.html",
+   "t": "A la venta una 'mini aldea' en Canarias por 385.000 euros: tiene casas, una huerta y vistas a un valle de palmeras",
+   "x": "Este conjunto rural se encuentra en Gran Canaria, a pocos minutos en coche de Santa Lucía de Tirajana.",
+   "link": "https://www.20minutos.es/canarias/venta-mini-aldea-canarias-casas-huerta-vistas-valle-palmeras_7077881_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Cinco años del James Webb en el espacio: así ha cambiado nuestra forma de observar el universo",
-   "x": "Según las previsiones de la NASA, el observatorio dispone de combustible suficiente para mantener sus operaciones científicas hasta aproximadamente 2042.",
-   "link": "https://www.20minutos.es/tecnologia/actualidad/cinco-anos-james-webb-espacio-asi-ha-cambiado-nuestra-forma-observar-universo_7077576_0.html",
+   "t": "Andrés Millán, abogado, señala el impuesto más injusto en España: \"Es lo que más esfuerzo cuesta\"",
+   "x": "El también creador de contenido considera a este impuesto más injusto frente a otros gravámenes como el impuesto de patrimonio, el de sucesiones o el de bienes inmuebles.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-senala-impuesto-mas-injusto-espana-es-que-mas-esfuerzo-cuesta_7075593_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Mamdani felicita la Navidad a los neoyorquinos en español y al ritmo de 'El burrito sabanero'",
-   "x": "El primer alcalde musulmán de Nueva York celebra sus primeras fiestas navideñas al frente de la ciudad con un mensaje desde su residencia oficial.",
-   "link": "https://www.20minutos.es/internacional/mamdani-felicita-navidad-los-neoyorquinos-espanol-ritmo-burrito-sabanero_7077762_0.html",
+   "t": "Polonia intercepta un avión militar ruso sobre aguas internacionales del mar Báltico",
+   "x": "El avión ruso volaba sin transpondedor activado ni plan de vuelo, aunque no llegó a vulnerar el espacio aéreo polaco.",
+   "link": "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Comisiones Obreras celebra el \"amplio\" seguimiento del primer día de huelga de los 'riders': habrá una segunda jornada el 1",
-   "x": "Valora el impacto \"real\" que está teniendo en la actividad de las principales plataformas de reparto.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cc-oo-celebra-amplio-seguimiento-primera-jornada-huelga-los-riders_7077731_0.html",
+   "t": "Llega una bajada brusca de temperatura, lluvias y fuertes vientos a parte de España",
+   "x": "El último domingo del año estará marcado por un descenso de las temperaturas máximas en la Península y Baleares, que será notable e incluso extraordinario en amplias zonas del interior de la mitad norte peninsular.",
+   "link": "https://www.20minutos.es/nacional/llega-una-bajada-brusca-temperatura-lluvias-fuertes-vientos-parte-espana-las-proximas-horas_7077971_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "Medvedev: \"Carlos Alcaraz siempre está de buen humor, es fantástico que exista alguien así en el tenis\"",
+   "x": "El tenista ruso se sincera sobre las figuras del español y del alemán en este 2026.",
+   "link": "https://www.20minutos.es/deportes/tenis/daniil-medvedev-numero-cinco-mundo-carlos-alcaraz-siempre-esta-buen-humor-es-fantastico-que-exista-alguien-asi-tenis_7077858_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "espana",
+   "t": "El BOE lo confirma: Transportes licita la rehabilitación de más de 60 kilómetros de la autovía A-6",
+   "x": "Las obras pretenden reforzar la capacidad estructural del firme y mejorar las condiciones de seguridad y confort para los usuarios de la Autovía del Noroeste en la provincia de Lugo.",
+   "link": "https://www.20minutos.es/motor/actualidad/boe-confirma-transportes-licita-rehabilitacion-mas-60-kilometros-autovia-a6_7076228_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "buenas",
-   "t": "Homenaje de los Irish Guards a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
-   "x": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
-   "link": "https://www.20minutos.es/musica/los-irish-guards-homenajean-clint-eastwood-con-inolvidable-musica-bueno-feo-malo_7077745_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Dos buenas noticias para los mayores de 52 años: así mejorará el subsidio del SEPE a partir de enero",
-   "x": "El 2027 introduce modificaciones en los requisitos para percibir la prestación. Estos están relacionados con el salario mínimo (SMI) y el incremento de la base mínima de cotización.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dos-buenas-noticias-para-los-mayores-52-anos-asi-mejorara-subsidio-sepe-partir-enero_7076610_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "buenas",
-   "t": "Mehrgenerationenhäuser, donde nace el hogar y se rompen las fronteras de la edad",
-   "x": "Las casas de convivencia intergeneracional alemanas, reúnen a mayores, niños, jóvenes y adultos que, a través del apoyo mutuo, tejen vínculos que van más allá de los familiares.",
-   "link": "https://elpais.com/estilo-de-vida/2026-12-26/mehrgenerationenhauser-donde-nace-el-hogar-y-se-rompen-las-fronteras-de-la-edad.html",
+   "t": "España ya no vende casas solo a jubilados británicos o alemanes",
+   "x": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
+   "link": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
    "fuente": "El País"
   },
   {
@@ -102,65 +88,86 @@
   },
   {
    "sec": "deportes",
-   "t": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-   "x": "El medio asegura que están cerca de lograr cosas importantes",
-   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-   "fuente": "Marca"
+   "t": "LeBron y Bronny James, primer duelo padre-hijo en la historia de la NBA: \"Uno ni siquiera sueña con algo así\"",
+   "x": "Ambos coincidieron brevemente en la pista en el último cuarto del partido entre los Lakers y los 76ers.",
+   "link": "https://www.20minutos.es/deportes/baloncesto/nba/lebron-bronny-james-protagonizan-primer-duelo-padre-hijo-historia-nba-uno-ni-siquiera-suena-con-algo-asi_7077825_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
-   "x": "",
-   "link": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html",
-   "fuente": "Marca"
+   "t": "Luis de la Fuente: \"El valor de este 2026 está en los éxitos y en el camino que nos ha llevado hasta ello\"",
+   "x": "El seleccionador nacional repasa el año del combinado nacional tras proclamarse campeón del mundo y habla sobre los retos futuros.",
+   "link": "https://www.20minutos.es/deportes/futbol/luis-fuente-su-felicitacion-navidena-valor-este-2026-esta-los-exitos-camino-que-nos-ha-llevado-hasta-ello_7077758_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Nacional y Millonarios se pelean por un nuevo fichaje clave para 2027",
-   "x": "Johan Rojas es el objetivo del Verdolaga y el Embajador para el centro del campo",
-   "link": "https://www.marca.com/co/2026/12/23/nacional-millonarios-pelean-nuevo-fichaje-clave-2027.html",
-   "fuente": "Marca"
+   "t": "Pol Espargaró: \"En el caso de Marc Márquez era difícil encontrar un reto para seguir compitiendo\"",
+   "x": "El embajador de KTM valora la retirada del diez veces campeón del mundo.",
+   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/pol-espargaro-expiloto-motogp-caso-marc-marquez-era-dificil-encontrar-un-reto-para-seguir-compitiendo_7077770_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Tremenda pelea entre un árbitro y un jugador",
-   "x": "",
-   "link": "https://www.marca.com/futbol/2026/12/23/tremenda-pelea-arbitro-jugador-irak-video.html",
-   "fuente": "Marca"
+   "t": "Michael Boogerd, exciclista con victorias en el Tour: \"Si no me hubiera dopado, no habría tenido una carrera, lo volvería a hacer\"",
+   "x": "El neerlandés recurrió durante los últimos diez años de su carrera a prácticas de dopaje para rendir al máximo nivel.",
+   "link": "https://www.20minutos.es/deportes/michael-boogerd-exciclista-con-victorias-tour-si-no-me-hubiera-dopado-no-habria-tenido-una-carrera-volveria-hacer_7077839_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Kilian Jornet, tras su operación de rodilla: \"Sé que tengo 40 años, pero veo margen de mejora\"",
-   "x": "El ultracorredor desvela en un vídeo cómo han sido estas semanas tras pasar por el quirófano para solucionar la lesión que lastró su temporada",
-   "link": "https://www.marca.com/deportes-aventura/2026/12/23/kilian-jornet-operacion-rodilla-40-anos-veo-margen-mejora.html",
-   "fuente": "Marca"
+   "t": "Aitor Karanka asegura el futuro de Luis de la Fuente en la selección española: \"No se va de aquí, ofrezcan lo que ofrezcan\"",
+   "x": "En una reciente entrevista radiofónica, el Director Técnico de Desarrollo de la Roja repasó una multitud de temas, entre ellos Lamine Yamal o el Mundial 2030.",
+   "link": "https://www.20minutos.es/deportes/futbol/aitor-karanka-asegura-futuro-luis-fuente-seleccion-espanola-no-se-va-aqui-ofrezcan-que-ofrezcan_7077977_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Así va la carrera por la Bota de Oro",
-   "x": "El brasileño lidera la primera clasificación oficial de la ESM con 24 goles y 48 puntos, mientras que el francés es tercero y Haaland ocupa la séptima posición",
-   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/raphinha-golpea-primero-carrera-bota-oro-aventaja-14-puntos-mbappe.html",
-   "fuente": "Marca"
+   "t": "El Fulham de Álvaro Arbeloa, en caída libre: goleado por la revelación de la Premier League y rozando el descenso",
+   "x": "El club londinense no gana un partido de la liga inglesa desde finales de octubre, y encadena una racha de nueve encuentros sin victorias.",
+   "link": "https://www.20minutos.es/deportes/futbol/fulham-alvaro-arbeloa-caida-libre-goleado-por-revelacion-premier-league-rozando-descenso_7077956_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "El aviso sobre el papel de Vinicius en el Real Madrid: \"No puede ser considerado por Mourinho un futbolista de rotación\"",
-   "x": "El futuro del brasileño y la gestión de la plantilla del Real Madrid centran el debate en La Tribu",
-   "link": "https://www.marca.com/radio/2026/12/23/aviso-sobre-papel-vinicius-real-madrid-considerado-mourinho-futbolista-rotacion.html",
-   "fuente": "Marca"
+   "t": "Paula Badosa felicita la Navidad con un mensaje reflexivo: \"La vida pasa muy rápido como para perder el tiempo odiando\"",
+   "x": "La tenista española comparte en sus redes sociales una reflexión dirigida a aquellos que hacen comentarios negativos bajo el anonimato.",
+   "link": "https://www.20minutos.es/deportes/tenis/paula-badosa-felicita-navidad-con-un-mensaje-reflexivo-vida-pasa-muy-rapido-como-para-perder-tiempo-odiando_7077886_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Así ha felicitado el Barça las fiestas a todos los culés",
-   "x": "",
-   "link": "https://www.marca.com/futbol/barcelona/2026/12/23/asi-felicitado-barca-fiestas-todos-cules-video.html",
-   "fuente": "Marca"
+   "t": "Daniil Medvedev, número cinco del mundo: \"Carlos Alcaraz siempre está de buen humor, es fantástico que exista alguien así en el tenis\"",
+   "x": "El tenista ruso se sincera sobre las figuras del español y del alemán en este 2026.",
+   "link": "https://www.20minutos.es/deportes/tenis/daniil-medvedev-numero-cinco-mundo-carlos-alcaraz-siempre-esta-buen-humor-es-fantastico-que-exista-alguien-asi-tenis_7077858_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "cultura",
-   "t": "Amar y sobrevivir en el colapso: la literatura surcoreana ante las situaciones límite",
-   "x": "Cheon Myeong-kwan y Choi Jin-young exploran la memoria, la empatía y la violencia en ‘Ballena’ y ‘Hacia donde se pone el sol’, dos novelas que abordan la condición humana desde la exageración y la distopía",
-   "link": "https://elpais.com/cultura/2026-12-26/amar-y-sobrevivir-en-el-colapso-la-literatura-surcoreana-ante-las-situaciones-limite.html",
+   "t": "Mariano Piñeiro, director de producción de ‘La bola negra’: “Mi trabajo no es solo en manejar ‘los dineros’, tengo que traducir deseos y ambiciones”",
+   "x": "El productor argentino, nominado a un Goya por el último filme de Los Javis, empezó apoyándoles con 1.000 euros en la obra ‘La llamada’",
+   "link": "https://elpais.com/cultura/cine/2026-12-27/mariano-pineiro-director-de-produccion-de-la-bola-negra-mi-trabajo-no-es-solo-en-manejar-los-dineros-tengo-que-traducir-deseos-y-ambiciones.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
+   "x": "La escritora Florencia Etcheves recrea en su última novela a María Kodama, la pareja de Borges que fue sus ojos cuando él quedó ciego",
+   "link": "https://elpais.com/argentina/2026-12-27/madame-borges-la-samurai-que-dedico-su-vida-al-genio-argentino-y-murio-sin-testamento.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Josepe Manglano: “Hakuna es Dios, libertad y rock and roll”",
+   "x": "El sacerdote, exmiembro del Opus Dei y fundador de la asociación de fieles y el grupo musical Hakuna, presente en 148 países, cree que hay “sed de Dios” en la juventud. Sus conciertos agotan entradas.",
+   "link": "https://elpais.com/cultura/2026-12-27/josepe-manglano-hakuna-es-dios-libertad-y-rock-and-roll.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Alba Muñoz, escritora: “Los hombres quieren hijos, lo que no quieren es criarlos”",
+   "x": "Publica ‘La puerta de fuego’, un ensayo sobre la renuncia a la maternidad en una era de mujeres asfixiadas sin casa y sin reparto de cuidados",
+   "link": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html",
    "fuente": "El País Cultura"
   },
   {
@@ -172,30 +179,9 @@
   },
   {
    "sec": "cultura",
-   "t": "Clint Eastwood, el filósofo pistolero, el cineasta que superó a sus maestros",
-   "x": "Cuando un grande se va, deja un vacío inexplicable, una sensación de zozobra. Vacío. No son películas o personajes, ficciones, recuerdos, memorias... Es la vida misma y su fin",
-   "link": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-el-filosofo-pistolero-el-cineasta-que-supero-a-sus-maestros.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Con Clint Eastwood y un puñado de pesetas por Madrid",
-   "x": "El productor español recuerda cuando acompañó al actor en un rodaje en los sesenta y un posterior reencuentro tras el Oscar a ‘Belle Époque’",
-   "link": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
    "t": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
    "x": "El proceso contra el escritor mexicano por apología del delito ha quedado sobreseído tras la ola de indignación que generó su imputación por haber escrito una novela de vampiros que supuestamente inspiró a un feminicida",
    "link": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Rosario Peiró: “Hay que repensar a Picasso con una lectura directa y valiente, pero a través de su obra”",
-   "x": "La nueva directora del Museo Picasso de Barcelona defiende que deben ser ambiciosos para recuperar las visitas de los ciudadanos, que representan solo el 11% frente a los turistas",
-   "link": "https://elpais.com/cultura/2026-12-25/rosario-peiro-hay-que-repensar-a-picasso-con-una-lectura-directa-y-valiente-pero-a-traves-de-su-obra.html",
    "fuente": "El País Cultura"
   }
  ]
