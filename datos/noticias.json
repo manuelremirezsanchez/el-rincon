@@ -1,19 +1,12 @@
 {
- "fecha": "2026-12-27",
- "fechaTexto": "Noticias del domingo 27 de diciembre",
+ "fecha": "2026-12-28",
+ "fechaTexto": "Noticias del lunes 28 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Repunte de la gripe en varias comunidades: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
-   "x": "En comunidades como Andalucía y la Comunidad Valenciana se han publicado órdenes que recomiendan el uso de mascarilla.",
-   "link": "https://www.20minutos.es/nacional/repunte-gripe-varias-comunidades-plena-navidad-suben-las-hospitalizaciones-se-recomienda-recuperar-uso-mascarilla_7077900_0.html",
-   "fuente": "20minutos"
-  },
-  {
-   "sec": "espana",
-   "t": "La edad de jubilación alcanza los 67 años en 2027 y culmina la reforma de Zapatero, que partió de 65",
-   "x": "La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-alcanza-los-67-anos-2027-culmina-reforma-zapatero-que-partio-los-65_7077854_0.html",
+   "t": "El traspaso de poderes en Moncloa se encamina a un cierre en falso: dos reuniones, escasos avances y sin citas a la vista",
+   "x": "Así lo ha manifestado en su primer discurso como presidenta del Congreso en la constitución de las Cortes de la XVI Legislatura.",
+   "link": "https://www.20minutos.es/nacional/traspaso-poderes-moncloa-se-encamina-un-cierre-falso-dos-reuniones-escasos-avances-sin-citas-vista_7077465_0.html",
    "fuente": "20minutos"
   },
   {
@@ -25,58 +18,58 @@
   },
   {
    "sec": "espana",
-   "t": "Vivienda, salarios, cesta de la compra, electricidad... Qué sube y qué baja en 2027",
-   "x": "El Banco de España prevé una inflación del 3,23% en 2027, con lo que los precios seguirán subiendo, pero no con la misma intensidad que en 2026.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html",
+   "t": "Víctor, el joven de 24 años que ha invertido sus ahorros en montar un negocio con su padre de 60: \"Vamos a hacer que os jubiléis bien\"",
+   "x": "Padre e hijo han unido tres décadas de experiencia en el sector del mueble y los conocimientos de comercio electrónico del joven para dar una nueva vida laboral al veterano vendedor.",
+   "link": "https://www.20minutos.es/nacional/victor-joven-24-anos-que-ha-invertido-sus-ahorros-montar-un-negocio-con-su-padre-60-vamos-hacer-que-os-jubileis-bien_7075457_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "A la venta una 'mini aldea' en Canarias por 385.000 euros: tiene casas, una huerta y vistas a un valle de palmeras",
-   "x": "Este conjunto rural se encuentra en Gran Canaria, a pocos minutos en coche de Santa Lucía de Tirajana.",
-   "link": "https://www.20minutos.es/canarias/venta-mini-aldea-canarias-casas-huerta-vistas-valle-palmeras_7077881_0.html",
+   "t": "Mbappé publica la primera foto junto a Ester Expósito, un primer plano de un romático beso, en sus redes",
+   "x": "El jugador del Real Madrid y la actriz disfrutan de unas románticas vacaciones.",
+   "link": "https://www.20minutos.es/gente/mbappe-publica-primera-foto-junto-ester-exposito-un-primer-plano-un-romatico-beso-sus-redes_7078114_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Andrés Millán, abogado, señala el impuesto más injusto en España: \"Es lo que más esfuerzo cuesta\"",
-   "x": "El también creador de contenido considera a este impuesto más injusto frente a otros gravámenes como el impuesto de patrimonio, el de sucesiones o el de bienes inmuebles.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/andres-millan-abogado-senala-impuesto-mas-injusto-espana-es-que-mas-esfuerzo-cuesta_7075593_0.html",
+   "t": "Fracasa el intento de reflotar el barco encallado en Lanzarote y localizan una fisura en el casco",
+   "x": "Los equipos han localizado una vía de agua en medio metro y prevén iniciar los trabajos de reparación el próximo martes.",
+   "link": "https://www.20minutos.es/canarias/fracasa-intento-reflotar-barco-encallado-lanzarote-localizan-una-fisura-casco_7078094_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Polonia intercepta un avión militar ruso sobre aguas internacionales del mar Báltico",
-   "x": "El avión ruso volaba sin transpondedor activado ni plan de vuelo, aunque no llegó a vulnerar el espacio aéreo polaco.",
-   "link": "https://www.20minutos.es/internacional/polonia-intercepta-un-avion-militar-ruso-sobre-aguas-internacionales-mar-baltico_7077945_0.html",
+   "t": "Los cinco tipos de personalidad que tienen los perros, independientemente de su raza, según un estudio",
+   "x": "Los hallazgos podrían, a la larga, ayudar a encontrar hogares adecuados para los perros, así como funciones o tareas para las que resulten idóneos.",
+   "link": "https://www.20minutos.es/animaleros/perros/los-cinco-tipos-personalidad-que-tienen-los-perros-independientemente-su-raza-segun-un-estudio_7072534_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Llega una bajada brusca de temperatura, lluvias y fuertes vientos a parte de España",
-   "x": "El último domingo del año estará marcado por un descenso de las temperaturas máximas en la Península y Baleares, que será notable e incluso extraordinario en amplias zonas del interior de la mitad norte peninsular.",
-   "link": "https://www.20minutos.es/nacional/llega-una-bajada-brusca-temperatura-lluvias-fuertes-vientos-parte-espana-las-proximas-horas_7077971_0.html",
+   "t": "Cameron: \"DiCaprio no quería hacer 'Titanic' porque pensaba que no era lo bastante difícil\"",
+   "x": "El director de cine ha contado que tuvo que convencer al actor para que participase en el filme antes de \"pasase a otra cosa\".",
+   "link": "https://www.20minutos.es/cinemania/noticias/james-cameron-dicaprio-no-queria-hacer-titanic-porque-pensaba-que-no-era-bastante-dificil_7078139_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Medvedev: \"Carlos Alcaraz siempre está de buen humor, es fantástico que exista alguien así en el tenis\"",
-   "x": "El tenista ruso se sincera sobre las figuras del español y del alemán en este 2026.",
-   "link": "https://www.20minutos.es/deportes/tenis/daniil-medvedev-numero-cinco-mundo-carlos-alcaraz-siempre-esta-buen-humor-es-fantastico-que-exista-alguien-asi-tenis_7077858_0.html",
+   "t": "Radomir Saicic, candidato de los estudiantes serbios arrasa en las presidenciales del país",
+   "x": "El candidato, Radomir Saicic, habría obtenido el 83,7% de los votos, según sondeos, por lo que no haría falta celebrar una segunda vuelta.",
+   "link": "https://www.20minutos.es/internacional/radomir-saicic-candidato-los-estudiantes-serbios-arrasa-las-presidenciales-pais_7078132_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El BOE lo confirma: Transportes licita la rehabilitación de más de 60 kilómetros de la autovía A-6",
-   "x": "Las obras pretenden reforzar la capacidad estructural del firme y mejorar las condiciones de seguridad y confort para los usuarios de la Autovía del Noroeste en la provincia de Lugo.",
-   "link": "https://www.20minutos.es/motor/actualidad/boe-confirma-transportes-licita-rehabilitacion-mas-60-kilometros-autovia-a6_7076228_0.html",
+   "t": "Alcaraz ya tiene primer rival en su camino a por los seis millones",
+   "x": "El italiano se impuso a Daniil Medvedev y será el rival del español en las semifinales del Six Kings Slam.",
+   "link": "https://www.20minutos.es/deportes/tenis/carlos-alcaraz-ya-tiene-primer-rival-su-camino-por-los-seis-millones-dolares-se-enfrentara-musetti-arabia-saudi_7078119_0.html",
    "fuente": "20minutos"
   },
   {
-   "sec": "buenas",
-   "t": "España ya no vende casas solo a jubilados británicos o alemanes",
-   "x": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
-   "link": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+   "sec": "espana",
+   "t": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
+   "x": "Sacudidas por el 29-N, las fuerzas de Frente Amplio encaran debates cruciales para su futuro, entre ellos sobre el desafío nacionalista, el posible exceso de “moralina” y el mensaje para llegar a los “hombres…",
+   "link": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html",
    "fuente": "El País"
   },
   {
@@ -88,30 +81,44 @@
   },
   {
    "sec": "deportes",
-   "t": "LeBron y Bronny James, primer duelo padre-hijo en la historia de la NBA: \"Uno ni siquiera sueña con algo así\"",
-   "x": "Ambos coincidieron brevemente en la pista en el último cuarto del partido entre los Lakers y los 76ers.",
-   "link": "https://www.20minutos.es/deportes/baloncesto/nba/lebron-bronny-james-protagonizan-primer-duelo-padre-hijo-historia-nba-uno-ni-siquiera-suena-con-algo-asi_7077825_0.html",
+   "t": "Lorenzo Musetti ya tilda de \"leyenda\" a Carlos Alcaraz: \"Ha sido el mejor jugador de los últimos meses\"",
+   "x": "El tenista italiano se medirá al español en las semifinales del torneo amistoso Six Kings Slam tras derrotar a Daniil Medvedev en los cuartos de final.",
+   "link": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-ya-tilda-leyenda-carlos-alcaraz-ha-sido-mejor-jugador-los-ultimos-meses_7078137_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Luis de la Fuente: \"El valor de este 2026 está en los éxitos y en el camino que nos ha llevado hasta ello\"",
-   "x": "El seleccionador nacional repasa el año del combinado nacional tras proclamarse campeón del mundo y habla sobre los retos futuros.",
-   "link": "https://www.20minutos.es/deportes/futbol/luis-fuente-su-felicitacion-navidena-valor-este-2026-esta-los-exitos-camino-que-nos-ha-llevado-hasta-ello_7077758_0.html",
+   "t": "Carlos Alcaraz ya tiene primer rival en su camino a por los seis millones de dólares: se medirá a Lorenzo Musetti en Arabia Saudí",
+   "x": "El italiano se impuso a Daniil Medvedev y será el rival del español en las semifinales del Six Kings Slam.",
+   "link": "https://www.20minutos.es/deportes/tenis/carlos-alcaraz-ya-tiene-primer-rival-su-camino-por-los-seis-millones-dolares-se-enfrentara-musetti-arabia-saudi_7078119_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Pol Espargaró: \"En el caso de Marc Márquez era difícil encontrar un reto para seguir compitiendo\"",
-   "x": "El embajador de KTM valora la retirada del diez veces campeón del mundo.",
-   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/pol-espargaro-expiloto-motogp-caso-marc-marquez-era-dificil-encontrar-un-reto-para-seguir-compitiendo_7077770_0.html",
+   "t": "Mirra Andreeva aplasta a Aryna Sabalenka en la final del The Six para llevarse 500.000 dólares",
+   "x": "La tenista rusa, actual número dos del mundo en el ranking WTA, se deshizo de su oponente en dos rápidos sets para coronarse en este torneo similar al Six Kings Slam masculino.",
+   "link": "https://www.20minutos.es/deportes/tenis/mirra-andreeva-aplasta-aryna-sabalenka-final-the-six-para-llevarse-500-000-dolares_7078082_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Michael Boogerd, exciclista con victorias en el Tour: \"Si no me hubiera dopado, no habría tenido una carrera, lo volvería a hacer\"",
-   "x": "El neerlandés recurrió durante los últimos diez años de su carrera a prácticas de dopaje para rendir al máximo nivel.",
-   "link": "https://www.20minutos.es/deportes/michael-boogerd-exciclista-con-victorias-tour-si-no-me-hubiera-dopado-no-habria-tenido-una-carrera-volveria-hacer_7077839_0.html",
+   "t": "El piloto de MotoGP Diogo Moreira, denunciado por conducir ebrio y chocar contra media docena de vehículos en Lleida",
+   "x": "El diario 'Segre' asegura que el incidente tuvo lugar durante la noche del 24 de diciembre.",
+   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/piloto-motogp-diogo-moreira-denunciado-por-conducir-ebrio-chocar-contra-media-docena-vehiculos-lleida_7078008_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "deportes",
+   "t": "La futbolista Fridolina Rolfö confiesa que sufrió dos abortos en su etapa en el Barça: \"Fingí muchas lesiones que nunca tuve\"",
+   "x": "La jugadora sueca, actualmente en el Manchester United, se encuentra esperando su primer hijo junto a su pareja, Simon Skott.",
+   "link": "https://www.20minutos.es/deportes/futbol/futbolista-fridolina-rolfoe-confiesa-que-sufrio-dos-abortos-su-etapa-barca-fingi-muchas-lesiones-que-nunca-tuve_7078019_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "deportes",
+   "t": "Paddy Pimblett lanza una advertencia a Topuria: \"Lo voy a mandar de vuelta al peso pluma con el rabo entre las piernas\"",
+   "x": "El luchador inglés ha pedido que se permitan las patadas para poder usarlas contra Topuria en su siguiente combate.",
+   "link": "https://www.20minutos.es/deportes/paddy-pimblett-lanza-una-advertencia-topuria-voy-mandar-vuelta-peso-pluma-con-rabo-entre-las-piernas_7076789_0.html",
    "fuente": "20minutos"
   },
   {
@@ -129,18 +136,32 @@
    "fuente": "20minutos"
   },
   {
-   "sec": "deportes",
-   "t": "Paula Badosa felicita la Navidad con un mensaje reflexivo: \"La vida pasa muy rápido como para perder el tiempo odiando\"",
-   "x": "La tenista española comparte en sus redes sociales una reflexión dirigida a aquellos que hacen comentarios negativos bajo el anonimato.",
-   "link": "https://www.20minutos.es/deportes/tenis/paula-badosa-felicita-navidad-con-un-mensaje-reflexivo-vida-pasa-muy-rapido-como-para-perder-tiempo-odiando_7077886_0.html",
-   "fuente": "20minutos"
+   "sec": "cultura",
+   "t": "Raúl Tola, autor de ‘El peso del aire’: “Perú nació jodido”",
+   "x": "El periodista y escritor reconstruye en su nueva novela los años más oscuros del régimen de Alberto Fujimori y reflexiona sobre la crisis política de Perú",
+   "link": "https://elpais.com/cultura/2026-12-24/raul-tola-autor-de-el-peso-del-aire-peru-nacio-jodido.html",
+   "fuente": "El País Cultura"
   },
   {
-   "sec": "deportes",
-   "t": "Daniil Medvedev, número cinco del mundo: \"Carlos Alcaraz siempre está de buen humor, es fantástico que exista alguien así en el tenis\"",
-   "x": "El tenista ruso se sincera sobre las figuras del español y del alemán en este 2026.",
-   "link": "https://www.20minutos.es/deportes/tenis/daniil-medvedev-numero-cinco-mundo-carlos-alcaraz-siempre-esta-buen-humor-es-fantastico-que-exista-alguien-asi-tenis_7077858_0.html",
-   "fuente": "20minutos"
+   "sec": "cultura",
+   "t": "Róterdam pone techo a los rascacielos",
+   "x": "La mayor ciudad portuaria de Países Bajos obligará a medir el impacto del viento antes de construir un nuevo edificio",
+   "link": "https://elpais.com/cultura/2026-12-28/roterdam-pone-techo-a-los-rascacielos.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Eduardo Álvarez Tuñón, el juez argentino que busca literatura en la realidad",
+   "x": "Libros del Zorzal reúne en ‘Cuentos completos’ todos los relatos del académico y creador del “realismo inverosímil”",
+   "link": "https://elpais.com/cultura/2026-12-28/eduardo-alvarez-tunon-el-juez-argentino-que-busca-literatura-en-la-realidad.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Una España polarizada se entrega a la gran fiesta de la Generación del 27",
+   "x": "El centenario del gran grupo de creadores de la Edad de Plata se celebrará con más de 600 actividades por todo el país, gracias al consenso entre comunidades, ayuntamientos, instituciones culturales y el Gobierno en…",
+   "link": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
+   "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
@@ -154,34 +175,6 @@
    "t": "‘Madame Borges’, la samurai que dedicó su vida al genio argentino y murió sin testamento",
    "x": "La escritora Florencia Etcheves recrea en su última novela a María Kodama, la pareja de Borges que fue sus ojos cuando él quedó ciego",
    "link": "https://elpais.com/argentina/2026-12-27/madame-borges-la-samurai-que-dedico-su-vida-al-genio-argentino-y-murio-sin-testamento.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Josepe Manglano: “Hakuna es Dios, libertad y rock and roll”",
-   "x": "El sacerdote, exmiembro del Opus Dei y fundador de la asociación de fieles y el grupo musical Hakuna, presente en 148 países, cree que hay “sed de Dios” en la juventud. Sus conciertos agotan entradas.",
-   "link": "https://elpais.com/cultura/2026-12-27/josepe-manglano-hakuna-es-dios-libertad-y-rock-and-roll.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Alba Muñoz, escritora: “Los hombres quieren hijos, lo que no quieren es criarlos”",
-   "x": "Publica ‘La puerta de fuego’, un ensayo sobre la renuncia a la maternidad en una era de mujeres asfixiadas sin casa y sin reparto de cuidados",
-   "link": "https://elpais.com/cultura/2026-12-26/alba-munoz-escritora-los-hombres-quieren-hijos-lo-que-no-quieren-es-criarlos.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Buenas intenciones y 82 estrenos en rojo y verde: la imparable industria del cine navideño",
-   "x": "‘Solo en casa’ vuelve a lo más visto de las plataformas y se estrenan versiones de Santa Claus o de Scrooge, en una maquinaria que se activa en verano en Canadá con nieve de mentira y estrellas de verdad",
-   "link": "https://elpais.com/cultura/cine/2026-12-25/buenas-intenciones-y-82-estrenos-en-rojo-y-verde-la-imparable-industria-del-cine-navideno.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
-   "x": "El proceso contra el escritor mexicano por apología del delito ha quedado sobreseído tras la ola de indignación que generó su imputación por haber escrito una novela de vampiros que supuestamente inspiró a un feminicida",
-   "link": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
    "fuente": "El País Cultura"
   }
  ]
