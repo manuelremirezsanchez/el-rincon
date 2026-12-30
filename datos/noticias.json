@@ -1,103 +1,110 @@
 {
- "fecha": "2026-12-29",
- "fechaTexto": "Noticias del martes 29 de diciembre",
+ "fecha": "2026-12-30",
+ "fechaTexto": "Noticias del miércoles 30 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Por aire, por mar y bajo el agua: así funcionan los drones que EEUU asegura haber destruido en Cuba",
-   "x": "Todavía no es posible identificar los modelos, pero sí que se distinguen tres tipos de tecnología no tripulada.",
-   "link": "https://www.20minutos.es/tecnologia/actualidad/por-aire-por-mar-bajo-agua-asi-funcionan-drones-eeuu-asegura-haber-destruido-cuba_7078394_0.html",
+   "t": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
+   "x": "El líder del PP cuenta con los apoyos de su grupo parlamentario, de Vox y de UPN, tal y como ha podido constatar el monarca de lo que le han trasladado los líderes políticos este lunes y martes.",
+   "link": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Cuba, una economía al límite por la falta de combustible, los apagones o la inflación",
-   "x": "La población, empobrecida por una subida de los precios que solo en noviembre fue del 38% en términos interanuales, tiene que lidiar cada día con la falta de alimentos y medicinas, que también se ha agravado.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuba-una-economia-limite-por-falta-combustible-los-apagones-inflacion_7078184_0.html",
+   "t": "El dardo de Cayetana Álvarez de Toledo a los ausentes en las consultas de Felipe VI: \"Las travesuras...\"",
+   "x": "\"Hay quienes creen que se puede pertenecer al orden constitucional de 1978 a la carta: el escaño, sí; la Zarzuela, no\", dice la presidenta del Congreso.",
+   "link": "https://www.20minutos.es/nacional/dardo-cayetana-alvarez-toledo-los-ausentes-las-consultas-con-rey-las-travesuras-tienen-encanto-hasta-cierta-edad_7078784_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Casi 200 millones y tercera potencia en coches eléctricos: España se afianza como pilar del motor cubano",
-   "x": "La exportación de vehículos de combustión reportaron a la industria española un beneficio de 25,2 millones de euros entre 2019 y 2025.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/200-millones-potencia-coches-electricos-espana-motor-cubano_7078434_0.html",
+   "t": "La Agencia Tributaria avisa de una nueva brecha de seguridad que ha expuesto varios datos personales",
+   "x": "En una nota publicada este martes, explican que el pasado 26 de diciembre se detectaron nuevos accesos no autorizados a datos personales en su sede electrónica",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/agencia-tributaria-avisa-otra-brecha-seguridad-que-ha-expuesto-datos-personales-contribuyentes_7078850_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Dos Españas en Nochevieja: una dejará el año inmersa en lluvias, nieblas y heladas... y la otra con 20 grados",
-   "x": "A la hora de las campanadas, se estará por debajo de 5 grados en la mayor parte de zonas de interior del norte y del centro de la Península",
-   "link": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+   "t": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
+   "x": "Los productos afectan a varias grandes marcas de distribución.",
+   "link": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Adiós al 2026 que dejó el verano más extremo, 61 días en ola de calor y 285.000 hectáreas quemadas: \"Es una llamada de atención\"",
-   "x": "\"Es el aviso más claro posible de que tenemos que actuar si queremos mantener nuestra calidad de vida y bienestar\", subraya Sergio Bonati, de WWF. \"Estamos en una nueva realidad, que no normalidad\", agrega Resco de Dios.",
-   "link": "https://www.20minutos.es/nacional/adios-2026-que-dejo-verano-mas-extremo-61-dias-ola-calor-285-000-hectareas-quemadas-es-una-llamada-atencion_7073133_0.html",
+   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 en un mes? Te lo contamos en un minuto",
+   "x": "La elección puede explicar porqué hay personas a las que les cuesta ahorrar más que a otras o el motivo por el que compran cosas aunque no las necesiten.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El comentado pin que ha llevado Ada Colau en la ronda de consultas con el rey: \"Qué falta de respeto...\"",
-   "x": "Colau ha sido la sexta de los representantes que el rey ha recibido a lo largo de este lunes, una ronda que continuará mañana, martes, antes de proponer al candidato para presidir el Gobierno de España",
-   "link": "https://www.20minutos.es/nacional/comentado-pin-que-ha-llevado-ada-colau-ronda-consultas-con-rey-felipe-vi-para-formar-gobierno-que-falta-respeto_7078479_0.html",
+   "t": "Dabiz Muñoz cumple con la tradición y 'logra' ponerse el vestido de las Campanadas de 2025 de Cristina Pedroche",
+   "x": "El chef vuelve a enfundarse el vestido de su mujer, en esta ocasión el que portó para la Nochevieja de 2025.",
+   "link": "https://www.20minutos.es/gente/dabiz-munoz-cumple-con-tradicion-se-pone-vestido-las-campanadas-cristina-pedroche-algunas-ganan-con-tiempo_7078655_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Las fuerzas minoritarias dan la espalda a Feijóo en su investidura mientras CC condiciona su voto a la política migratoria",
-   "x": "La primera jornada de la ronda de consultas se salda con un único apoyo al líder popular, de UPN, mientras que Compromís y PNV rechazan su investidura.",
-   "link": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html",
+   "t": "El precio de la vivienda no logra levantar el pie del acelerador y se dispara un 14,5% en 2026, tres puntos más que en el año anterior",
+   "x": "La tasadora Tinsa estima que un aumento medio anual del 14,5% este año, un 11% por encima de lo registrado en 2025 gracias al impulso del primer semestre.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "UPN apoyará a Feijóo en la investidura sin \"cheques en blanco\" y le pide que reconsidere el recorte a los grupos en el Congreso",
-   "x": "Ibarrola advierte a Feijóo de que su apoyo se limita a la investidura y le exigirá cumplir con \"el blindaje del régimen foral de Navarra, el concierto económico y el autogobierno\".",
-   "link": "https://www.20minutos.es/nacional/upn-apoyara-feijoo-investidura-sin-cheques-blanco-le-pide-que-reconsidere-recorte-los-grupos-congreso_7078327_0.html",
-   "fuente": "20minutos"
+   "t": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
+   "x": "Una lista con datos positivos para el año nuevo, en la ‘newsletter’ de Kiko Llaneras",
+   "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+   "fuente": "El País"
   },
   {
    "sec": "espana",
-   "t": "Mbappé con Esther Expósito, Lamine Yamal, CR7... La alfombra roja de los Globe Soccer Awards",
-   "x": "La ceremonia de entrega de los premios, que se celebró en Dubái (Emiratos Arabes), reunió a un gran elenco de deportistas y personalidades.",
-   "link": "https://www.20minutos.es/deportes/futbol/cristiano-mbappe-con-esther-exposito-por-primera-vez-lamine-yamal-asi-fue-lluvia-estrellas-los-globe-soccer-awards_7078465_0.html",
-   "fuente": "20minutos"
+   "t": "2027 está a punto de empezar y estas son sus fechas claves",
+   "x": "Centenarios, milenarios y otras efemérides, elecciones generales, estrenos culturales, mundiales deportivos, giras musicales… las citas importantes de un año que casi está aquí",
+   "link": "https://elpais.com/eps/2026-12-30/2027-esta-a-punto-de-empezar-y-estas-son-sus-fechas-claves.html",
+   "fuente": "El País"
   },
   {
    "sec": "espana",
-   "t": "La pesadilla de un 'influencer': quería tener pectorales... pero despertó con implantes femeninos",
-   "x": "El joven acudió a una clínica estética en Turquía y pasó meses ocultando su figura por vergüenza.",
-   "link": "https://www.20minutos.es/gonzoo/pesadilla-un-influencer-queria-tener-pectorales-pero-desperto-con-implantes-femeninos_7078291_0.html",
+   "t": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
+   "x": "Un trabajador que adoptó una niña denuncia la desigualdad entre padres y madres, una diferencia que el consistorio atribuye al convenio de 2019 y que los sindicatos sostienen que puede actualizarse sin necesidad de…",
+   "link": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html",
+   "fuente": "El País"
+  },
+  {
+   "sec": "buenas",
+   "t": "La fotografía navideña de Elizabeth Hurley, desnuda, como homenaje a su padre: \"Totalmente vergonzosa\"",
+   "x": "El tributo de la actriz a su padre ha sido tachado por lagunos fans de vulgar.",
+   "link": "https://www.20minutos.es/gente/polemica-foto-navidena-elizabeth-hurley-desnuda-como-homenaje-su-padre-totalmente-vergonzosa_7078624_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Cristiano, entre lágrimas tras recibir el premio al mejor jugador de la historia: \"Soy un hombre bendecido\"",
-   "x": "El delantero portugués recibió el galardón durante la gala de los Globe Soccer Awards, en los que también realizó una entrevista conjunta con Kylian Mbappé.",
-   "link": "https://www.20minutos.es/deportes/futbol/cristiano-ronaldo-entre-lagrimas-tras-recibir-premio-mejor-jugador-historia-soy-un-hombre-bendecido-2026-ha-sido-genial_7078520_0.html",
+   "t": "La montaña rusa de Carlos Alcaraz, de tocar fondo a la gloria: seis títulos y nuevos récords en un año marcado por una dura lesión",
+   "x": "El murciano siguió incrementando sus números en una temporada donde sufrió su lesión más importante hasta la fecha.",
+   "link": "https://www.20minutos.es/deportes/tenis/montana-rusa-carlos-alcaraz-tocar-fondo-gloria-seis-titulos-nuevos-records-un-ano-marcado-por-una-dura-lesion_7071861_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Las vacaciones de Lamine: recibido con honores por un jeque de los Emiratos y entrenando con Vitinha",
-   "x": "El delantero del Barça, además, asistirá este lunes a la entrega de premios de los Globe Soccer Awards.",
-   "link": "https://www.20minutos.es/deportes/futbol/las-vacaciones-navidad-lamine-yamal-recibido-con-honores-por-un-jeque-los-emiratos-entrenando-con-vitinha_7078250_0.html",
+   "t": "La antideportiva reacción de los canteranos del PSG tras eliminar al Barça de LaLiga Futures: el árbitro tuvo que intervenir",
+   "x": "El conjunto culé cayó 2-1 en los cuartos de final de la XXX edición del Torneo Internacional LaLiga Futures, que enfrentará en semifinales a Juventus y Real Madrid y PSG y Betis.",
+   "link": "https://www.20minutos.es/deportes/futbol/antideportiva-reaccion-los-canteranos-psg-tras-eliminar-barca-laliga-futures-arbitro-tuvo-que-intervenir_7078563_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Mbappé se queda sin recoger un premio por culpa de un atasco",
-   "x": "El delantero del Real Madrid llegó tarde a recibir el premio como máximo goleador de LaLiga, acompañado a la gala por su pareja Ester Expósito.",
-   "link": "https://www.20minutos.es/deportes/futbol/kylian-mbappe-se-queda-sin-recoger-un-premio-por-culpa-un-atasco-llego-tarde-los-globe-soccer-awards_7078439_0.html",
+   "t": "Se calienta el Europa - Real Madrid de Copa del Rey: el club catalán deja sin entradas a los blancos y estos responden",
+   "x": "El Real Madrid no dará localidades a la afición del Europa para el partido entre el Castilla y el cuadro barcelonés del próximo 2 de enero en Primera RFEF.",
+   "link": "https://www.20minutos.es/deportes/futbol/se-calienta-europa-real-madrid-copa-rey-club-catalan-deja-sin-entradas-los-blancos-estos-responden_7078607_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "Beau Greaves hace historia en el Mundial de dardos con una clasificación sin precedentes",
-   "x": "La jugadora inglesa, de 22 años, se impuso este domingo a Jack Drayton por 4-2 en la tercera ronda del campeonato y se convirtió en la primera mujer en alcanzar los octavos.",
-   "link": "https://www.20minutos.es/deportes/beau-greaves-hace-historia-mundial-dardos-con-una-clasificacion-sin-precedentes_7078284_0.html",
+   "t": "Thiago Pitarch, cedido al Racing de Santander hasta final de temporada",
+   "x": "El centrocampista de 19 años apenas había jugado 75 minutos con el primer equipo blanco en lo que va de campaña.",
+   "link": "https://www.20minutos.es/deportes/futbol/real-madrid-cede-thiago-pitarch-racing-santander-hasta-final-temporada_7078630_0.html",
    "fuente": "20minutos"
   },
   {
@@ -109,9 +116,16 @@
   },
   {
    "sec": "deportes",
-   "t": "Courtois: \"Antes pasaba más tiempo jugando a la Play o viendo Netflix, ahora las prioridades han cambiado\"",
-   "x": "El portero belga del Real Madrid asegura que se centra más en los negocios y su familia y admite que ya piensa en una retirada.",
-   "link": "https://www.20minutos.es/deportes/futbol/thibaut-courtois-antes-pasaba-mas-tiempo-jugando-play-viendo-netflix-ahora-las-prioridades-han-cambiado_7078426_0.html",
+   "t": "Paddy Pimblett, sobre una pelea con Ilia Topuria: \"Ojalá sea él, yo pensaba que sería el siguiente, pero mira lo pequeñajo que es\"",
+   "x": "El peleador inglés volvió a cargar contra el excampeón del mundo, al que le une una profunda rivalidad, y valoró un posible enfrentamiento contra él.",
+   "link": "https://www.20minutos.es/deportes/paddy-pimblett-sobre-una-pelea-con-ilia-topuria-ojala-sea-yo-pensaba-que-seria-siguiente-pero-mira-pequenajo-que-es_7078747_0.html",
+   "fuente": "20minutos"
+  },
+  {
+   "sec": "deportes",
+   "t": "El impresionante físico de Thierry Henry a sus 49 años: \"Cero azúcar procesado y mis músculos están más definidos\"",
+   "x": "El exfutbolista francés ha sido el protagonista de la portada de la revista 'Men's Health' del mes de diciembre.",
+   "link": "https://www.20minutos.es/deportes/futbol/impresionante-fisico-thierry-henry-sus-49-anos-cero-azucar-procesado-mis-musculos-estan-mas-definidos_7078386_0.html",
    "fuente": "20minutos"
   },
   {
@@ -122,24 +136,24 @@
    "fuente": "20minutos"
   },
   {
-   "sec": "deportes",
-   "t": "Carlos Alcaraz, el tenista más fiable del circuito: un informe de la ATP demuestra que es el mejor bajo presión",
-   "x": "El cálculo computa el porcentaje de puntos de quiebre convertidos y salvados, el porcentaje de tie breaks ganados y el porcentaje de sets decisivos ganados.",
-   "link": "https://www.20minutos.es/deportes/tenis/carlos-alcaraz-tenista-mas-fiable-circuito-un-informe-atp-demuestra-que-es-mejor-bajo-presion_7078116_0.html",
-   "fuente": "20minutos"
-  },
-  {
    "sec": "cultura",
-   "t": "Danny Boyle, cineasta: “Los jóvenes se alzarán contra los gigantes tecnológicos y nos librarán de esta pesadilla”",
-   "x": "El director ha recuperado su pulso a los 70 años con la saga del zombis ‘28...’, y ahora estrena ‘Ink’, un retrato del nacimiento del periodismo sensacionalista con el diario ‘The Sun’, prólogo a la dictadura del…",
-   "link": "https://elpais.com/cultura/cine/2026-12-29/danny-boyle-cineasta-los-jovenes-se-alzaran-contra-los-gigantes-tecnologicos-y-nos-libraran-de-esta-pesadilla.html",
+   "t": "Habla el exilio artístico cubano que se levantó contra el régimen: “Esta es una lucha a corazón, cada día sueño con volver”",
+   "x": "Hamlet Lavastida, Yunior García o Abraham Jiménez Enoa, las caras más visibles de la oposición al presidente Díaz-Canel en 2021, hacen balance a miles de kilómetros de la isla a la que tuvieron que renunciar hace cinco…",
+   "link": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Los videojuegos pulsan el botón de la política",
-   "x": "Un discurso reivindicativo en la reciente entrega de los Game Awards, los Oscar del sector, pone a debatir a una industria cuyas grandes producciones y firmas más visibles han preferido evitar tradicionalmente los temas…",
-   "link": "https://elpais.com/cultura/2026-12-29/los-videojuegos-pulsan-el-boton-de-la-politica.html",
+   "t": "El enigma Cormac McCarthy: desentrañar al ser humano que narró el abismo",
+   "x": "La primera biografía del autor de ‘Meridiano de sangre’ pone sobre la mesa las contradicciones de una vida marcada por la violencia, el hermetismo y las sombras de su reputación",
+   "link": "https://elpais.com/cultura/2026-12-30/el-enigma-cormac-mccarthy-desentranar-al-ser-humano-que-narro-el-abismo.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Mariah Carey, Wham!, pero también Niña Pastori y Bisbal: así suena la Navidad en España",
+   "x": "Los clásicos anglosajones mantienen su hegemonía en Spotify, aunque los villancicos flamencos y las nuevas producciones de artistas españoles ganan terreno en un repertorio que cuesta renovar",
+   "link": "https://elpais.com/cultura/2026-12-30/mariah-carey-wham-pero-tambien-nina-pastori-y-bisbal-asi-suena-la-navidad-en-espana.html",
    "fuente": "El País Cultura"
   },
   {
@@ -151,23 +165,16 @@
   },
   {
    "sec": "cultura",
-   "t": "Una Navidad menos religiosa y más sofisticada: “Cada vez se parece menos a nuestra infancia y más a las películas”",
-   "x": "Las fiestas navideñas, sujetas a procesos como la globalización, la secularización o el hiperconsumo, tienden a una estética menos popular y más elitista.",
-   "link": "https://elpais.com/cultura/2026-12-28/una-navidad-menos-religiosa-y-mas-sofisticada-cada-vez-se-parece-menos-a-nuestra-infancia-y-mas-a-las-peliculas.html",
+   "t": "Entre el triunfo de la IA y la salida de Pedro Sánchez: las ilustraciones que contaron 2026",
+   "x": "Una selección de los dibujos publicados en EL PAÍS durante el último año",
+   "link": "https://elpais.com/cultura/2026-12-30/entre-el-triunfo-de-la-ia-y-la-salida-de-pedro-sanchez-las-ilustraciones-que-contaron-2026.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Raúl Tola, autor de ‘El peso del aire’: “Perú nació jodido”",
-   "x": "El periodista y escritor reconstruye en su nueva novela los años más oscuros del régimen de Alberto Fujimori y reflexiona sobre la crisis política de Perú",
-   "link": "https://elpais.com/cultura/2026-12-24/raul-tola-autor-de-el-peso-del-aire-peru-nacio-jodido.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Róterdam pone techo a los rascacielos",
-   "x": "La mayor ciudad portuaria de Países Bajos obligará a medir el impacto del viento antes de construir un nuevo edificio",
-   "link": "https://elpais.com/cultura/2026-12-28/roterdam-pone-techo-a-los-rascacielos.html",
+   "t": "Marta de la Fuente, artista: “Todo es política, elegir qué pintar ya es algo reivindicativo y yo suelo retratar mujeres”",
+   "x": "De un pueblo de Valladolid a vivir en Madrid dedicándose exclusivamente a pintar, esta creadora viral en redes dejó su trabajo en una empresa de juegos infantiles y ahora busca hacerse un hueco como una joven promesa…",
+   "link": "https://elpais.com/cultura/2026-12-30/marta-de-la-fuente-artista-todo-es-politica-elegir-que-pintar-ya-es-algo-reivindicativo-y-yo-suelo-retratar-mujeres.html",
    "fuente": "El País Cultura"
   }
  ]
