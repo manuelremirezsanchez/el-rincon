@@ -1,159 +1,145 @@
 {
- "fecha": "2026-12-30",
- "fechaTexto": "Noticias del miércoles 30 de diciembre",
+ "fecha": "2026-12-31",
+ "fechaTexto": "Noticias del jueves 31 de diciembre",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
-   "x": "El líder del PP cuenta con los apoyos de su grupo parlamentario, de Vox y de UPN, tal y como ha podido constatar el monarca de lo que le han trasladado los líderes políticos este lunes y martes.",
-   "link": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+   "t": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
+   "x": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
+   "link": "https://www.20minutos.es/cataluna/espana-presenta-formalmente-ante-ue-su-candidatura-para-albergar-gigafactoria-ia-mora-nova_7078997_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El dardo de Cayetana Álvarez de Toledo a los ausentes en las consultas de Felipe VI: \"Las travesuras...\"",
-   "x": "\"Hay quienes creen que se puede pertenecer al orden constitucional de 1978 a la carta: el escaño, sí; la Zarzuela, no\", dice la presidenta del Congreso.",
-   "link": "https://www.20minutos.es/nacional/dardo-cayetana-alvarez-toledo-los-ausentes-las-consultas-con-rey-las-travesuras-tienen-encanto-hasta-cierta-edad_7078784_0.html",
+   "t": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, quiero que me dejen en paz\"",
+   "x": "La hija de la cantante Rocío Jurado asegura en RNE que no desea nada malo a nadie, pero que la suya es una \"familia elegida\".",
+   "link": "https://www.20minutos.es/gente/rocio-carrasco-rotunda-sobre-su-no-familia-no-quiero-pertenecer-ellos-solo-quiero-que-me-dejen-paz_7079237_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "La Agencia Tributaria avisa de una nueva brecha de seguridad que ha expuesto varios datos personales",
-   "x": "En una nota publicada este martes, explican que el pasado 26 de diciembre se detectaron nuevos accesos no autorizados a datos personales en su sede electrónica",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/agencia-tributaria-avisa-otra-brecha-seguridad-que-ha-expuesto-datos-personales-contribuyentes_7078850_0.html",
+   "t": "Los ingresos por gripe superan ya los de 2025 y los contagios siguen disparados entre menores en plena época navideña",
+   "x": "El nuevo informe del ISCIII muestra que la tasa de contagios se sitúa en 66,3 casos por 100.000 habitantes, pero entre los más pequeños asciende a 179,8. Los ingresos se estiman en 9,9.",
+   "link": "https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Consumo amplía la alerta sobre semillas altamente tóxicas a 20 marcas de sazonadores con pimientas",
-   "x": "Los productos afectan a varias grandes marcas de distribución.",
-   "link": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-altamente-toxicas-20-marcas-sazonadores-con-pimientas_7078779_0.html",
+   "t": "Alcaraz aplasta a Alexander Zverev en la final de consolación del Six Kings Slam para cerrar el año 2026 con un tenis dominante",
+   "x": "El tenista español, que había caído en semifinales ante Lorenzo Musetti, derrotó al número uno del mundo en dos sets y poco más de una hora de partido.",
+   "link": "https://www.20minutos.es/deportes/tenis/carlos-alcaraz-alexander-zverev-six-kings-slam-directo-resultado-ultima-hora-partido-por-tercer-puesto_7079212_6.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "¿Por qué muchas personas prefieren recibir 50 euros ahora que 60 en un mes? Te lo contamos en un minuto",
-   "x": "La elección puede explicar porqué hay personas a las que les cuesta ahorrar más que a otras o el motivo por el que compran cosas aunque no las necesiten.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/por-que-personas-prefieren-cincuenta-euros-ahora-sesenta-despues_7078861_0.html",
+   "t": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
+   "x": "El tenista italiano se impuso al serbio en la final del torneo amistoso más lucrativo del tenis a pesar de ingresar como sustituto de última hora.",
+   "link": "https://www.20minutos.es/deportes/tenis/lorenzo-musetti-se-lleva-los-seis-millones-dolares-six-kings-slam-tras-imponerse-final-novak-djokovic_7079332_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Dabiz Muñoz cumple con la tradición y 'logra' ponerse el vestido de las Campanadas de 2025 de Cristina Pedroche",
-   "x": "El chef vuelve a enfundarse el vestido de su mujer, en esta ocasión el que portó para la Nochevieja de 2025.",
-   "link": "https://www.20minutos.es/gente/dabiz-munoz-cumple-con-tradicion-se-pone-vestido-las-campanadas-cristina-pedroche-algunas-ganan-con-tiempo_7078655_0.html",
+   "t": "Serengueti, la pequeña leona abandonada por su madre que ha conquistado a sus cuidadores en Madrid",
+   "x": "Gracias al trabajo de los veterinarios, en sus primeras semanas la cría ha duplicado su peso y ya empieza a sostenerse sobre sus cuatro patitas.",
+   "link": "https://www.20minutos.es/madrid/serengueti-pequena-leona-abandonada-por-su-madre-que-ha-conquistado-sus-cuidadores-madrid_7079218_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El precio de la vivienda no logra levantar el pie del acelerador y se dispara un 14,5% en 2026, tres puntos más que en el año anterior",
-   "x": "La tasadora Tinsa estima que un aumento medio anual del 14,5% este año, un 11% por encima de lo registrado en 2025 gracias al impulso del primer semestre.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/precio-vivienda-espana-apenas-levantado-pie-acelerador-2026_7078617_0.html",
+   "t": "Sánchez visita la tumba de Manuel Azaña en Francia a dos semanas de dejar la Moncloa",
+   "x": "El jefe del Ejecutivo en funciones acude a Montauban junto al ministro Ángel Víctor Torres. Se trata de la tercera vez que visita el sepulcro del presidente de la Segunda República.",
+   "link": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
-   "x": "Una lista con datos positivos para el año nuevo, en la ‘newsletter’ de Kiko Llaneras",
-   "link": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
-   "fuente": "El País"
+   "t": "La Infiltrada en un laboratorio de fotografía: así es como se revela un carrete analógico, paso a paso",
+   "x": "Nos colamos en un laboratorio de fotografía para conocer qué pasa con las imágenes después de apretar el disparador de nuestra cámara.",
+   "link": "https://www.20minutos.es/nacional/infiltrada-un-laboratorio-fotografia-asi-se-revela-un-carrete-analogico-paso-paso_7078659_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "2027 está a punto de empezar y estas son sus fechas claves",
-   "x": "Centenarios, milenarios y otras efemérides, elecciones generales, estrenos culturales, mundiales deportivos, giras musicales… las citas importantes de un año que casi está aquí",
-   "link": "https://elpais.com/eps/2026-12-30/2027-esta-a-punto-de-empezar-y-estas-son-sus-fechas-claves.html",
-   "fuente": "El País"
+   "t": "Consumo amplía la alerta sobre presencia de semillas tóxicas a otras dos marcas de sazonadores con pimientas",
+   "x": "Los productos afectados están siendo retirados del mercado y Sanidad recomienda a los consumidores que se abstengan de ingerirlos.",
+   "link": "https://www.20minutos.es/salud/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-con-pimientas_7079260_0.html",
+   "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
-   "x": "Un trabajador que adoptó una niña denuncia la desigualdad entre padres y madres, una diferencia que el consistorio atribuye al convenio de 2019 y que los sindicatos sostienen que puede actualizarse sin necesidad de…",
-   "link": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html",
-   "fuente": "El País"
-  },
-  {
-   "sec": "buenas",
-   "t": "La fotografía navideña de Elizabeth Hurley, desnuda, como homenaje a su padre: \"Totalmente vergonzosa\"",
-   "x": "El tributo de la actriz a su padre ha sido tachado por lagunos fans de vulgar.",
-   "link": "https://www.20minutos.es/gente/polemica-foto-navidena-elizabeth-hurley-desnuda-como-homenaje-su-padre-totalmente-vergonzosa_7078624_0.html",
+   "t": "Así utiliza este horno su cámara con IA para que cocines más fácil, más rápido y con mejor resultado",
+   "x": "Cocinar al horno es de las formas más ricas y saludables de preparar la comida, pero la falta de tiempo y la limpieza posterior echan para atrás a muchos.",
+   "link": "https://www.20minutos.es/bc/horno-camara-ia-lg_7076342_5.html",
    "fuente": "20minutos"
   },
   {
    "sec": "deportes",
-   "t": "La montaña rusa de Carlos Alcaraz, de tocar fondo a la gloria: seis títulos y nuevos récords en un año marcado por una dura lesión",
-   "x": "El murciano siguió incrementando sus números en una temporada donde sufrió su lesión más importante hasta la fecha.",
-   "link": "https://www.20minutos.es/deportes/tenis/montana-rusa-carlos-alcaraz-tocar-fondo-gloria-seis-titulos-nuevos-records-un-ano-marcado-por-una-dura-lesion_7071861_0.html",
-   "fuente": "20minutos"
+   "t": "Se acaba un 2026 de oro...",
+   "x": "Así vienen los periódicos deportivos del último día del año, el 31 de diciembre de 2026.",
+   "link": "https://www.marca.com/futbol/album/2026/12/31/portadas-dia.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "La antideportiva reacción de los canteranos del PSG tras eliminar al Barça de LaLiga Futures: el árbitro tuvo que intervenir",
-   "x": "El conjunto culé cayó 2-1 en los cuartos de final de la XXX edición del Torneo Internacional LaLiga Futures, que enfrentará en semifinales a Juventus y Real Madrid y PSG y Betis.",
-   "link": "https://www.20minutos.es/deportes/futbol/antideportiva-reaccion-los-canteranos-psg-tras-eliminar-barca-laliga-futures-arbitro-tuvo-que-intervenir_7078563_0.html",
-   "fuente": "20minutos"
+   "t": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
+   "x": "Un tanto de Leandrinho a 1.7 le da la victoria ante Gvtarra Magna Xota evitando la clasificación de O Parrulo Ferrol que pudo pasar aun perdiendo en Murcia (5-2)",
+   "link": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Se calienta el Europa - Real Madrid de Copa del Rey: el club catalán deja sin entradas a los blancos y estos responden",
-   "x": "El Real Madrid no dará localidades a la afición del Europa para el partido entre el Castilla y el cuadro barcelonés del próximo 2 de enero en Primera RFEF.",
-   "link": "https://www.20minutos.es/deportes/futbol/se-calienta-europa-real-madrid-copa-rey-club-catalan-deja-sin-entradas-los-blancos-estos-responden_7078607_0.html",
-   "fuente": "20minutos"
+   "t": "El Arbeloa más espartano: \"Soy un luchador...\"",
+   "x": "El técnico español acumula 11 partidos sin ganar con el Fulham",
+   "link": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Thiago Pitarch, cedido al Racing de Santander hasta final de temporada",
-   "x": "El centrocampista de 19 años apenas había jugado 75 minutos con el primer equipo blanco en lo que va de campaña.",
-   "link": "https://www.20minutos.es/deportes/futbol/real-madrid-cede-thiago-pitarch-racing-santander-hasta-final-temporada_7078630_0.html",
-   "fuente": "20minutos"
+   "t": "Xabi tiene un buen final de año",
+   "x": "El Chelsea cierra el año con dos victorias consecutivas antes dos recién ascendidos",
+   "link": "https://www.marca.com/futbol/premier-league/cronica/2026/12/30/caicedo-saca-brillo-pizarra-xabi-alonso.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Cristiano, Mbappé con Esther Expósito, Lamine... lluvia de estrellas en los Globe Soccer Awards",
-   "x": "La ceremonia de entrega de los premios, que se celebró en Dubái (Emiratos Arabes), reunió a un gran elenco de deportistas y personalidades.",
-   "link": "https://www.20minutos.es/deportes/futbol/cristiano-mbappe-con-esther-exposito-por-primera-vez-lamine-yamal-asi-fue-lluvia-estrellas-los-globe-soccer-awards_7078465_0.html",
-   "fuente": "20minutos"
+   "t": "Otra mala noche para Arbeloa",
+   "x": "El Fulham, antepenúltimo, encadena 11 partidos sin ganar; el Arsenal cierra 2026 líder",
+   "link": "https://www.marca.com/futbol/premier-league/cronica/2026/12/30/arteta-lleva-derbi-deja-arbeloa-cuerdas.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Paddy Pimblett, sobre una pelea con Ilia Topuria: \"Ojalá sea él, yo pensaba que sería el siguiente, pero mira lo pequeñajo que es\"",
-   "x": "El peleador inglés volvió a cargar contra el excampeón del mundo, al que le une una profunda rivalidad, y valoró un posible enfrentamiento contra él.",
-   "link": "https://www.20minutos.es/deportes/paddy-pimblett-sobre-una-pelea-con-ilia-topuria-ojala-sea-yo-pensaba-que-seria-siguiente-pero-mira-pequenajo-que-es_7078747_0.html",
-   "fuente": "20minutos"
+   "t": "Musetti se lleva el mayor premio económico del tenis",
+   "x": "El italiano se embolsa 6 millones de dólares por ganar la final del Six Kings Slam, el mayor premio económico del tenis",
+   "link": "https://www.marca.com/tenis/2026/12/30/musetti-traza-camino-perfecto-riad-le-quita-raqueta-dorada-djokovic.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "El impresionante físico de Thierry Henry a sus 49 años: \"Cero azúcar procesado y mis músculos están más definidos\"",
-   "x": "El exfutbolista francés ha sido el protagonista de la portada de la revista 'Men's Health' del mes de diciembre.",
-   "link": "https://www.20minutos.es/deportes/futbol/impresionante-fisico-thierry-henry-sus-49-anos-cero-azucar-procesado-mis-musculos-estan-mas-definidos_7078386_0.html",
-   "fuente": "20minutos"
+   "t": "El bolazo de golf de Raya a Cucurella en el amigo invisible: ¡casi le deja ciego!",
+   "x": "",
+   "link": "https://www.marca.com/futbol/seleccion/2026/12/30/bolazo-golf-raya-cucurella-amigo-invisible-le-deja-cieg-video.html",
+   "fuente": "Marca"
   },
   {
    "sec": "deportes",
-   "t": "Andy Roddick, leyenda del tenis, sobre Carlos Alcaraz: \"Es el favorito en cada Grand Slam en el que participa\"",
-   "x": "El exnúmero 1 estadounidense analizó la temporada 2026 de los cinco mejores jugadores del año en su podcast, 'Served'.",
-   "link": "https://www.20minutos.es/deportes/tenis/andy-roddick-leyenda-tenis-sobre-carlos-alcaraz-es-favorito-cada-grand-slam-que-participa_7078207_0.html",
-   "fuente": "20minutos"
+   "t": "¡Messi en modo director deportivo!",
+   "x": "",
+   "link": "https://www.marca.com/futbol/2026/12/30/messi-director-deport-video.html",
+   "fuente": "Marca"
   },
   {
    "sec": "cultura",
-   "t": "Habla el exilio artístico cubano que se levantó contra el régimen: “Esta es una lucha a corazón, cada día sueño con volver”",
-   "x": "Hamlet Lavastida, Yunior García o Abraham Jiménez Enoa, las caras más visibles de la oposición al presidente Díaz-Canel en 2021, hacen balance a miles de kilómetros de la isla a la que tuvieron que renunciar hace cinco…",
-   "link": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html",
+   "t": "Las hermanas Raluy, el eslabón femenino de una saga circense de seis generaciones: “Las fronteras son enemigas del circo”",
+   "x": "Kerry y Louisa dirigen el Circo Raluy Legacy, que estas Navidades actúa en Madrid y Barcelona",
+   "link": "https://elpais.com/cultura/2026-12-31/las-hermanas-raluy-el-eslabon-femenino-de-una-saga-circense-de-seis-generaciones-las-fronteras-son-enemigas-del-circo.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "El enigma Cormac McCarthy: desentrañar al ser humano que narró el abismo",
-   "x": "La primera biografía del autor de ‘Meridiano de sangre’ pone sobre la mesa las contradicciones de una vida marcada por la violencia, el hermetismo y las sombras de su reputación",
-   "link": "https://elpais.com/cultura/2026-12-30/el-enigma-cormac-mccarthy-desentranar-al-ser-humano-que-narro-el-abismo.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "Mariah Carey, Wham!, pero también Niña Pastori y Bisbal: así suena la Navidad en España",
-   "x": "Los clásicos anglosajones mantienen su hegemonía en Spotify, aunque los villancicos flamencos y las nuevas producciones de artistas españoles ganan terreno en un repertorio que cuesta renovar",
-   "link": "https://elpais.com/cultura/2026-12-30/mariah-carey-wham-pero-tambien-nina-pastori-y-bisbal-asi-suena-la-navidad-en-espana.html",
+   "t": "‘Ink’: Danny Boyle se queda en el ‘clickbait’ sobre el periodismo sensacionalista",
+   "x": "La nueva película del director de ‘Trainspotting’, sobre cómo Murdoch convirtió ‘The Sun’ en el tabloide más famoso del mundo, es tan enérgica y entretenida como banal",
+   "link": "https://elpais.com/cultura/cine/2026-12-31/ink-danny-boyle-se-queda-en-el-clickbait-sobre-el-periodismo-sensacionalista.html",
    "fuente": "El País Cultura"
   },
   {
@@ -165,16 +151,23 @@
   },
   {
    "sec": "cultura",
-   "t": "Entre el triunfo de la IA y la salida de Pedro Sánchez: las ilustraciones que contaron 2026",
-   "x": "Una selección de los dibujos publicados en EL PAÍS durante el último año",
-   "link": "https://elpais.com/cultura/2026-12-30/entre-el-triunfo-de-la-ia-y-la-salida-de-pedro-sanchez-las-ilustraciones-que-contaron-2026.html",
+   "t": "‘Perfectos conocidos’: el grueso humor del volcán de la nueva familia según Javier Fesser",
+   "x": "El cineasta encara un ‘spin-off’ de la comedia de Álex de la Iglesia con los personajes de Ernesto Alterio y Juana Acosta",
+   "link": "https://elpais.com/cultura/cine/2026-12-31/perfectos-conocidos-el-grueso-humor-del-volcan-de-la-nueva-familia-segun-javier-fesser.html",
    "fuente": "El País Cultura"
   },
   {
    "sec": "cultura",
-   "t": "Marta de la Fuente, artista: “Todo es política, elegir qué pintar ya es algo reivindicativo y yo suelo retratar mujeres”",
-   "x": "De un pueblo de Valladolid a vivir en Madrid dedicándose exclusivamente a pintar, esta creadora viral en redes dejó su trabajo en una empresa de juegos infantiles y ahora busca hacerse un hueco como una joven promesa…",
-   "link": "https://elpais.com/cultura/2026-12-30/marta-de-la-fuente-artista-todo-es-politica-elegir-que-pintar-ya-es-algo-reivindicativo-y-yo-suelo-retratar-mujeres.html",
+   "t": "‘La bola negra’ supera a ‘Lo imposible’ como segunda película española más taquillera de la historia",
+   "x": "El drama de los Javis, basado en el universo de Federico García Lorca, acumula 42.445.000 euros, solo por detrás de la comedia ‘Ocho apellidos vascos’, que llegó a los 56 millones",
+   "link": "https://elpais.com/cultura/cine/2026-12-30/la-bola-negra-supera-a-lo-imposible-como-segunda-pelicula-espanola-mas-taquillera-de-la-historia.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Habla el exilio artístico cubano que se levantó contra el régimen: “Esta es una lucha a corazón, cada día sueño con volver”",
+   "x": "Hamlet Lavastida, Yunior García o Abraham Jiménez Enoa, las caras más visibles de la oposición al presidente Díaz-Canel en 2021, hacen balance a miles de kilómetros de la isla a la que tuvieron que renunciar hace cinco…",
+   "link": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html",
    "fuente": "El País Cultura"
   }
  ]
