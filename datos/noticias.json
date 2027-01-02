@@ -1,76 +1,83 @@
 {
- "fecha": "2027-01-01",
- "fechaTexto": "Noticias del viernes 1 de enero",
+ "fecha": "2027-01-02",
+ "fechaTexto": "Noticias del sábado 2 de enero",
  "noticias": [
   {
    "sec": "espana",
-   "t": "Cristina Pedroche es la reina de las Campanadas con un vestido iluminado por 250 metros de fibra óptica",
-   "x": "La presentadora más icónica de la Nochevieja vuelve a sorprendernos, esta vez con un diseño creado por la firma valenciana Isabel Sanchís, que desafía los límites de la moda.",
-   "link": "https://www.20minutos.es/mujer/moda/cristina-pedroche-campanadas-2026-vestido-iluminado-250-metros-fibra-optica_7079124_0.html",
+   "t": "La operación 'Verdadera Alianza' habría alcanzado varios puntos clave en Irak",
+   "x": "La sede atacada en la capital iraquí se encuentra próxima al hospital Ibn Sina, dentro de la fuertemente fortificada Zona Verde, que alberga edificios gubernamentales y embajadas extranjeras.",
+   "link": "https://www.20minutos.es/internacional/operacion-verdadera-alianza-habria-alcanzado-varios-puntos-clave-irak_7079714_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "María Lamela sorprende en las Campanadas 2026 con una espectacular capa inspirada en el Camino de Santiago",
-   "x": "La presentadora recupera sus raíces gallegas con un look de Mario Salafranca cargado de simbolismo con una concha bordada en el hombro.",
-   "link": "https://www.20minutos.es/mujer/moda/maria-lamela-sorprende-campanadas-2026-capa-inspirada-camino-santiago_7079482_0.html",
+   "t": "Así queda el calendario laboral de 2027: hay nueve festivos comunes, con varios fines de semana largos",
+   "x": "En las regiones que han optado por celebrar el Jueves Santo (25 de marzo), todas salvo Cataluña y Comunidad Valenciana, habrá un puente de cuatro días.",
+   "link": "https://www.20minutos.es/nacional/calendario-laboral-2027-tendra-9-festivos-comunes-toda-espana-con-varios-fines-semana-largos_7079677_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Laura Escanes recupera el glamour de la alta costura española con un vestido inspirado en los años 50",
-   "x": "TV3 da la bienvenida al 2027 junto a la 'influencer', que confía por segunda vez en Ze García en sus cuartas Campanadas, llevando un 'look' homenaje a la moda barcelonesa.",
-   "link": "https://www.20minutos.es/mujer/moda/laura-escanes-glamour-alta-costura-espanola-campanadas-2026-vestido-inspirado-50_7079148_0.html",
+   "t": "Pedroche y su 'vestido-lámpara led', la espera por los 100.000 €.... Los mejores memes de Nochevieja",
+   "x": "Las caras de estupor de la presentadora y de su compañero, Alberto Chicote, cuando veían que nadie les cogía el teléfono han sembrado las redes sociales de comentarios.",
+   "link": "https://www.20minutos.es/television/pedroche-su-vestido-lampara-led-espera-eterna-para-dar-los-100-000-euros-los-mejores-memes-nochevieja-2026-27_7079596_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El drama de la Nochevieja: nadie cogía el teléfono a Pedroche y Chicote",
-   "x": "El giro dramático de la Nochevieja en Antena 3.",
-   "link": "https://www.20minutos.es/television/drama-nochevieja-nadie-cogia-telefono-pedroche-chicote_7079582_3.html",
+   "t": "La edad de jubilación sube a 67 años en 2027 y será necesario cotizar 37 para cobrar toda la pensión",
+   "x": "Los trabajadores pagarán más a la Seguridad Social por las subidas del MEI y la cuota de solidaridad. También se incrementan la base y la pensión máxima, mientras las cuotas de los autónomos siguen congeladas.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-sube-67-anos-2027-sera-necesario-cotizar-37-para-cobrar-toda-pension_7079481_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Patricia Cerezo da las Campanadas de 2026 con un vestido que esconde una historia de más de 30 años",
-   "x": "La periodista entró en el 2027 junto a Christian Gálvez con un diseño rojo creado en exclusiva por Paloma Cuevas y Rosa Clará.",
-   "link": "https://www.20minutos.es/mujer/moda/patricia-cerezo-campanadas-2026-vestido-historia-30-anos_7079518_0.html",
+   "t": "El Extra de Navidad de la ONCE deja diez millones en 11 comunidades: consulta si tu boleto ha sido premiado",
+   "x": "Andalucía, Castilla y León, Comunidad Valenciana, Canarias, Madrid, Cataluña, Castilla-La Mancha, Cantabria, Galicia, Asturias y Baleares son las regiones agraciados con la suerte.",
+   "link": "https://www.20minutos.es/nacional/extra-navidad-once-deja-10-500-000-euros-once-comunidades-autonomas-con-sus-tres-premios-mayores_7079680_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Ayuso saluda el \"tiempo nuevo\" que se abre en 2027 y asegura que Madrid lo encara \"con ambición\"",
-   "x": "Las alusiones al cambio político en España han sido constantes en el discurso de fin de año de la presidenta madrileña, que también ha hablado de vivienda, sanidad o educación.",
-   "link": "https://www.20minutos.es/madrid/ayuso-saluda-tiempo-nuevo-que-se-abre-2027-asegura-que-madrid-encara-con-ambicion-con-hechos_7079552_0.html",
+   "t": "Lluvia de críticas a Marcos Alonso por felicitar el 2027 con un \"Arriba España\": \"Lo quiero fuera del Celta\"",
+   "x": "El defensor español felicitó el año nuevo con un mensaje polémico en 'Instagram'.",
+   "link": "https://www.20minutos.es/deportes/futbol/lluvia-criticas-marcos-alonso-por-felicitar-2027-con-un-arriba-espana-quiero-fuera-celta_7079652_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "El Supremo aplica la cláusula 'Romeo y Julieta' y absuelve a un joven que tuvo sexo con una niña de solo 12 años",
-   "x": "La adolescente declaró que las relaciones entre ambos habían sido consentidas y que estaba enamorada.",
-   "link": "https://www.20minutos.es/andalucia/cadiz/supremo-aplica-clausula-romeo-julieta-absuelve-un-joven-que-con-18-anos-tuvo-sexo-con-una-menor-12_7079495_0.html",
+   "t": "Granada tiembla de nuevo: registrado un terremoto de magnitud 3,3 con epicentro en Ogíjares",
+   "x": "El temblor se ha sentido en numerosas localidades granadinas como Alhendín, Vegas del Genil, Armilla, Cájar, Churriana de la Vega, Cúllar Vega, Gójar, Las Gabias, Purchil, Otura, Cenes de la Vega y la propia capital.",
+   "link": "https://www.20minutos.es/andalucia/granada/granada-tiembla-nuevo-registrado-un-terremoto-magnitud-3-3-con-epicentro-ogijares_7079696_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Jimmy Gressier arrasa y Marta García conquista su tercera San Silvestre Vallecana en Madrid",
-   "x": "La carrera internacional ofreció un espectáculo único.",
-   "link": "https://www.20minutos.es/deportes/jimmy-gressier-arrasa-marta-garcia-conquista-su-tercera-san-silvestre_7079572_0.html",
+   "t": "Los diez destinos que estarán de moda este año",
+   "x": "La publicación especializada en viajes ha lanzado su lista de lugares que serán muy populares este año entre los turistas de todo el mundo.",
+   "link": "https://www.20minutos.es/viajes/destinos/10-destinos-estaran-moda-2027-lonely-planet_7077697_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Las mejores escenas de sexo en el cine de 2026: Sydney Sweeney, Robert Pattinson, Óscar Casas y muchos más actores lo han dado todo",
-   "x": "De las escenas más perturbadoras y picantes a los mejores triángulos amorosos del año, pasando por las adaptaciones más extrañas de algunos clásicos, así ha sido el año más subido de tono.",
-   "link": "https://www.20minutos.es/cinemania/noticias/mejores-escenas-sexo-cine-2026-sydney-sweeney-robert-pattinson_7073188_0.html",
+   "t": "Una 'hacker' disfrazada de Power Ranger borra miles de vídeos de mujeres grabados con cámara oculta en baños",
+   "x": "La ciberactivista asegura haber eliminado más de 75.000 vídeos de un sitio que comercializaba con ellos.",
+   "link": "https://www.20minutos.es/internacional/una-hacker-disfrazada-power-ranger-rosa-borra-miles-videos-mujeres-grabados-con-camara-oculta-banos-femeninos_7079655_0.html",
    "fuente": "20minutos"
   },
   {
    "sec": "espana",
-   "t": "Adif limita a 120 km/h la velocidad de los trenes en un tramo de 20 kilómetros de la línea entre Madrid y Sevilla",
-   "x": "El tramo afectado por esta nueva limitación de velocidad se sitúa entre Malagón y Calatrava y se fijó el lunes pasado a lo largo de 25 kilómetros, que se han acortado a medida que se han realizado trabajos de…",
-   "link": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html",
+   "t": "Nuevas normas para perros y gatos desde el 2 de enero: qué cambia con el microchip y qué hacer si ya lo tienen",
+   "x": "Los animales que ya llevan microchip podrán conservarlo, pero sus titulares deberán actualizar los datos recogidos en los registros autonómicos.",
+   "link": "https://www.20minutos.es/animaleros/nuevo-decreto-identificacion-animales-compania-cambios-gatos-comunitarios_7065059_0.html",
    "fuente": "20minutos"
+  },
+  {
+   "sec": "buenas",
+   "t": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+   "x": "A pesar del enfriamiento de las últimas semanas, la tecnología mantiene su férreo dominio del olimpo corporativo",
+   "link": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+   "fuente": "El País"
   },
   {
    "sec": "deportes",
@@ -130,6 +137,20 @@
   },
   {
    "sec": "cultura",
+   "t": "Las infinitas vidas de del Sr. Scrooge en ‘Cuento de Navidad’",
+   "x": "Desde el cine mudo hasta la nueva versión de Johny Depp, la novela que Charles Dickens escribió en 1843 ha pasado por manos de Disney, los Muppets, Bill Murray o Jim Carrey",
+   "link": "https://elpais.com/cultura/cine/2027-01-02/las-infinitas-vidas-de-del-sr-scrooge-en-cuento-de-navidad.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
+   "t": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
+   "x": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons",
+   "link": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
    "t": "El centenario de la Generación del 27: más de 600 actividades para “saldar una deuda histórica”",
    "x": "Un repaso a la programación impulsada por la comisión gubernamental para los próximos meses, desde la recuperación de su legado hasta su reinterpretación a través de la danza o el teatro",
    "link": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html",
@@ -144,30 +165,16 @@
   },
   {
    "sec": "cultura",
+   "t": "Guía para seguir por televisión el Concierto de Año Nuevo 2027, pregunta a pregunta",
+   "x": "El bicentenario de Josef Strauss, el regreso de las Niñas Cantoras de Viena y un ballet con natación sincronizada marcan la 87ª edición de la popular cita musical de la Filarmónica de Viena, dirigida por primera vez por…",
+   "link": "https://elpais.com/cultura/2026-12-31/guia-para-seguir-por-television-el-concierto-de-ano-nuevo-2027-pregunta-a-pregunta.html",
+   "fuente": "El País Cultura"
+  },
+  {
+   "sec": "cultura",
    "t": "Las hermanas Raluy, el eslabón femenino de una saga circense de seis generaciones: “Las fronteras son enemigas del circo”",
    "x": "Kerry y Louisa dirigen el Circo Raluy Legacy, que estas Navidades actúa en Madrid y Barcelona",
    "link": "https://elpais.com/cultura/2026-12-31/las-hermanas-raluy-el-eslabon-femenino-de-una-saga-circense-de-seis-generaciones-las-fronteras-son-enemigas-del-circo.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "‘Ink’: Danny Boyle se queda en el ‘clickbait’ sobre el periodismo sensacionalista",
-   "x": "La nueva película del director de ‘Trainspotting’, sobre cómo Murdoch convirtió ‘The Sun’ en el tabloide más famoso del mundo, es tan enérgica y entretenida como banal",
-   "link": "https://elpais.com/cultura/cine/2026-12-31/ink-danny-boyle-se-queda-en-el-clickbait-sobre-el-periodismo-sensacionalista.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "‘Perfectos conocidos’: el grueso humor del volcán de la nueva familia según Javier Fesser",
-   "x": "El cineasta encara un ‘spin-off’ de la comedia de Álex de la Iglesia con los personajes de Ernesto Alterio y Juana Acosta",
-   "link": "https://elpais.com/cultura/cine/2026-12-31/perfectos-conocidos-el-grueso-humor-del-volcan-de-la-nueva-familia-segun-javier-fesser.html",
-   "fuente": "El País Cultura"
-  },
-  {
-   "sec": "cultura",
-   "t": "China permite el estreno de ‘Dune: Parte tres’ pese a las críticas",
-   "x": "Las proyecciones previas fueron suspendidas después de que la diseñadora de vestuario dijera que se inspiró en el Dalái Lama",
-   "link": "https://elpais.com/cultura/2026-12-31/china-permite-el-estreno-de-dune-parte-tres-pese-a-las-criticas.html",
    "fuente": "El País Cultura"
   }
  ]
